@@ -1,6 +1,19 @@
-# URI Solutions
+# Beecrowd Solutions
 
 Solutions to Beecrowd problems, organized by category.
+
+## Statistics
+
+| Theme | C | C++ | Java | Python | Total |
+|---|---|---|---|---|---|
+| 1 Iniciante | 9 | 12 | 17 | 1 | 39 |
+| 2 Adhoc | 1 | 7 | 0 | 4 | 12 |
+| 4 Estruturas | 0 | 2 | 0 | 0 | 2 |
+| 5 Matematica | 0 | 1 | 0 | 1 | 2 |
+| 6 Paradigmas | 0 | 3 | 0 | 0 | 3 |
+| 7 Grafos | 0 | 1 | 0 | 0 | 1 |
+| 8 Geometria | 0 | 1 | 0 | 0 | 1 |
+| **Total** | 10 | 27 | 17 | 6 | 60 |
 
 ## 1 Iniciante
 
