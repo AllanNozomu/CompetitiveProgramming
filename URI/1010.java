@@ -8,18 +8,21 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
-
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        double pi = 3.14159;
-
-        double radius = Double.parseDouble(br.readLine());
-
-        System.out.printf("A=%.4f", radius * radius * pi);
-        System.out.println();
  
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+        String[] firstElements = br.readLine().split(" ");
+        String[] secondElements = br.readLine().split(" ");
+
+        Double total = 0.0;
+        total += Integer.parseInt(firstElements[1]) * Double.parseDouble(firstElements[2]);
+        total += Integer.parseInt(secondElements[1]) * Double.parseDouble(secondElements[2]);
+
+        System.out.printf("VALOR A PAGAR: R$ %.2f", total);
+        System.out.println();
     }
  
 }

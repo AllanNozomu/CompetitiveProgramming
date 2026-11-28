@@ -8,21 +8,16 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
+        BufferedReader bf = new BufferedReader(new InputStreamReader(System.in));
 
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int radius = Integer.parseInt(bf.readLine());
+        double volume = 3.14159 * radius * radius * radius * 4 / 3;
 
-        double a = Double.parseDouble(br.readLine());
-        double b = Double.parseDouble(br.readLine());
-
-        double media = (3.5 * a + 7.5 * b) / 11;
-
-        System.out.printf("MEDIA = %.5f", media);
+        System.out.printf("VOLUME = %.3f", volume);
         System.out.println();
- 
     }
  
-} 
-
+}

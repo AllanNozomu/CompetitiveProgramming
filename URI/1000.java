@@ -1,6 +1,4 @@
-import java.io.BufferedReader;
 import java.io.IOException;
-import java.io.InputStreamReader;
  
 /**
  * IMPORTANT: 
@@ -8,18 +6,10 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
-
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-
-        int a = Integer.parseInt(br.readLine());
-        int b = Integer.parseInt(br.readLine());
-
-        System.out.println("SOMA = " + (a + b));
- 
+        System.out.println("Hello World!");
     }
  
-} 
-
+}

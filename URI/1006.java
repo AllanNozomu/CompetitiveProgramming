@@ -8,19 +8,22 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
- 
+
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
-        br.readLine();
-        double salary = Double.parseDouble(br.readLine());
-        double totalSales = Double.parseDouble(br.readLine());
+        double a = Double.parseDouble(br.readLine());
+        double b = Double.parseDouble(br.readLine());
+        double c = Double.parseDouble(br.readLine());
 
-        System.out.printf("TOTAL = R$ %.2f", salary + 0.15 * totalSales);
+        double media = (a * 2 + b * 3 + c * 5) / 10;
+
+        System.out.printf("MEDIA = %.1f", media);
         System.out.println();
  
     }
  
-}
+} 
+

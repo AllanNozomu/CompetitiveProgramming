@@ -8,21 +8,21 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
- 
+
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
-        String[] firstElements = br.readLine().split(" ");
-        String[] secondElements = br.readLine().split(" ");
+        double a = Double.parseDouble(br.readLine());
+        double b = Double.parseDouble(br.readLine());
 
-        Double total = 0.0;
-        total += Integer.parseInt(firstElements[1]) * Double.parseDouble(firstElements[2]);
-        total += Integer.parseInt(secondElements[1]) * Double.parseDouble(secondElements[2]);
+        double media = (3.5 * a + 7.5 * b) / 11;
 
-        System.out.printf("VALOR A PAGAR: R$ %.2f", total);
+        System.out.printf("MEDIA = %.5f", media);
         System.out.println();
+ 
     }
  
-}
+} 
+

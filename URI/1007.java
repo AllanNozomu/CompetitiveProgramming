@@ -8,22 +8,20 @@ import java.io.InputStreamReader;
  *      Class name must be "Main" for your solution to execute
  *      El nombre de la clase debe ser "Main" para que su solución ejecutar
  */
-public class Main {
+class Main {
  
     public static void main(String[] args) throws IOException {
-
+ 
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
-        double a = Double.parseDouble(br.readLine());
-        double b = Double.parseDouble(br.readLine());
-        double c = Double.parseDouble(br.readLine());
+        int[] numbers = new int[4];
+        for (int i = 0 ; i < 4; ++i) {
+            numbers[i] = Integer.parseInt(br.readLine());
+        }
+        int result = (numbers[0] * numbers[1] - numbers[2] * numbers[3]);
 
-        double media = (a * 2 + b * 3 + c * 5) / 10;
-
-        System.out.printf("MEDIA = %.1f", media);
-        System.out.println();
+        System.out.println("DIFERENCA = " + result);
  
     }
  
-} 
-
+}
