@@ -3,6 +3,7 @@ CP.code-workspace
 out*
 *.out
 *.o
+*.class
 
 Makefile
 !off/Makefile
