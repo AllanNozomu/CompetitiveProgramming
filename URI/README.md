@@ -6,14 +6,14 @@ Solutions to Beecrowd problems, organized by category.
 
 | Theme | C | C++ | Java | Python | Total |
 |---|---|---|---|---|---|
-| 1 Iniciante | 9 | 12 | 17 | 1 | 39 |
+| 1 Iniciante | 9 | 12 | 19 | 2 | 42 |
 | 2 Adhoc | 1 | 7 | 0 | 4 | 12 |
 | 4 Estruturas | 0 | 2 | 0 | 0 | 2 |
 | 5 Matematica | 0 | 1 | 0 | 1 | 2 |
 | 6 Paradigmas | 0 | 3 | 0 | 0 | 3 |
 | 7 Grafos | 0 | 1 | 0 | 0 | 1 |
 | 8 Geometria | 0 | 1 | 0 | 0 | 1 |
-| **Total** | 10 | 27 | 17 | 6 | 60 |
+| **Total** | 10 | 27 | 19 | 7 | 63 |
 
 ## 1 Iniciante
 
@@ -32,8 +32,11 @@ Solutions to Beecrowd problems, organized by category.
 - [1013](https://judge.beecrowd.com/pt/problems/view/1013) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1014](https://judge.beecrowd.com/pt/problems/view/1014) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1021](https://judge.beecrowd.com/pt/problems/view/1021) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- [1040](https://judge.beecrowd.com/pt/problems/view/1040) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1047](https://judge.beecrowd.com/pt/problems/view/1047) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1060](https://judge.beecrowd.com/pt/problems/view/1060) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1094](https://judge.beecrowd.com/pt/problems/view/1094) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- [1837](https://judge.beecrowd.com/pt/problems/view/1837) — ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 - [1929](https://judge.beecrowd.com/pt/problems/view/1929) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 - [1961](https://judge.beecrowd.com/pt/problems/view/1961) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 - [2670](https://judge.beecrowd.com/pt/problems/view/2670) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
