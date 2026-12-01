@@ -8,12 +8,13 @@ Solutions to Beecrowd problems, organized by category.
 |---|---|---|---|---|---|
 | 1 Iniciante | 9 | 12 | 19 | 2 | 42 |
 | 2 Adhoc | 1 | 7 | 0 | 4 | 12 |
+| 3 Strings | 0 | 0 | 3 | 0 | 3 |
 | 4 Estruturas | 0 | 2 | 0 | 0 | 2 |
 | 5 Matematica | 0 | 1 | 0 | 1 | 2 |
 | 6 Paradigmas | 0 | 3 | 0 | 0 | 3 |
 | 7 Grafos | 0 | 1 | 0 | 0 | 1 |
 | 8 Geometria | 0 | 1 | 0 | 0 | 1 |
-| **Total** | 10 | 27 | 19 | 7 | 63 |
+| **Total** | 10 | 27 | 22 | 7 | 66 |
 
 ## 1 Iniciante
 
@@ -63,6 +64,12 @@ Solutions to Beecrowd problems, organized by category.
 - [2798](https://judge.beecrowd.com/pt/problems/view/2798) — ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 - [2834](https://judge.beecrowd.com/pt/problems/view/2834) — ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 - [2972](https://judge.beecrowd.com/pt/problems/view/2972) — ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+## 3 Strings
+
+- [1024](https://judge.beecrowd.com/pt/problems/view/1024) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1168](https://judge.beecrowd.com/pt/problems/view/1168) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1871](https://judge.beecrowd.com/pt/problems/view/1871) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 ## 4 Estruturas
 
