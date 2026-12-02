@@ -6,29 +6,38 @@ from collections import defaultdict
 ROOT = Path.cwd()
 README = ROOT / "README.md"
 
+# Supported languages and badges
 LANGUAGES = {
-    ".py": "Python",
-    ".c": "C",
-    ".cpp": "C++",
-    ".java": "Java",
-    ".go": "Go"
+    ".java": (
+        "Java",
+        "![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)"
+    ),
+    ".py": (
+        "Python",
+        "![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)"
+    ),
+    ".go": (
+        "Go",
+        "![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)"
+    ),
+    ".c": (
+        "C",
+        "![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)"
+    ),
+    ".cpp": (
+        "C++",
+        "![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)"
+    ),
 }
 
-BADGES = {
-    "Python": "![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)",
-    "C": "![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)",
-    "C++": "![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)",
-    "Java": "![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)",
-    "Go": "![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)"
-}
-
-# Discover categories
+# Discover category folders
 categories = sorted(
     [
         folder for folder in ROOT.iterdir()
         if folder.is_dir() and not folder.name.startswith(".")
+        and folder.name.split("_")[0].isdigit()
     ],
-    key=lambda folder: folder.name
+    key=lambda folder: int(folder.name.split("_")[0])
 )
 
 # Store solutions by category
@@ -40,11 +49,13 @@ for category in categories:
 
     problems = defaultdict(dict)
 
+    # Search recursively inside category
     for file in category.rglob("*"):
 
         if not file.is_file():
             continue
 
+        # Only accept numeric filenames
         if not file.stem.isdigit():
             continue
 
@@ -54,9 +65,9 @@ for category in categories:
             continue
 
         problem_number = int(file.stem)
-        language = LANGUAGES[extension]
+        language, badge = LANGUAGES[extension]
 
-        problems[problem_number][language] = BADGES[language]
+        problems[problem_number][language] = badge
         all_languages.add(language)
 
     if problems:
@@ -69,13 +80,17 @@ all_languages = sorted(all_languages)
 lines = [
     "# Beecrowd Solutions",
     "",
-    "Solutions to Beecrowd problems, organized by category.",
+    "[![forthebadge](https://forthebadge.com/images/badges/made-with-c.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-c-plus-plus.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-java.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-python.svg)](https://forthebadge.com)",
+    "",
+    "Solutions to [Beecrowd](https://judge.beecrowd.com/pt) (former URI) problems, organized by category.",
+    "",
+    "My [profile](https://judge.beecrowd.com/pt/profile/54716)",
     "",
     "## Statistics",
     "",
 ]
 
-# Summary table
+# Generate statistics table
 headers = ["Theme"] + all_languages + ["Total"]
 
 lines.append("| " + " | ".join(headers) + " |")
@@ -88,9 +103,9 @@ for category, problems in category_problems.items():
 
     theme_name = category.name.replace("_", " ").title()
 
-    # Count distinct problems with a solution in each language
     counts = defaultdict(int)
 
+    # Count problems solved in each language
     for problem_number, solutions in problems.items():
         for language in solutions:
             counts[language] += 1
@@ -119,32 +134,59 @@ for language in all_languages:
 total_row.append(str(grand_total))
 
 lines.append("| " + " | ".join(total_row) + " |")
-lines.append("")
 
-# Detailed problem lists
+# Generate detailed problem lists
 for category, problems in category_problems.items():
 
     category_name = category.name.replace("_", " ").title()
 
-    lines.append(f"## {category_name}")
-    lines.append("")
+    # Extract category number
+    category_number = category.name.split("_")[0]
 
+    # Beecrowd category URL
+    category_url = (
+        f"https://judge.beecrowd.com/pt/problems/index/{category_number}"
+    )
+
+    lines.append(f"## [{category_name}]({category_url})")
+
+    # List problems numerically
     for problem_number in sorted(problems):
 
-        url = (
+        problem_url = (
             f"https://judge.beecrowd.com/pt/problems/view/{problem_number}"
         )
 
+        # Get language badges
         badges = " ".join(
             problems[problem_number][language]
             for language in sorted(problems[problem_number])
         )
 
-        lines.append(f"- [{problem_number}]({url}) — {badges}")
+        lines.append(
+            f"- [{problem_number}]({problem_url}) — {badges}"
+        )
 
-    lines.append("")
+# Remove consecutive blank lines
+clean_lines = []
+previous_blank = False
 
-# Write README
-README.write_text("\n".join(lines), encoding="utf-8")
+for line in lines:
+    is_blank = not line.strip()
+
+    if is_blank and previous_blank:
+        continue
+
+    clean_lines.append(line)
+    previous_blank = is_blank
+
+# Generate README.md
+README.write_text(
+    "\n".join(clean_lines).strip() + "\n",
+    encoding="utf-8"
+)
 
 print(f"README generated successfully: {README}")
+print(f"Categories: {len(category_problems)}")
+print(f"Languages: {', '.join(all_languages)}")
+print(f"Total solutions: {grand_total}")
