@@ -3,6 +3,7 @@
 import subprocess
 import re
 import sys
+from pathlib import Path
 
 def git(*args):
     return subprocess.check_output(
@@ -33,6 +34,20 @@ def main():
         print("No problem IDs found.")
         return
 
+    # Find and execute all readme_generator.py scripts
+    root = Path.cwd()
+
+    scripts = sorted(root.rglob("readme_generator.py"))
+
+    for script in scripts:
+        print(f"Running: {script}")
+
+        subprocess.run(
+            [sys.executable, script.name],
+            cwd=script.parent,
+            check=True
+        )
+
     # Generate commit message
     ids = sorted(problem_ids, key=int)
     message = f"Add URI problems: {', '.join(ids)}"
@@ -44,6 +59,7 @@ def main():
 
     # Commit
     subprocess.run(["git", "commit", "-m", message], check=True)
+
 
 if __name__ == "__main__":
     main()
