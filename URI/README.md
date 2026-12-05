@@ -13,12 +13,12 @@ My [profile](https://judge.beecrowd.com/pt/profile/54716)
 | 1 Iniciante | 9 | 12 | 25 | 4 | 50 |
 | 2 Adhoc | 1 | 7 | 2 | 4 | 14 |
 | 3 Strings | 0 | 0 | 10 | 0 | 10 |
-| 4 Estruturas | 0 | 2 | 5 | 0 | 7 |
+| 4 Estruturas | 0 | 2 | 7 | 0 | 9 |
 | 5 Matematica | 0 | 1 | 1 | 1 | 3 |
 | 6 Paradigmas | 0 | 3 | 1 | 0 | 4 |
 | 7 Grafos | 0 | 1 | 7 | 0 | 8 |
 | 8 Geometria | 0 | 1 | 0 | 0 | 1 |
-| **Total** | 10 | 27 | 51 | 9 | 97 |
+| **Total** | 10 | 27 | 53 | 9 | 99 |
 ## [1 Iniciante](https://judge.beecrowd.com/pt/problems/index/1)
 - [1000](https://judge.beecrowd.com/pt/problems/view/1000) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1001](https://judge.beecrowd.com/pt/problems/view/1001) — ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -86,10 +86,12 @@ My [profile](https://judge.beecrowd.com/pt/profile/54716)
 - [1871](https://judge.beecrowd.com/pt/problems/view/1871) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [2242](https://judge.beecrowd.com/pt/problems/view/2242) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ## [4 Estruturas](https://judge.beecrowd.com/pt/problems/index/4)
+- [1025](https://judge.beecrowd.com/pt/problems/view/1025) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1062](https://judge.beecrowd.com/pt/problems/view/1062) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1068](https://judge.beecrowd.com/pt/problems/view/1068) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 - [1069](https://judge.beecrowd.com/pt/problems/view/1069) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1110](https://judge.beecrowd.com/pt/problems/view/1110) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1244](https://judge.beecrowd.com/pt/problems/view/1244) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1256](https://judge.beecrowd.com/pt/problems/view/1256) — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 - [1259](https://judge.beecrowd.com/pt/problems/view/1259) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 - [1548](https://judge.beecrowd.com/pt/problems/view/1548) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
