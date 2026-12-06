@@ -187,13 +187,21 @@ class GeeksForGeeks(Judge):
     profile = "https://www.geeksforgeeks.org/profile/allannozomufukasawa"
     badge = "![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-%232F8D46.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)"
     title = "GeeksforGeeks Solutions"
-    intro = "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems."
-    single_group = True
+    intro = "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems, organized by topic."
+    group_label = "Topic"
 
     def parse(self, parts):
-        # <slug>/<file> or <slug>.<ext>
-        slug = parts[0] if len(parts) == 2 else Path(parts[0]).stem
-        return Problem("", slug, slug, f"https://www.geeksforgeeks.org/problems/{slug}/1")
+        # <topic>/<slug>/<file> or <topic>/<slug>.<ext>
+        if len(parts) == 3:
+            slug = parts[1]
+        elif len(parts) == 2:
+            slug = Path(parts[1]).stem
+        else:
+            return None
+        return Problem(parts[0], slug, slug, f"https://www.geeksforgeeks.org/problems/{slug}/1")
+
+    def group_title(self, group):
+        return group.replace("_", " ").title()
 
 
 class UVa(Judge):
