@@ -18,6 +18,8 @@ It contains solutions from the following judges:
 - [Codeforces](http://codeforces.com/profile/allannozomu)
 - [Beecrowd](https://judge.beecrowd.com/pt/profile/54716)
 - [Leetcode](https://leetcode.com/allannozomu/)
+- [CSES](https://cses.fi/problemset/user/528727/)
+- [Kattis](https://open.kattis.com/users/allan-nozomu-fukasawaa-2490)
 - [UVa uHunt](https://uhunt.onlinejudge.org/id/849338) — I think I lost access to it and cannot recover the login/password.
 
 ## Tools

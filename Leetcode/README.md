@@ -1,222 +1,227 @@
-
-# Leetcode problems [![forthebadge](https://forthebadge.com/images/badges/60-percent-of-the-time-works-every-time.svg)](https://forthebadge.com)
+# Leetcode Solutions
 
 [![forthebadge](https://forthebadge.com/images/badges/made-with-c-plus-plus.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-python.svg)](https://forthebadge.com)
 
-This repository contains the code of my submissions of leetcode problems. Some of them are closed problems so you may need subscription to access the statement of the problems. Each folder may contain more than one file because this repository contains all my AC submissions.
+My accepted Leetcode submissions. Some of them are premium (:lock:) problems, so you may need a subscription to access the statement. A folder may contain more than one file because it keeps every accepted submission.
+
+Problem metadata (id, difficulty, premium) lives in `problems.json`; add an entry there for new problems.
 
 User: [allannozomu](https://leetcode.com/allannozomu/)
 
-Total solved: 205
+## Statistics
 
- - :green_heart: Easy: 79 
- - :yellow_heart: Medium: 99 
- - :heart: Hard: 27 
+| Difficulty | C++ | Python | Total |
+|---|---|---|---|
+| Easy | 69 | 8 | 77 |
+| Medium | 90 | 11 | 101 |
+| Hard | 25 | 3 | 28 |
+| **Total** | 184 | 22 | 206 |
 
-| Id | Title | Dificulty | Paid only | Resolution Language|
+_198 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+
+- :green_heart: Easy: 75
+- :yellow_heart: Medium: 96
+- :heart: Hard: 27
+
+## Problems
+
+| Id | Title | Difficulty | Premium | Languages |
 |---|---|---|---|---|
-[1](https://leetcode.com/problems/two-sum) | Two Sum | easy |  | cpp
-[2](https://leetcode.com/problems/add-two-numbers) | Add Two Numbers | medium |  | python3
-[3](https://leetcode.com/problems/longest-substring-without-repeating-characters) | Longest Substring Without Repeating Characters | medium |  | python3
-[4](https://leetcode.com/problems/median-of-two-sorted-arrays) | Median of Two Sorted Arrays | hard |  | python3
-[5](https://leetcode.com/problems/longest-palindromic-substring) | Longest Palindromic Substring | medium |  | cpp, python3
-[7](https://leetcode.com/problems/reverse-integer) | Reverse Integer | easy |  | python3
-[9](https://leetcode.com/problems/palindrome-number) | Palindrome Number | easy |  | python3
-[10](https://leetcode.com/problems/regular-expression-matching) | Regular Expression Matching | hard |  | cpp, python3
-[11](https://leetcode.com/problems/container-with-most-water) | Container With Most Water | medium |  | cpp, python3
-[12](https://leetcode.com/problems/integer-to-roman) | Integer to Roman | medium |  | cpp
-[13](https://leetcode.com/problems/roman-to-integer) | Roman to Integer | easy |  | cpp
-[14](https://leetcode.com/problems/longest-common-prefix) | Longest Common Prefix | easy |  | python3
-[15](https://leetcode.com/problems/3sum) | 3Sum | medium |  | cpp
-[16](https://leetcode.com/problems/3sum-closest) | 3Sum Closest | medium |  | python3
-[17](https://leetcode.com/problems/letter-combinations-of-a-phone-number) | Letter Combinations of a Phone Number | medium |  | cpp
-[18](https://leetcode.com/problems/4sum) | 4Sum | medium |  | cpp
-[19](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | Remove Nth Node From End of List | medium |  | python3
-[20](https://leetcode.com/problems/valid-parentheses) | Valid Parentheses | easy |  | cpp
-[21](https://leetcode.com/problems/merge-two-sorted-lists) | Merge Two Sorted Lists | easy |  | cpp, python3
-[22](https://leetcode.com/problems/generate-parentheses) | Generate Parentheses | medium |  | python3
-[23](https://leetcode.com/problems/merge-k-sorted-lists) | Merge k Sorted Lists | hard |  | cpp
-[25](https://leetcode.com/problems/reverse-nodes-in-k-group) | Reverse Nodes in k-Group | hard |  | cpp
-[26](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Remove Duplicates from Sorted Array | easy |  | cpp
-[28](https://leetcode.com/problems/implement-strstr) | Implement strStr() | easy |  | python3
-[31](https://leetcode.com/problems/next-permutation) | Next Permutation | medium |  | cpp
-[32](https://leetcode.com/problems/longest-valid-parentheses) | Longest Valid Parentheses | hard |  | cpp
-[33](https://leetcode.com/problems/search-in-rotated-sorted-array) | Search in Rotated Sorted Array | medium |  | cpp
-[34](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | Find First and Last Position of Element in Sorted Array | medium |  | cpp
-[36](https://leetcode.com/problems/valid-sudoku) | Valid Sudoku | medium |  | cpp
-[38](https://leetcode.com/problems/count-and-say) | Count and Say | easy |  | cpp
-[39](https://leetcode.com/problems/combination-sum) | Combination Sum | medium |  | cpp
-[41](https://leetcode.com/problems/first-missing-positive) | First Missing Positive | hard |  | cpp
-[42](https://leetcode.com/problems/trapping-rain-water) | Trapping Rain Water | hard |  | cpp
-[44](https://leetcode.com/problems/wildcard-matching) | Wildcard Matching | hard |  | cpp
-[45](https://leetcode.com/problems/jump-game-ii) | Jump Game II | hard |  | cpp
-[46](https://leetcode.com/problems/permutations) | Permutations | medium |  | cpp
-[48](https://leetcode.com/problems/rotate-image) | Rotate Image | medium |  | cpp
-[49](https://leetcode.com/problems/group-anagrams) | Group Anagrams | medium |  | cpp
-[51](https://leetcode.com/problems/n-queens) | N-Queens | hard |  | cpp
-[53](https://leetcode.com/problems/maximum-subarray) | Maximum Subarray | easy |  | cpp
-[55](https://leetcode.com/problems/jump-game) | Jump Game | medium |  | cpp
-[56](https://leetcode.com/problems/merge-intervals) | Merge Intervals | medium |  | cpp
-[62](https://leetcode.com/problems/unique-paths) | Unique Paths | medium |  | cpp, python3
-[63](https://leetcode.com/problems/unique-paths-ii) | Unique Paths II | medium |  | cpp
-[64](https://leetcode.com/problems/minimum-path-sum) | Minimum Path Sum | medium |  | cpp
-[67](https://leetcode.com/problems/add-binary) | Add Binary | easy |  | cpp
-[70](https://leetcode.com/problems/climbing-stairs) | Climbing Stairs | easy |  | cpp
-[72](https://leetcode.com/problems/edit-distance) | Edit Distance | hard |  | cpp
-[73](https://leetcode.com/problems/set-matrix-zeroes) | Set Matrix Zeroes | medium |  | python3
-[75](https://leetcode.com/problems/sort-colors) | Sort Colors | medium |  | cpp
-[76](https://leetcode.com/problems/minimum-window-substring) | Minimum Window Substring | hard |  | cpp
-[78](https://leetcode.com/problems/subsets) | Subsets | medium |  | cpp, python3
-[79](https://leetcode.com/problems/word-search) | Word Search | medium |  | cpp
-[83](https://leetcode.com/problems/remove-duplicates-from-sorted-list) | Remove Duplicates from Sorted List | easy |  | cpp
-[84](https://leetcode.com/problems/largest-rectangle-in-histogram) | Largest Rectangle in Histogram | hard |  | cpp
-[85](https://leetcode.com/problems/maximal-rectangle) | Maximal Rectangle | hard |  | cpp
-[88](https://leetcode.com/problems/merge-sorted-array) | Merge Sorted Array | easy |  | cpp
-[94](https://leetcode.com/problems/binary-tree-inorder-traversal) | Binary Tree Inorder Traversal | medium |  | cpp
-[96](https://leetcode.com/problems/unique-binary-search-trees) | Unique Binary Search Trees | medium |  | cpp
-[98](https://leetcode.com/problems/validate-binary-search-tree) | Validate Binary Search Tree | medium |  | cpp
-[101](https://leetcode.com/problems/symmetric-tree) | Symmetric Tree | easy |  | cpp
-[102](https://leetcode.com/problems/binary-tree-level-order-traversal) | Binary Tree Level Order Traversal | medium |  | cpp
-[103](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal) | Binary Tree Zigzag Level Order Traversal | medium |  | cpp
-[104](https://leetcode.com/problems/maximum-depth-of-binary-tree) | Maximum Depth of Binary Tree | easy |  | cpp
-[110](https://leetcode.com/problems/balanced-binary-tree) | Balanced Binary Tree | easy |  | cpp
-[114](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | Flatten Binary Tree to Linked List | medium |  | cpp
-[120](https://leetcode.com/problems/triangle) | Triangle | medium |  | cpp
-[121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Best Time to Buy and Sell Stock | easy |  | cpp
-[122](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii) | Best Time to Buy and Sell Stock II | easy |  | cpp
-[124](https://leetcode.com/problems/binary-tree-maximum-path-sum) | Binary Tree Maximum Path Sum | hard |  | cpp
-[125](https://leetcode.com/problems/valid-palindrome) | Valid Palindrome | easy |  | cpp
-[126](https://leetcode.com/problems/word-ladder-ii) | Word Ladder II | hard |  | cpp
-[127](https://leetcode.com/problems/word-ladder) | Word Ladder | medium |  | cpp
-[131](https://leetcode.com/problems/palindrome-partitioning) | Palindrome Partitioning | medium |  | cpp
-[133](https://leetcode.com/problems/clone-graph) | Clone Graph | medium |  | cpp
-[136](https://leetcode.com/problems/single-number) | Single Number | easy |  | cpp
-[139](https://leetcode.com/problems/word-break) | Word Break | medium |  | cpp, python3
-[141](https://leetcode.com/problems/linked-list-cycle) | Linked List Cycle | easy |  | cpp
-[142](https://leetcode.com/problems/linked-list-cycle-ii) | Linked List Cycle II | medium |  | cpp
-[152](https://leetcode.com/problems/maximum-product-subarray) | Maximum Product Subarray | medium |  | cpp
-[155](https://leetcode.com/problems/min-stack) | Min Stack | easy |  | cpp
-[157](https://leetcode.com/problems/read-n-characters-given-read4) | Read N Characters Given Read4 | easy | :lock: | cpp
-[160](https://leetcode.com/problems/intersection-of-two-linked-lists) | Intersection of Two Linked Lists | easy |  | cpp
-[161](https://leetcode.com/problems/one-edit-distance) | One Edit Distance | medium | :lock: | cpp
-[162](https://leetcode.com/problems/find-peak-element) | Find Peak Element | medium |  | cpp
-[163](https://leetcode.com/problems/missing-ranges) | Missing Ranges | medium | :lock: | cpp
-[167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted) | Two Sum II - Input array is sorted | easy |  | cpp
-[169](https://leetcode.com/problems/majority-element) | Majority Element | easy |  | cpp
-[189](https://leetcode.com/problems/rotate-array) | Rotate Array | easy |  | cpp
-[198](https://leetcode.com/problems/house-robber) | House Robber | easy |  | cpp
-[199](https://leetcode.com/problems/binary-tree-right-side-view) | Binary Tree Right Side View | medium |  | cpp
-[200](https://leetcode.com/problems/number-of-islands) | Number of Islands | medium |  | cpp
-[202](https://leetcode.com/problems/happy-number) | Happy Number | easy |  | cpp
-[204](https://leetcode.com/problems/count-primes) | Count Primes | easy |  | cpp
-[205](https://leetcode.com/problems/isomorphic-strings) | Isomorphic Strings | easy |  | cpp
-[206](https://leetcode.com/problems/reverse-linked-list) | Reverse Linked List | easy |  | cpp
-[207](https://leetcode.com/problems/course-schedule) | Course Schedule | medium |  | cpp
-[208](https://leetcode.com/problems/implement-trie-prefix-tree) | Implement Trie (Prefix Tree) | medium |  | cpp
-[212](https://leetcode.com/problems/word-search-ii) | Word Search II | hard |  | cpp
-[215](https://leetcode.com/problems/kth-largest-element-in-an-array) | Kth Largest Element in an Array | medium |  | cpp
-[217](https://leetcode.com/problems/contains-duplicate) | Contains Duplicate | easy |  | cpp
-[218](https://leetcode.com/problems/the-skyline-problem) | The Skyline Problem | hard |  | cpp
-[221](https://leetcode.com/problems/maximal-square) | Maximal Square | medium |  | cpp
-[226](https://leetcode.com/problems/invert-binary-tree) | Invert Binary Tree | easy |  | cpp
-[234](https://leetcode.com/problems/palindrome-linked-list) | Palindrome Linked List | easy |  | cpp
-[236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree) | Lowest Common Ancestor of a Binary Tree | medium |  | cpp
-[238](https://leetcode.com/problems/product-of-array-except-self) | Product of Array Except Self | medium |  | cpp
-[239](https://leetcode.com/problems/sliding-window-maximum) | Sliding Window Maximum | hard |  | cpp
-[241](https://leetcode.com/problems/different-ways-to-add-parentheses) | Different Ways to Add Parentheses | medium |  | cpp
-[242](https://leetcode.com/problems/valid-anagram) | Valid Anagram | easy |  | cpp
-[243](https://leetcode.com/problems/shortest-word-distance) | Shortest Word Distance | easy | :lock: | cpp
-[246](https://leetcode.com/problems/strobogrammatic-number) | Strobogrammatic Number | easy | :lock: | cpp
-[247](https://leetcode.com/problems/strobogrammatic-number-ii) | Strobogrammatic Number II | medium | :lock: | cpp
-[249](https://leetcode.com/problems/group-shifted-strings) | Group Shifted Strings | medium | :lock: | cpp
-[252](https://leetcode.com/problems/meeting-rooms) | Meeting Rooms | easy | :lock: | cpp
-[253](https://leetcode.com/problems/meeting-rooms-ii) | Meeting Rooms II | medium | :lock: | cpp
-[256](https://leetcode.com/problems/paint-house) | Paint House | easy | :lock: | cpp
-[257](https://leetcode.com/problems/binary-tree-paths) | Binary Tree Paths | easy |  | cpp
-[269](https://leetcode.com/problems/alien-dictionary) | Alien Dictionary | hard | :lock: | cpp
-[270](https://leetcode.com/problems/closest-binary-search-tree-value) | Closest Binary Search Tree Value | easy | :lock: | cpp
-[276](https://leetcode.com/problems/paint-fence) | Paint Fence | easy | :lock: | cpp
-[278](https://leetcode.com/problems/first-bad-version) | First Bad Version | easy |  | cpp
-[279](https://leetcode.com/problems/perfect-squares) | Perfect Squares | medium |  | cpp
-[282](https://leetcode.com/problems/expression-add-operators) | Expression Add Operators | hard |  | cpp
-[283](https://leetcode.com/problems/move-zeroes) | Move Zeroes | easy |  | cpp
-[286](https://leetcode.com/problems/walls-and-gates) | Walls and Gates | medium | :lock: | cpp
-[287](https://leetcode.com/problems/find-the-duplicate-number) | Find the Duplicate Number | medium |  | cpp
-[289](https://leetcode.com/problems/game-of-life) | Game of Life | medium |  | cpp
-[297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree) | Serialize and Deserialize Binary Tree | hard |  | python3
-[299](https://leetcode.com/problems/bulls-and-cows) | Bulls and Cows | easy |  | cpp
-[300](https://leetcode.com/problems/longest-increasing-subsequence) | Longest Increasing Subsequence | medium |  | cpp
-[301](https://leetcode.com/problems/remove-invalid-parentheses) | Remove Invalid Parentheses | hard |  | cpp
-[309](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown) | Best Time to Buy and Sell Stock with Cooldown | medium |  | cpp
-[311](https://leetcode.com/problems/sparse-matrix-multiplication) | Sparse Matrix Multiplication | medium | :lock: | cpp
-[314](https://leetcode.com/problems/binary-tree-vertical-order-traversal) | Binary Tree Vertical Order Traversal | medium | :lock: | cpp
-[317](https://leetcode.com/problems/shortest-distance-from-all-buildings) | Shortest Distance from All Buildings | hard | :lock: | cpp
-[322](https://leetcode.com/problems/coin-change) | Coin Change | medium |  | cpp
-[329](https://leetcode.com/problems/longest-increasing-path-in-a-matrix) | Longest Increasing Path in a Matrix | hard |  | cpp
-[337](https://leetcode.com/problems/house-robber-iii) | House Robber III | medium |  | cpp
-[338](https://leetcode.com/problems/counting-bits) | Counting Bits | medium |  | cpp
-[340](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters) | Longest Substring with At Most K Distinct Characters | hard | :lock: | cpp
-[344](https://leetcode.com/problems/reverse-string) | Reverse String | easy |  | cpp
-[347](https://leetcode.com/problems/top-k-frequent-elements) | Top K Frequent Elements | medium |  | cpp
-[348](https://leetcode.com/problems/design-tic-tac-toe) | Design Tic-Tac-Toe | medium | :lock: | cpp
-[349](https://leetcode.com/problems/intersection-of-two-arrays) | Intersection of Two Arrays | easy |  | cpp
-[350](https://leetcode.com/problems/intersection-of-two-arrays-ii) | Intersection of Two Arrays II | easy |  | cpp
-[380](https://leetcode.com/problems/insert-delete-getrandom-o1) | Insert Delete GetRandom O(1) | medium |  | cpp
-[387](https://leetcode.com/problems/first-unique-character-in-a-string) | First Unique Character in a String | easy |  | cpp
-[394](https://leetcode.com/problems/decode-string) | Decode String | medium |  | cpp
-[399](https://leetcode.com/problems/evaluate-division) | Evaluate Division | medium |  | cpp
-[406](https://leetcode.com/problems/queue-reconstruction-by-height) | Queue Reconstruction by Height | medium |  | cpp
-[408](https://leetcode.com/problems/valid-word-abbreviation) | Valid Word Abbreviation | easy | :lock: | cpp
-[409](https://leetcode.com/problems/longest-palindrome) | Longest Palindrome | easy |  | cpp
-[410](https://leetcode.com/problems/split-array-largest-sum) | Split Array Largest Sum | hard |  | cpp
-[412](https://leetcode.com/problems/fizz-buzz) | Fizz Buzz | easy |  | cpp
-[416](https://leetcode.com/problems/partition-equal-subset-sum) | Partition Equal Subset Sum | medium |  | cpp
-[422](https://leetcode.com/problems/valid-word-square) | Valid Word Square | easy | :lock: | cpp
-[435](https://leetcode.com/problems/non-overlapping-intervals) | Non-overlapping Intervals | medium |  | cpp
-[437](https://leetcode.com/problems/path-sum-iii) | Path Sum III | easy |  | cpp
-[438](https://leetcode.com/problems/find-all-anagrams-in-a-string) | Find All Anagrams in a String | medium |  | cpp
-[448](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array) | Find All Numbers Disappeared in an Array | easy |  | cpp
-[454](https://leetcode.com/problems/4sum-ii) | 4Sum II | medium |  | cpp
-[461](https://leetcode.com/problems/hamming-distance) | Hamming Distance | easy |  | cpp
-[494](https://leetcode.com/problems/target-sum) | Target Sum | medium |  | cpp
-[523](https://leetcode.com/problems/continuous-subarray-sum) | Continuous Subarray Sum | medium |  | cpp
-[538](https://leetcode.com/problems/convert-bst-to-greater-tree) | Convert BST to Greater Tree | easy |  | cpp
-[543](https://leetcode.com/problems/diameter-of-binary-tree) | Diameter of Binary Tree | easy |  | cpp
-[560](https://leetcode.com/problems/subarray-sum-equals-k) | Subarray Sum Equals K | medium |  | cpp
-[581](https://leetcode.com/problems/shortest-unsorted-continuous-subarray) | Shortest Unsorted Continuous Subarray | easy |  | cpp
-[583](https://leetcode.com/problems/delete-operation-for-two-strings) | Delete Operation for Two Strings | medium |  | cpp
-[594](https://leetcode.com/problems/longest-harmonious-subsequence) | Longest Harmonious Subsequence | easy |  | cpp
-[617](https://leetcode.com/problems/merge-two-binary-trees) | Merge Two Binary Trees | easy |  | cpp
-[621](https://leetcode.com/problems/task-scheduler) | Task Scheduler | medium |  | cpp
-[628](https://leetcode.com/problems/maximum-product-of-three-numbers) | Maximum Product of Three Numbers | easy |  | cpp
-[647](https://leetcode.com/problems/palindromic-substrings) | Palindromic Substrings | medium |  | cpp
-[674](https://leetcode.com/problems/longest-continuous-increasing-subsequence) | Longest Continuous Increasing Subsequence | easy |  | cpp
-[678](https://leetcode.com/problems/valid-parenthesis-string) | Valid Parenthesis String | medium |  | cpp
-[680](https://leetcode.com/problems/valid-palindrome-ii) | Valid Palindrome II | easy |  | cpp
-[692](https://leetcode.com/problems/top-k-frequent-words) | Top K Frequent Words | medium |  | cpp
-[694](https://leetcode.com/problems/number-of-distinct-islands) | Number of Distinct Islands | medium | :lock: | cpp
-[716](https://leetcode.com/problems/max-stack) | Max Stack | easy | :lock: | cpp
-[721](https://leetcode.com/problems/accounts-merge) | Accounts Merge | medium |  | cpp
-[739](https://leetcode.com/problems/daily-temperatures) | Daily Temperatures | medium |  | cpp
-[744](https://leetcode.com/problems/network-delay-time) | Network Delay Time | medium |  | cpp
-[747](https://leetcode.com/problems/min-cost-climbing-stairs) | Min Cost Climbing Stairs | easy |  | cpp
-[758](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list) | Convert Binary Search Tree to Sorted Doubly Linked List | medium | :lock: | cpp
-[782](https://leetcode.com/problems/jewels-and-stones) | Jewels and Stones | easy |  | cpp
-[801](https://leetcode.com/problems/is-graph-bipartite) | Is Graph Bipartite? | medium |  | cpp
-[874](https://leetcode.com/problems/backspace-string-compare) | Backspace String Compare | easy |  | cpp
-[886](https://leetcode.com/problems/score-of-parentheses) | Score of Parentheses | medium |  | cpp
-[932](https://leetcode.com/problems/monotonic-array) | Monotonic Array | easy |  | cpp, python3
-[941](https://leetcode.com/problems/sort-array-by-parity) | Sort Array By Parity | easy |  | cpp
-[951](https://leetcode.com/problems/partition-array-into-disjoint-intervals) | Partition Array into Disjoint Intervals | medium |  | cpp
-[957](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid) | Minimum Add to Make Parentheses Valid | medium |  | cpp
-[958](https://leetcode.com/problems/sort-array-by-parity-ii) | Sort Array By Parity II | easy |  | cpp
-[965](https://leetcode.com/problems/unique-email-addresses) | Unique Email Addresses | easy |  | python3
-[974](https://leetcode.com/problems/reorder-data-in-log-files) | Reorder Data in Log Files | easy |  | python3
-[990](https://leetcode.com/problems/verifying-an-alien-dictionary) | Verifying an Alien Dictionary | easy |  | cpp
-[1014](https://leetcode.com/problems/k-closest-points-to-origin) | K Closest Points to Origin | medium |  | cpp
-[1028](https://leetcode.com/problems/interval-list-intersections) | Interval List Intersections | medium |  | cpp
-[1035](https://leetcode.com/problems/cousins-in-binary-tree) | Cousins in Binary Tree | easy |  | cpp
-[1052](https://leetcode.com/problems/campus-bikes) | Campus Bikes | medium | :lock: | cpp
-[1067](https://leetcode.com/problems/campus-bikes-ii) | Campus Bikes II | medium | :lock: | cpp
-[1076](https://leetcode.com/problems/brace-expansion) | Brace Expansion | medium | :lock: | cpp
-[1127](https://leetcode.com/problems/last-stone-weight) | Last Stone Weight | easy |  | cpp
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays) | Hard |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 18 | [4Sum](https://leetcode.com/problems/4sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 28 | [Implement strStr()](https://leetcode.com/problems/implement-strstr) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 38 | [Count and Say](https://leetcode.com/problems/count-and-say) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 46 | [Permutations](https://leetcode.com/problems/permutations) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 72 | [Edit Distance](https://leetcode.com/problems/edit-distance) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | Medium |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 78 | [Subsets](https://leetcode.com/problems/subsets) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 79 | [Word Search](https://leetcode.com/problems/word-search) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 96 | [Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 120 | [Triangle](https://leetcode.com/problems/triangle) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 126 | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 127 | [Word Ladder](https://leetcode.com/problems/word-ladder) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 136 | [Single Number](https://leetcode.com/problems/single-number) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 139 | [Word Break](https://leetcode.com/problems/word-break) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 157 | [Read N Characters Given Read4](https://leetcode.com/problems/read-n-characters-given-read4) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 161 | [One Edit Distance](https://leetcode.com/problems/one-edit-distance) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 163 | [Missing Ranges](https://leetcode.com/problems/missing-ranges) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 167 | [Two Sum II - Input array is sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 198 | [House Robber](https://leetcode.com/problems/house-robber) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 204 | [Count Primes](https://leetcode.com/problems/count-primes) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 212 | [Word Search II](https://leetcode.com/problems/word-search-ii) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 218 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 221 | [Maximal Square](https://leetcode.com/problems/maximal-square) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 241 | [Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 243 | [Shortest Word Distance](https://leetcode.com/problems/shortest-word-distance) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 246 | [Strobogrammatic Number](https://leetcode.com/problems/strobogrammatic-number) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 247 | [Strobogrammatic Number II](https://leetcode.com/problems/strobogrammatic-number-ii) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 249 | [Group Shifted Strings](https://leetcode.com/problems/group-shifted-strings) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 256 | [Paint House](https://leetcode.com/problems/paint-house) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary) | Hard | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 276 | [Paint Fence](https://leetcode.com/problems/paint-fence) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 282 | [Expression Add Operators](https://leetcode.com/problems/expression-add-operators) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 289 | [Game of Life](https://leetcode.com/problems/game-of-life) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree) | Hard |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 299 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 301 | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 311 | [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 314 | [Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 317 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings) | Hard | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 337 | [House Robber III](https://leetcode.com/problems/house-robber-iii) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 340 | [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters) | Hard | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 394 | [Decode String](https://leetcode.com/problems/decode-string) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 406 | [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 408 | [Valid Word Abbreviation](https://leetcode.com/problems/valid-word-abbreviation) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) | Hard |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 454 | [4Sum II](https://leetcode.com/problems/4sum-ii) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 494 | [Target Sum](https://leetcode.com/problems/target-sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 594 | [Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 716 | [Max Stack](https://leetcode.com/problems/max-stack) | Easy | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 721 | [Accounts Merge](https://leetcode.com/problems/accounts-merge) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 744 | [Network Delay Time](https://leetcode.com/problems/network-delay-time) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 747 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 758 | [Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 782 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 801 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 874 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 886 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 932 | [Monotonic Array](https://leetcode.com/problems/monotonic-array) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 941 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 951 | [Partition Array into Disjoint Intervals](https://leetcode.com/problems/partition-array-into-disjoint-intervals) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 957 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 958 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 965 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 974 | [Reorder Data in Log Files](https://leetcode.com/problems/reorder-data-in-log-files) | Easy |  | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| 990 | [Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1035 | [Cousins in Binary Tree](https://leetcode.com/problems/cousins-in-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1052 | [Campus Bikes](https://leetcode.com/problems/campus-bikes) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1067 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1076 | [Brace Expansion](https://leetcode.com/problems/brace-expansion) | Medium | :lock: | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| 1127 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | Easy |  | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |

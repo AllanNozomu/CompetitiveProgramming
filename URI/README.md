@@ -20,7 +20,7 @@ My [profile](https://judge.beecrowd.com/pt/profile/54716)
 | 8 Geometria | 0 | 1 | 0 | 0 | 1 |
 | **Total** | 10 | 27 | 64 | 13 | 114 |
 
-_Totals count solutions per language; a problem solved in two languages counts twice._
+_103 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## [1 Iniciante](https://judge.beecrowd.com/pt/problems/index/1)
 
