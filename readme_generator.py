@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the README.md of every judge folder from the solution files.
+"""Generate the main README.md and the README.md of every judge folder from the solution files.
 
 Usage: python3 readme_generator.py [JUDGE ...]   (default: all judges)
 
@@ -51,6 +51,10 @@ def link(label, url):
 
 class Judge:
     folder = ""
+    name = ""  # display name in the main README
+    site = ""  # judge home page
+    profile = None  # my profile on the judge
+    profile_note = None  # optional text shown next to the profile link
     title = ""
     intro = ""
     group_label = "Group"
@@ -86,11 +90,11 @@ class Judge:
 
 class URI(Judge):
     folder = "URI"
+    name = "Beecrowd (formerly URI)"
+    site = "https://judge.beecrowd.com/"
+    profile = "https://judge.beecrowd.com/pt/profile/54716"
     title = "Beecrowd Solutions"
-    intro = (
-        "Solutions to [Beecrowd](https://judge.beecrowd.com/pt) (former URI) problems, organized by category.\n\n"
-        "My [profile](https://judge.beecrowd.com/pt/profile/54716)"
-    )
+    intro = "Solutions to [Beecrowd](https://judge.beecrowd.com/pt) (former URI) problems, organized by category."
     group_label = "Theme"
 
     def parse(self, parts):
@@ -111,11 +115,11 @@ class URI(Judge):
 
 class CSES(Judge):
     folder = "CSES"
+    name = "CSES"
+    site = "https://cses.fi/problemset/"
+    profile = "https://cses.fi/problemset/user/528727/"
     title = "CSES Problem Set Solutions"
-    intro = (
-        "Solutions to the [CSES Problem Set](https://cses.fi/problemset/), organized by topic.\n\n"
-        "My [profile](https://cses.fi/problemset/user/528727/)"
-    )
+    intro = "Solutions to the [CSES Problem Set](https://cses.fi/problemset/), organized by topic."
     group_label = "Topic"
 
     def parse(self, parts):
@@ -134,8 +138,11 @@ class CSES(Judge):
 
 class Codeforces(Judge):
     folder = "Codeforces"
+    name = "Codeforces"
+    site = "https://codeforces.com/"
+    profile = "https://codeforces.com/profile/allannozomu"
     title = "Codeforces Solutions"
-    intro = "Solutions to [Codeforces](https://codeforces.com/) problems, organized by contest.\n\nMy [profile](https://codeforces.com/profile/allannozomu)"
+    intro = "Solutions to [Codeforces](https://codeforces.com/) problems, organized by contest."
     group_label = "Contest"
 
     def parse(self, parts):
@@ -156,11 +163,11 @@ class Codeforces(Judge):
 
 class Kattis(Judge):
     folder = "Kattis"
+    name = "Kattis"
+    site = "https://open.kattis.com/"
+    profile = "https://open.kattis.com/users/allan-nozomu-fukasawaa-2490"
     title = "Kattis Solutions"
-    intro = (
-        "Solutions to [Kattis](https://open.kattis.com/) problems.\n\n"
-        "My [profile](https://open.kattis.com/users/allan-nozomu-fukasawaa-2490)"
-    )
+    intro = "Solutions to [Kattis](https://open.kattis.com/) problems."
     single_group = True
 
     def parse(self, parts):
@@ -171,11 +178,11 @@ class Kattis(Judge):
 
 class GeeksForGeeks(Judge):
     folder = "GeeksForGeeks"
+    name = "GeeksforGeeks"
+    site = "https://www.geeksforgeeks.org/explore"
+    profile = "https://www.geeksforgeeks.org/profile/allannozomufukasawa"
     title = "GeeksforGeeks Solutions"
-    intro = (
-        "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems.\n\n"
-        "My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)"
-    )
+    intro = "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems."
     single_group = True
 
     def parse(self, parts):
@@ -186,8 +193,12 @@ class GeeksForGeeks(Judge):
 
 class UVa(Judge):
     folder = "UVa"
+    name = "UVa"
+    site = "https://onlinejudge.org/"
+    profile = "https://uhunt.onlinejudge.org/id/849338"
+    profile_note = "via uHunt. I think I lost access to it and cannot recover the login/password."
     title = "UVa Online Judge Solutions"
-    intro = "Solutions to [UVa Online Judge](https://onlinejudge.org/) problems.\n\nMy [uHunt](https://uhunt.onlinejudge.org/id/849338)"
+    intro = "Solutions to [UVa Online Judge](https://onlinejudge.org/) problems."
     single_group = True
 
     def parse(self, parts):
@@ -200,6 +211,8 @@ class UVa(Judge):
 
 class OBI(Judge):
     folder = "OBI"
+    name = "OBI"
+    site = "https://olimpiada.ic.unicamp.br/pratique/"
     title = "OBI Solutions"
     intro = "Solutions to [OBI](https://olimpiada.ic.unicamp.br/pratique/) (Olimpíada Brasileira de Informática) problems, organized by year."
     group_label = "Year"
@@ -215,6 +228,9 @@ class OBI(Judge):
 
 class Leetcode(Judge):
     folder = "Leetcode"
+    name = "Leetcode"
+    site = "https://leetcode.com/"
+    profile = "https://leetcode.com/allannozomu/"
     title = "Leetcode Solutions"
     group_label = "Difficulty"
     difficulties = ["Easy", "Medium", "Hard", "Unknown"]
@@ -230,8 +246,7 @@ class Leetcode(Judge):
             "My accepted Leetcode submissions. Some of them are premium (:lock:) problems, so you may need a "
             "subscription to access the statement. A folder may contain more than one file because it keeps every "
             "accepted submission.\n\n"
-            "Problem metadata (id, difficulty, premium) lives in `problems.json`; add an entry there for new problems.\n\n"
-            "User: [allannozomu](https://leetcode.com/allannozomu/)"
+            "Problem metadata (id, difficulty, premium) lives in `problems.json`; add an entry there for new problems."
         )
 
     def parse(self, parts):
@@ -302,29 +317,90 @@ def stats_table(judge, problems, languages):
     return lines
 
 
-def generate(judge):
-    problems = collect(judge)
-    languages = sorted({lang for p in problems for lang in p.languages})
-
-    made_with = " ".join(
+def made_with_badges(languages):
+    return " ".join(
         f"[![forthebadge](https://forthebadge.com/images/badges/made-with-{MADE_WITH[lang]}.svg)](https://forthebadge.com)"
         for lang in languages
     )
-    lines = [f"# {judge.title}", "", made_with, "", judge.intro, ""]
-    lines += stats_table(judge, problems, languages)
-    lines += judge.render_problems(problems, languages)
 
+
+def write(path, lines):
     # Collapse consecutive blank lines
     clean = [line for i, line in enumerate(lines) if line.strip() or (i and lines[i - 1].strip())]
-    (ROOT / judge.folder / "README.md").write_text("\n".join(clean).strip() + "\n", encoding="utf-8")
+    path.write_text("\n".join(clean).strip() + "\n", encoding="utf-8")
+
+
+def generate(judge, problems):
+    languages = sorted({lang for p in problems for lang in p.languages})
+    intro = judge.intro
+    if judge.profile:
+        intro += f"\n\nMy [profile]({judge.profile})"
+    lines = [f"# {judge.title}", "", made_with_badges(languages), "", intro, ""]
+    lines += stats_table(judge, problems, languages)
+    lines += judge.render_problems(problems, languages)
+    write(ROOT / judge.folder / "README.md", lines)
     print(f"{judge.folder}: {len(problems)} problems, languages: {', '.join(languages) or '-'}")
+
+
+def generate_main(results):
+    """results: list of (judge, problems) for every judge folder."""
+    languages = sorted({lang for _, problems in results for p in problems for lang in p.languages})
+    total = sum(len(problems) for _, problems in results)
+
+    lines = [
+        "# CompetitiveProgramming",
+        "",
+        "[![forthebadge](https://forthebadge.com/badges/works-on-my-machine.svg)](https://forthebadge.com) "
+        + made_with_badges(languages),
+        "",
+        "This repository contains my AC code (probably, need to check) from different competitive programming "
+        "online judges, olympiads and technical interview training platforms.",
+        "",
+        f"**Total solved: {total} problems.**",
+        "",
+        "## Judges",
+        "",
+    ]
+    header = ["Judge", "Solutions"] + languages + ["Problems"]
+    lines += ["| " + " | ".join(header) + " |", "|" + "|".join(["---"] * len(header)) + "|"]
+    lang_totals = defaultdict(int)
+    for judge, problems in sorted(results, key=lambda r: -len(r[1])):
+        counts = [sum(lang in p.languages for p in problems) for lang in languages]
+        for lang, count in zip(languages, counts):
+            lang_totals[lang] += count
+        row = [link(judge.name, judge.site), f"[{judge.folder}/]({judge.folder}/README.md)"]
+        lines.append("| " + " | ".join(row + [str(c) for c in counts] + [str(len(problems))]) + " |")
+    lines.append("| " + " | ".join(["**Total**", ""] + [str(lang_totals[l]) for l in languages] + [f"**{total}**"]) + " |")
+    lines += ["", "_Language columns count solutions; a problem solved in two languages counts in both._", ""]
+
+    lines += ["## Profile accounts", ""]
+    for judge, _ in results:
+        if judge.profile:
+            note = f" — {judge.profile_note}" if judge.profile_note else ""
+            lines.append(f"- [{judge.name}]({judge.profile}){note}")
+
+    lines += [
+        "",
+        "## Tools",
+        "",
+        "- `readme_generator.py` — regenerates this README and the README of every judge folder.",
+        "- `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.",
+    ]
+    write(ROOT / "README.md", lines)
+    print(f"README.md: {total} problems")
 
 
 def main():
     wanted = {name.lower() for name in sys.argv[1:]}
+    results = []
     for judge in JUDGES:
-        if (ROOT / judge.folder).is_dir() and (not wanted or judge.folder.lower() in wanted):
-            generate(judge)
+        if not (ROOT / judge.folder).is_dir():
+            continue
+        problems = collect(judge)
+        results.append((judge, problems))
+        if not wanted or judge.folder.lower() in wanted:
+            generate(judge, problems)
+    generate_main(results)
 
 
 if __name__ == "__main__":

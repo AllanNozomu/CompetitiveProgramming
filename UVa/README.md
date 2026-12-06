@@ -4,7 +4,7 @@
 
 Solutions to [UVa Online Judge](https://onlinejudge.org/) problems.
 
-My [uHunt](https://uhunt.onlinejudge.org/id/849338)
+My [profile](https://uhunt.onlinejudge.org/id/849338)
 
 ## Statistics
 

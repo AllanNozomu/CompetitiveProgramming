@@ -6,7 +6,7 @@ My accepted Leetcode submissions. Some of them are premium (:lock:) problems, so
 
 Problem metadata (id, difficulty, premium) lives in `problems.json`; add an entry there for new problems.
 
-User: [allannozomu](https://leetcode.com/allannozomu/)
+My [profile](https://leetcode.com/allannozomu/)
 
 ## Statistics
 
