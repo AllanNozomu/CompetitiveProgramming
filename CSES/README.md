@@ -1,6 +1,6 @@
 # CSES Problem Set Solutions
 
-[![forthebadge](https://forthebadge.com/images/badges/made-with-java.svg)](https://forthebadge.com)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
 Solutions to the [CSES Problem Set](https://cses.fi/problemset/), organized by topic.
 
@@ -8,7 +8,7 @@ My [profile](https://cses.fi/problemset/user/528727/)
 
 ## Statistics
 
-| Topic | Java | Total |
+| Topic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | Total |
 |---|---|---|
 | Graphs | 2 | 2 |
 | **Total** | 2 | 2 |
@@ -17,5 +17,5 @@ _2 problems. Totals count solutions per language; a problem solved in two langua
 
 ## Graphs
 
-- [1192](https://cses.fi/problemset/task/1192) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-- [1193](https://cses.fi/problemset/task/1193) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1192](https://cses.fi/problemset/task/1192) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+- [1193](https://cses.fi/problemset/task/1193) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)

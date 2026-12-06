@@ -1,12 +1,12 @@
 # OBI Solutions
 
-[![forthebadge](https://forthebadge.com/images/badges/made-with-c-plus-plus.svg)](https://forthebadge.com)
+![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 Solutions to [OBI](https://olimpiada.ic.unicamp.br/pratique/) (Olimpíada Brasileira de Informática) problems, organized by year.
 
 ## Statistics
 
-| Year | C++ | Total |
+| Year | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | Total |
 |---|---|---|
 | 2007 | 1 | 1 |
 | 2014 | 4 | 4 |
@@ -17,22 +17,22 @@ _13 problems. Totals count solutions per language; a problem solved in two langu
 
 ## 2007
 
-- colisoes — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- colisoes — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
 
 ## 2014
 
-- letras — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- semente — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- setas — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- triangulos — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- letras — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- semente — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- setas — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- triangulos — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
 
 ## 2015
 
-- arquivos — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- banco — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- coral — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- divisores — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- lapis — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- metro — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- palitos — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-- quebra — ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+- arquivos — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- banco — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- coral — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- divisores — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- lapis — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- metro — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- palitos — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+- quebra — ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)

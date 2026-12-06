@@ -1,6 +1,6 @@
 # CompetitiveProgramming
 
-[![forthebadge](https://forthebadge.com/badges/works-on-my-machine.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-c.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-c-plus-plus.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-java.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-python.svg)](https://forthebadge.com)
+![Works on my machine](https://img.shields.io/badge/works%20on-my%20machine-success?style=for-the-badge) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 This repository contains my AC code (probably, need to check) from different competitive programming online judges, olympiads and technical interview training platforms.
 
@@ -8,7 +8,7 @@ This repository contains my AC code (probably, need to check) from different com
 
 ## Judges
 
-| Judge | Solutions | C | C++ | Java | Python | Problems |
+| Judge | Solutions | ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Problems |
 |---|---|---|---|---|---|---|
 | [Leetcode](https://leetcode.com/) | [Leetcode/](Leetcode/README.md) | 0 | 184 | 0 | 22 | 198 |
 | [Beecrowd (formerly URI)](https://judge.beecrowd.com/) | [URI/](URI/README.md) | 10 | 27 | 64 | 13 | 103 |

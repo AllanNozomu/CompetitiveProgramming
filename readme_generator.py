@@ -16,16 +16,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-# extension -> (language name, inline badge, forthebadge slug)
+# extension -> (language name, badge); colors/logos from https://github.com/Ileriayo/markdown-badges
 LANGUAGES = {
-    ".c": ("C", "![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)", "c"),
-    ".cpp": ("C++", "![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)", "c-plus-plus"),
-    ".go": ("Go", "![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)", "go"),
-    ".java": ("Java", "![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)", "java"),
-    ".py": ("Python", "![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)", "python"),
+    ".c": ("C", "![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)"),
+    ".cpp": ("C++", "![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)"),
+    ".go": ("Go", "![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white)"),
+    ".java": ("Java", "![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)"),
+    ".py": ("Python", "![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54)"),
 }
-BADGE = {name: badge for name, badge, _ in LANGUAGES.values()}
-MADE_WITH = {name: slug for name, _, slug in LANGUAGES.values()}
+BADGE = {name: badge for name, badge in LANGUAGES.values()}
+# Page headers use the bigger "for-the-badge" style; tables and listings use flat-square
+HEADER_BADGE = {name: badge.replace("style=flat-square", "style=for-the-badge") for name, badge in LANGUAGES.values()}
+WORKS_ON_MY_MACHINE = "![Works on my machine](https://img.shields.io/badge/works%20on-my%20machine-success?style=for-the-badge)"
 
 
 @dataclass
@@ -55,6 +57,7 @@ class Judge:
     site = ""  # judge home page
     profile = None  # my profile on the judge
     profile_note = None  # optional text shown next to the profile link
+    badge = None  # optional markdown-badges image for the judge
     title = ""
     intro = ""
     group_label = "Group"
@@ -141,6 +144,7 @@ class Codeforces(Judge):
     name = "Codeforces"
     site = "https://codeforces.com/"
     profile = "https://codeforces.com/profile/allannozomu"
+    badge = "![Codeforces](https://img.shields.io/badge/Codeforces-%23445f9d.svg?style=for-the-badge&logo=Codeforces&logoColor=white)"
     title = "Codeforces Solutions"
     intro = "Solutions to [Codeforces](https://codeforces.com/) problems, organized by contest."
     group_label = "Contest"
@@ -181,6 +185,7 @@ class GeeksForGeeks(Judge):
     name = "GeeksforGeeks"
     site = "https://www.geeksforgeeks.org/explore"
     profile = "https://www.geeksforgeeks.org/profile/allannozomufukasawa"
+    badge = "![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-%232F8D46.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)"
     title = "GeeksforGeeks Solutions"
     intro = "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems."
     single_group = True
@@ -231,6 +236,7 @@ class Leetcode(Judge):
     name = "Leetcode"
     site = "https://leetcode.com/"
     profile = "https://leetcode.com/allannozomu/"
+    badge = "![LeetCode](https://img.shields.io/badge/LeetCode-%23000000.svg?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)"
     title = "Leetcode Solutions"
     group_label = "Difficulty"
     difficulties = ["Easy", "Medium", "Hard", "Unknown"]
@@ -300,7 +306,7 @@ def collect(judge):
 
 
 def stats_table(judge, problems, languages):
-    header = ["" if judge.single_group else judge.group_label] + languages + ["Total"]
+    header = ["" if judge.single_group else judge.group_label] + [BADGE[l] for l in languages] + ["Total"]
     lines = ["## Statistics", "", "| " + " | ".join(header) + " |", "|" + "|".join(["---"] * len(header)) + "|"]
 
     def row(label, subset):
@@ -318,10 +324,7 @@ def stats_table(judge, problems, languages):
 
 
 def made_with_badges(languages):
-    return " ".join(
-        f"[![forthebadge](https://forthebadge.com/images/badges/made-with-{MADE_WITH[lang]}.svg)](https://forthebadge.com)"
-        for lang in languages
-    )
+    return " ".join(HEADER_BADGE[lang] for lang in languages)
 
 
 def write(path, lines):
@@ -335,7 +338,10 @@ def generate(judge, problems):
     intro = judge.intro
     if judge.profile:
         intro += f"\n\nMy [profile]({judge.profile})"
-    lines = [f"# {judge.title}", "", made_with_badges(languages), "", intro, ""]
+    badges = made_with_badges(languages)
+    if judge.badge:
+        badges = f"[{judge.badge}]({judge.profile or judge.site}) {badges}"
+    lines = [f"# {judge.title}", "", badges, "", intro, ""]
     lines += stats_table(judge, problems, languages)
     lines += judge.render_problems(problems, languages)
     write(ROOT / judge.folder / "README.md", lines)
@@ -350,8 +356,7 @@ def generate_main(results):
     lines = [
         "# CompetitiveProgramming",
         "",
-        "[![forthebadge](https://forthebadge.com/badges/works-on-my-machine.svg)](https://forthebadge.com) "
-        + made_with_badges(languages),
+        WORKS_ON_MY_MACHINE + " " + made_with_badges(languages),
         "",
         "This repository contains my AC code (probably, need to check) from different competitive programming "
         "online judges, olympiads and technical interview training platforms.",
@@ -361,7 +366,7 @@ def generate_main(results):
         "## Judges",
         "",
     ]
-    header = ["Judge", "Solutions"] + languages + ["Problems"]
+    header = ["Judge", "Solutions"] + [BADGE[l] for l in languages] + ["Problems"]
     lines += ["| " + " | ".join(header) + " |", "|" + "|".join(["---"] * len(header)) + "|"]
     lang_totals = defaultdict(int)
     for judge, problems in sorted(results, key=lambda r: -len(r[1])):
