@@ -10,11 +10,12 @@ My [profile](https://cses.fi/problemset/user/528727/)
 
 | Topic | Java | Total |
 |---|---|---|
-| Graphs | 1 | 1 |
-| **Total** | 1 | 1 |
+| Graphs | 2 | 2 |
+| **Total** | 2 | 2 |
 
-_1 problem. Totals count solutions per language; a problem solved in two languages counts twice._
+_2 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## Graphs
 
 - [1192](https://cses.fi/problemset/task/1192) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+- [1193](https://cses.fi/problemset/task/1193) — ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
