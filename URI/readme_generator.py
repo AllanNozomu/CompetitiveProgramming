@@ -134,6 +134,8 @@ for language in all_languages:
 total_row.append(str(grand_total))
 
 lines.append("| " + " | ".join(total_row) + " |")
+lines.append("")
+lines.append("_Totals count solutions per language; a problem solved in two languages counts twice._")
 
 # Generate detailed problem lists
 for category, problems in category_problems.items():
@@ -148,7 +150,9 @@ for category, problems in category_problems.items():
         f"https://judge.beecrowd.com/pt/problems/index/{category_number}"
     )
 
+    lines.append("")
     lines.append(f"## [{category_name}]({category_url})")
+    lines.append("")
 
     # List problems numerically
     for problem_number in sorted(problems):

@@ -2,18 +2,24 @@
 
 [![forthebadge](https://forthebadge.com/badges/works-on-my-machine.svg)](https://forthebadge.com)
 
-This repository contains my AC code (Probably, need to check) from different Competitive Programming online judges, olympiads and techinical interview trainning platforms.
-It contains information from the following judges:
+This repository contains my AC code (probably, need to check) from different competitive programming online judges, olympiads and technical interview training platforms.
+It contains solutions from the following judges:
 
 - [Codeforces](https://codeforces.com/)
-- [URI](https://www.urionlinejudge.com.br/)
+- [Beecrowd (formerly URI)](https://judge.beecrowd.com/) — see [URI/README.md](URI/README.md)
 - [OBI](https://olimpiada.ic.unicamp.br/pratique/)
-- [Leetcode](https://leetcode.com/)
+- [Leetcode](https://leetcode.com/) — see [Leetcode/README.md](Leetcode/README.md)
 - [UVa](https://onlinejudge.org/)
+- [CSES](https://cses.fi/problemset/)
+- [Kattis](https://open.kattis.com/)
 
 ## Profile accounts
 
 - [Codeforces](http://codeforces.com/profile/allannozomu)
-- [URI](https://judge.beecrowd.com/pt/profile/54716)
+- [Beecrowd](https://judge.beecrowd.com/pt/profile/54716)
 - [Leetcode](https://leetcode.com/allannozomu/)
-- [UVa UHunt](https://uhunt.onlinejudge.org/id/849338) -- I think I lost access to it and cannot recover the login/pass
+- [UVa uHunt](https://uhunt.onlinejudge.org/id/849338) — I think I lost access to it and cannot recover the login/password.
+
+## Tools
+
+- `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.

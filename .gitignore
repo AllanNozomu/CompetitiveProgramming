@@ -1,6 +1,9 @@
 in*
 CP.code-workspace
 out*
+ouput
+__pycache__/
+*.exe
 *.out
 *.o
 *.class
