@@ -12,6 +12,7 @@ It contains solutions from the following judges:
 - [UVa](https://onlinejudge.org/)
 - [CSES](https://cses.fi/problemset/)
 - [Kattis](https://open.kattis.com/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/explore)
 
 ## Profile accounts
 
@@ -20,6 +21,7 @@ It contains solutions from the following judges:
 - [Leetcode](https://leetcode.com/allannozomu/)
 - [CSES](https://cses.fi/problemset/user/528727/)
 - [Kattis](https://open.kattis.com/users/allan-nozomu-fukasawaa-2490)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 - [UVa uHunt](https://uhunt.onlinejudge.org/id/849338) — I think I lost access to it and cannot recover the login/password.
 
 ## Tools

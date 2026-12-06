@@ -45,8 +45,8 @@ def problem_id(path):
 
     if judge == "Leetcode":  # Leetcode/res/<Title>/<n>.ext
         return (judge, p.parts[2]) if len(p.parts) >= 4 else None
-    if judge == "Kattis":  # Kattis/<name>/<n>.ext
-        return (judge, p.parts[1]) if len(p.parts) >= 3 else None
+    if judge in ("Kattis", "GeeksForGeeks"):  # <judge>/<name>/<n>.ext
+        return (judge, p.parts[1] if len(p.parts) >= 3 else p.stem)
     if judge == "Codeforces":  # Codeforces/<contest>/<letter>.ext
         return (judge, p.parts[1] + p.stem) if len(p.parts) >= 3 else None
 

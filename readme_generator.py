@@ -169,6 +169,21 @@ class Kattis(Judge):
         return Problem("", name, name, f"https://open.kattis.com/problems/{name}")
 
 
+class GeeksForGeeks(Judge):
+    folder = "GeeksForGeeks"
+    title = "GeeksforGeeks Solutions"
+    intro = (
+        "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems.\n\n"
+        "My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)"
+    )
+    single_group = True
+
+    def parse(self, parts):
+        # <slug>/<file> or <slug>.<ext>
+        slug = parts[0] if len(parts) == 2 else Path(parts[0]).stem
+        return Problem("", slug, slug, f"https://www.geeksforgeeks.org/problems/{slug}/1")
+
+
 class UVa(Judge):
     folder = "UVa"
     title = "UVa Online Judge Solutions"
@@ -250,7 +265,7 @@ class Leetcode(Judge):
         return lines
 
 
-JUDGES = [URI(), CSES(), Codeforces(), Kattis(), UVa(), OBI(), Leetcode()]
+JUDGES = [URI(), CSES(), Codeforces(), Kattis(), GeeksForGeeks(), UVa(), OBI(), Leetcode()]
 
 # ---------------------------------------------------------------- generic
 
