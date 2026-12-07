@@ -10,13 +10,27 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 
 | Topic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | Total |
 |---|---|---|
-| Graph Basic | 3 | 3 |
-| **Total** | 3 | 3 |
+| Graph Basic | 2 | 2 |
+| Graph Easy | 1 | 1 |
+| Graph Hard | 1 | 1 |
+| Graph Medium | 1 | 1 |
+| **Total** | 5 | 5 |
 
-_3 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_5 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## Graph Basic
 
-- [alien-dictionary](https://www.geeksforgeeks.org/problems/alien-dictionary/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [check-if-there-is-a-direct-edge-between-two-vertices](https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [print-adjacency-list](https://www.geeksforgeeks.org/problems/print-adjacency-list/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+
+## Graph Easy
+
+- [shortest-path-from-1-to-n](https://www.geeksforgeeks.org/problems/shortest-path-from-1-to-n/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+
+## Graph Hard
+
+- [alien-dictionary](https://www.geeksforgeeks.org/problems/alien-dictionary/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+
+## Graph Medium
+
+- [detect-cycle-in-a-directed-graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
