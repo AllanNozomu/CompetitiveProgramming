@@ -34,5 +34,6 @@ _Language columns count solutions; a problem solved in two languages counts in b
 
 ## Tools
 
+- `new_problem.py` — creates the folder/file for a new solution from the problem URL, using the judge's `_template/` starter files.
 - `readme_generator.py` — regenerates this README and the README of every judge folder.
 - `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.

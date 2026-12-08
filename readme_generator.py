@@ -305,7 +305,10 @@ def collect(judge):
     for file in sorted(base.rglob("*")):
         if not file.is_file() or file.suffix.lower() not in LANGUAGES:
             continue
-        problem = judge.parse(file.relative_to(base).parts)
+        parts = file.relative_to(base).parts
+        if "_template" in parts:  # starter files used by new_problem.py
+            continue
+        problem = judge.parse(parts)
         if problem is None:
             continue
         problem = problems.setdefault((problem.group, problem.label), problem)
@@ -396,6 +399,8 @@ def generate_main(results):
         "",
         "## Tools",
         "",
+        "- `new_problem.py` — creates the folder/file for a new solution from the problem URL, "
+        "using the judge's `_template/` starter files.",
         "- `readme_generator.py` — regenerates this README and the README of every judge folder.",
         "- `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.",
     ]

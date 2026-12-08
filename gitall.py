@@ -40,6 +40,8 @@ def problem_id(path):
     p = PurePosixPath(path)
     if p.suffix.lower() not in SOURCE_EXTENSIONS or len(p.parts) < 2:
         return None
+    if "_template" in p.parts:  # starter files used by new_problem.py
+        return None
 
     judge = p.parts[0]
 
