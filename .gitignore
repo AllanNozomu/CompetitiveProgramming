@@ -14,3 +14,6 @@ Makefile
 template.cpp
 !off/template.cpp
 .vscode
+
+# Codeforces API credentials (codeforces_sync.py)
+.env

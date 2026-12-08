@@ -30,7 +30,6 @@ typedef vector<pii> vii;
 typedef vector<vector<int>> vvi;
 typedef vector<vector<pii>> vvii;
 
-#define umap unordered_map;
 #define mkp(a,b) make_pair(a,b)
 #define spc " "
 #define all(container) container.begin(), container.end()
@@ -42,8 +41,7 @@ void check_time(){
     cout << "Time taken " << ((double)t)/CLOCKS_PER_SEC << "s" << endl ;
 }
 
-template <typename C, typename D>
-void print_pair(const pair<C, D> & par){
+void print_pair(const pii & par){
     if (!debug) return;
     cout << "(" << par.first << spc << par.second << ")" << spc;
 }
@@ -92,61 +90,19 @@ void print_matrix(const C &data){
 
 int main()
 {
-    std::ios::sync_with_stdio(false);bool debug = false;
-
     std::ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int n, count = 0;
-    string line;
-    cin >> n;
-    vi counter = vi(n);
-    cin >> line;
+    int a, b, c, n;
 
-    if (n % 2){
-        cout << 0 << endl;
-        return 0;
-    }
+    cin >> a >> b >> c >> n;
 
-    counter[0] = 1;
-    for (int i = 1; i < n; ++i){
-        if (line[i] == '('){
-            counter[i] = counter[i - 1] + 1;
-        } else {
-            counter[i] = counter[i - 1] - 1;
-        }
-    }
-    if (counter[n-1] == -2) {
-        reverse(line.begin(), line.end());
-        counter[0] = 1;
-        line[0] =  line[0] == '(' ? ')' : '(';
-        for (int i = 1; i < n; ++i){
-            if (line[i] == ')'){
-                line[i] = '(';
-                counter[i] = counter[i - 1] + 1;
-            } else {
-                line[i] = ')';
-                counter[i] = counter[i - 1] - 1;
-            }
-        }
-    }
-    for (auto c : counter){
-        if (c < 0){
-            cout << 0 << endl;
-            return 0;
-        }
-    }
-    if (counter[n-1] == 2){
-        int i;
-        for (i = n-1; i >= 0 && counter[i] != 1; --i);
-        for (i = i + 1; i < n; ++i){
-            if (line[i] == '(')
-                ++count;
-        }
-        cout << count << endl;
+    int total = a + b - c;
+    if (c > a || c > b){
+        cout << -1 << endl;
+    } else if (n - total >= 1){
+        cout << n - total << endl;
     } else {
-        cout << 0 << endl;
+        cout << -1 << endl;
     }
-
-    return 0;
 }

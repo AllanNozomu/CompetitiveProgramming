@@ -21,6 +21,7 @@ LANGUAGES = {
     ".c": ("C", "![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)"),
     ".cpp": ("C++", "![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)"),
     ".go": ("Go", "![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white)"),
+    ".kt": ("Kotlin", "![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white)"),
     ".java": ("Java", "![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)"),
     ".py": ("Python", "![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54)"),
 }
@@ -153,7 +154,7 @@ class Codeforces(Judge):
         if len(parts) != 2:
             return None
         contest, index = parts[0], Path(parts[1]).stem
-        return Problem(contest, index, f"{contest}{index}", f"https://codeforces.com/contest/{contest}/problem/{index}")
+        return Problem(contest, index, f"{contest}{index}", f"{self.group_url(contest)}/problem/{index}")
 
     def group_order(self, group):
         return (num(group), group)
@@ -162,7 +163,8 @@ class Codeforces(Judge):
         return f"Contest {group}"
 
     def group_url(self, group):
-        return f"https://codeforces.com/contest/{group}"
+        kind = "gym" if num(group) >= 100000 else "contest"  # gym contest ids start at 100000
+        return f"https://codeforces.com/{kind}/{group}"
 
 
 class Kattis(Judge):
@@ -401,6 +403,8 @@ def generate_main(results):
         "",
         "- `new_problem.py` — creates the folder/file for a new solution from the problem URL, "
         "using the judge's `_template/` starter files.",
+        "- `codeforces_sync.py` — downloads accepted Codeforces submissions that are not in the repository yet "
+        "(API credentials in a git-ignored `.env`).",
         "- `readme_generator.py` — regenerates this README and the README of every judge folder.",
         "- `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.",
     ]

@@ -1,6 +1,21 @@
-bool debug = false;
+bool debug = true;
 
-#include<bits/stdc++.h>
+#include<vector>
+#include<stack>
+#include<queue>
+#include<deque>
+#include<bitset>
+#include<set>
+#include<string>
+#include<iostream>
+#include<algorithm>
+#include<map>
+#include<unordered_map>
+#include<stdlib.h>
+#include<string.h>
+#include<stdio.h>
+#include<math.h>
+#include<time.h>
 
 using namespace std;
 
@@ -10,8 +25,8 @@ typedef pair<ll, ll> pll;
 
 typedef vector<int> vi;
 typedef vector<string> vs;
-typedef vector<ll> vl;
 typedef vector<pii> vii;
+typedef vector<ll> vl;
 typedef vector<vector<int>> vvi;
 typedef vector<vector<pii>> vvii;
 
@@ -20,7 +35,6 @@ typedef vector<vector<pii>> vvii;
 #define all(container) container.begin(), container.end()
 
 clock_t t = clock();
-
 void check_time(){
     t = clock() - t;
     cout << "Time taken " << ((double)t)/CLOCKS_PER_SEC << "s" << endl ;
@@ -78,16 +92,24 @@ int main()
     std::ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int a, b, c, n;
+    int N, P;
+    vi times;
+    vi time_paint;
 
-    cin >> a >> b >> c >> n;
+    cin >> N >> P;
+    times = vi(P);
+    time_paint = vi(P);
 
-    int total = a + b - c;
-    if (c > a || c > b){
-        cout << -1 << endl;
-    } else if (n - total >= 1){
-        cout << n - total << endl;
-    } else {
-        cout << -1 << endl;
-    }
+    for (int i = 0 ; i < N; ++i){
+        for (int j = 0 ; j < P; ++j){
+            cin >> time_paint[j];
+
+            int now = 0;
+            if (j > 0){
+                now = times[j-1];
+            }
+            times[j] = max(now + time_paint[j], times[j] + time_paint[j]);
+        }
+        cout << times[P - 1] << spc;
+    }cout << endl;
 }
