@@ -4,7 +4,7 @@
 
 This repository contains my AC code (probably, need to check) from different competitive programming online judges, olympiads and technical interview training platforms.
 
-**Total solved: 394 problems.**
+**Total solved: 395 problems.**
 
 ## Judges
 
@@ -15,10 +15,10 @@ This repository contains my AC code (probably, need to check) from different com
 | [Codeforces](https://codeforces.com/) | [Codeforces/](Codeforces/README.md) | 0 | 52 | 0 | 6 | 1 | 59 |
 | [OBI](https://olimpiada.ic.unicamp.br/pratique/) | [OBI/](OBI/README.md) | 0 | 13 | 0 | 0 | 0 | 13 |
 | [UVa](https://onlinejudge.org/) | [UVa/](UVa/README.md) | 0 | 11 | 0 | 0 | 0 | 11 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 7 | 0 | 0 | 7 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 8 | 0 | 0 | 8 |
 | [CSES](https://cses.fi/problemset/) | [CSES/](CSES/README.md) | 0 | 0 | 2 | 0 | 0 | 2 |
 | [Kattis](https://open.kattis.com/) | [Kattis/](Kattis/README.md) | 0 | 0 | 0 | 0 | 1 | 1 |
-| **Total** |  | 10 | 287 | 73 | 6 | 37 | **394** |
+| **Total** |  | 10 | 287 | 74 | 6 | 37 | **395** |
 
 _Language columns count solutions; a problem solved in two languages counts in both._
 

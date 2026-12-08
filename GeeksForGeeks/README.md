@@ -14,9 +14,10 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 | Graph Easy | 2 | 2 |
 | Graph Hard | 1 | 1 |
 | Graph Medium | 2 | 2 |
-| **Total** | 7 | 7 |
+| Trie Easy | 1 | 1 |
+| **Total** | 8 | 8 |
 
-_7 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_8 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## Graph Basic
 
@@ -36,3 +37,7 @@ _7 problems. Totals count solutions per language; a problem solved in two langua
 
 - [detect-cycle-in-a-directed-graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [rotten-oranges2536](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+
+## Trie Easy
+
+- [unique-rows-in-boolean-matrix](https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
