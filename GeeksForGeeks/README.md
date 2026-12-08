@@ -11,12 +11,12 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 | Topic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | Total |
 |---|---|---|
 | Graph Basic | 2 | 2 |
-| Graph Easy | 1 | 1 |
+| Graph Easy | 2 | 2 |
 | Graph Hard | 1 | 1 |
-| Graph Medium | 1 | 1 |
-| **Total** | 5 | 5 |
+| Graph Medium | 2 | 2 |
+| **Total** | 7 | 7 |
 
-_5 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_7 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## Graph Basic
 
@@ -25,6 +25,7 @@ _5 problems. Totals count solutions per language; a problem solved in two langua
 
 ## Graph Easy
 
+- [bfs-traversal-of-graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [shortest-path-from-1-to-n](https://www.geeksforgeeks.org/problems/shortest-path-from-1-to-n/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 
 ## Graph Hard
@@ -34,3 +35,4 @@ _5 problems. Totals count solutions per language; a problem solved in two langua
 ## Graph Medium
 
 - [detect-cycle-in-a-directed-graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+- [rotten-oranges2536](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
