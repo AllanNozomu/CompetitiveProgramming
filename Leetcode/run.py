@@ -1,41 +1,13 @@
 #!/usr/bin/env python3
-"""Compile and run a LeetCode Java solution locally.
+"""Compile and run a LeetCode solution (C++, Java or Python 3) locally.
 
-LeetCode solutions have no main(): this script generates one. It copies the
-solution to Leetcode/build/, adds the imports LeetCode provides (java.util.*,
-...) and ListNode / TreeNode when the solution uses them without defining
-them, writes Leetcode/build/Main.java, compiles everything with javac and runs it.
-
-Usage:
-    python3 Leetcode/run.py SOLUTION [--input FILE] [--output FILE] [--method NAME] [--class NAME]
-
-SOLUTION is a .java file, a problem folder (its highest-numbered .java is used)
-or a problem title, e.g. "Two Sum" for Leetcode/res/Two Sum/.
-
-Input is written as in LeetCode's testcase box: one line per parameter, in
-LeetCode/JSON notation. Several test cases can follow each other:
-    [2,7,11,15]
-    9
-    [3,2,4]
-    6
-A String parameter can also be typed without quotes (the whole line is used).
-Each result is printed on its own line, in LeetCode notation ([0,1], "abc",
-true, 2.50000, ...). A void method prints its first parameter after the call
-(in-place problems such as "Rotate Image").
-
-Design problems (a class with a constructor instead of Solution) take LeetCode's
-two lines per test: ["MinStack","push","getMin"] then [[],[-2],[]].
-
---input FILE   read the input from FILE (otherwise type it; Ctrl+D ends it)
---output FILE  write the output to FILE (otherwise it is printed)
---method NAME  method to call (default: the first public method of Solution)
---class NAME   class to test in a design problem (default: detected)
-
-The generated Main.java stays in Leetcode/build/ (git-ignored); after a run it
-can be started again with:  java -cp Leetcode/build Main
+LeetCode solutions have no main(): this script generates one in Leetcode/build/
+(git-ignored), compiles it with the solution and runs it. See NOTATION below
+(also shown by --help) for the input format.
 """
 
 import argparse
+import ast
 import os
 import re
 import shutil
@@ -47,11 +19,67 @@ HERE = Path(__file__).resolve().parent
 RES = HERE / "res"
 BUILD = HERE / "build"
 
-# What LeetCode imports for Java solutions; put on the first line so line numbers stay the same
-IMPORTS = ("import java.util.*; import java.util.function.*; import java.util.stream.*; "
-           "import java.math.*; import java.io.*; ")
+LANGUAGES = {"cpp": "C++", "java": "Java", "py": "Python 3"}
+NODE_CLASSES = ("ListNode", "TreeNode", "Node")
 
-LIST_NODE = """public class ListNode {
+USAGE_NOTES = r"""
+choosing the solution:
+  SOLUTION is a solution file, a problem folder or a problem title, e.g. "Two Sum"
+  for Leetcode/res/Two Sum/. In a folder the highest-numbered file of each language
+  is used (1.cpp, 2.cpp -> 2.cpp). When the folder has solutions in more than one
+  language, you are asked which one to test (or pass --lang cpp|java|py).
+  The method called is the first public method of class Solution (or --method NAME).
+
+input and output: LeetCode notation
+  Write the input the way LeetCode shows it in the Testcase box: it is JSON.
+    - one line per parameter, in the order the method takes them
+    - numbers:  9   -3   2.5           booleans:  true  false
+    - strings and chars in double quotes:  "abc"  "a"
+      (a String parameter may also be typed without quotes: the whole line is used)
+    - arrays / lists in brackets:  [1,2,3]     2D:  [[1,2],[3,4]]
+    - a missing value:  null
+    - ListNode as a list:  [1,2,3]  means 1 -> 2 -> 3
+    - TreeNode in level order, null for a missing child:
+          [3,9,20,null,null,15,7]  is     3
+                                         / \
+                                        9   20
+                                           /  \
+                                          15   7
+  Several test cases can follow each other, e.g. for twoSum(int[] nums, int target):
+      [2,7,11,15]
+      9
+      [3,2,4]
+      6
+  Each result is printed on its own line in the same notation: [0,1]  "abc"  true
+  2.50000 (5 decimals, like LeetCode). A void method (in-place problems such as
+  "Rotate Image") prints its first parameter after the call.
+
+  Design problems (a class with a constructor instead of Solution, e.g. MinStack)
+  take two lines per test: the operations, then the arguments of each one:
+      ["MinStack","push","push","getMin"]
+      [[],[-2],[0],[]]
+  and print one result per operation, null for those that return nothing:
+      [null,null,null,-2]
+
+  So a problem's example input can be copied from LeetCode as it is.
+
+examples:
+  python3 Leetcode/run.py "Two Sum"                               type the input (Ctrl+D ends it)
+  python3 Leetcode/run.py "Two Sum" --input in.txt                read it from a file
+  python3 Leetcode/run.py "Two Sum" -i in.txt -o out.txt          and write the output to a file
+  python3 Leetcode/run.py "Leetcode/res/Word Search/1.java"
+
+The generated files stay in Leetcode/build/; the last build can be run again with
+  C++: Leetcode/build/main    Java: java -cp Leetcode/build Main    Python: python3 Leetcode/build/main.py
+"""
+
+# ================================================================ Java
+
+# What LeetCode imports for Java solutions; put on the first line so line numbers stay the same
+JAVA_IMPORTS = ("import java.util.*; import java.util.function.*; import java.util.stream.*; "
+                "import java.math.*; import java.io.*; ")
+
+JAVA_LIST_NODE = """public class ListNode {
     public int val;
     public ListNode next;
     public ListNode() {}
@@ -60,7 +88,7 @@ LIST_NODE = """public class ListNode {
 }
 """
 
-TREE_NODE = """public class TreeNode {
+JAVA_TREE_NODE = """public class TreeNode {
     public int val;
     public TreeNode left;
     public TreeNode right;
@@ -70,7 +98,7 @@ TREE_NODE = """public class TreeNode {
 }
 """
 
-MAIN = r"""// Generated by Leetcode/run.py: reads LeetCode-style input, calls the solution, prints the result.
+JAVA_MAIN = r"""// Generated by Leetcode/run.py: reads LeetCode-style input, calls the solution, prints the result.
 import java.io.*;
 import java.lang.reflect.*;
 import java.util.*;
@@ -109,7 +137,10 @@ public class Main {
             }
             Object result = m.invoke(newInstance(cls), argv);
             boolean isVoid = m.getReturnType() == void.class;
-            out.println(isVoid ? (argv.length > 0 ? format(argv[0]) : "null") : format(result));
+            String rt = m.getReturnType().getSimpleName();
+            boolean node = rt.equals("ListNode") || rt.equals("TreeNode");
+            out.println(isVoid ? (argv.length > 0 ? format(argv[0]) : "null")
+                    : result == null && node ? "[]" : format(result));
         } while (types.length > 0);
     }
 
@@ -481,174 +512,1119 @@ public class Main {
 """
 
 
-# ---------------------------------------------------------------- finding the solution
+# ================================================================ C++
+
+CPP_LIST_NODE = """struct ListNode {
+    int val;
+    ListNode *next;
+    ListNode() : val(0), next(nullptr) {}
+    ListNode(int x) : val(x), next(nullptr) {}
+    ListNode(int x, ListNode *next) : val(x), next(next) {}
+};"""
+
+CPP_TREE_NODE = """struct TreeNode {
+    int val;
+    TreeNode *left;
+    TreeNode *right;
+    TreeNode() : val(0), left(nullptr), right(nullptr) {}
+    TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+    TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+};"""
+
+CPP_HEADER = r'''// Generated by Leetcode/run.py: LeetCode-style input/output for C++ solutions.
+#pragma once
+#include <bits/stdc++.h>
+using namespace std;
+
+namespace leetio {
+
+// A parsed input value (JSON-like)
+struct J {
+    enum Kind { NUL, BOOL, NUM, STR, ARR } kind = NUL;
+    bool b = false;
+    string s;           // number text or string value
+    vector<J> items;    // list items
+};
+
+class Parser {
+    const string& s;
+    size_t i = 0;
+
+public:
+    explicit Parser(const string& text) : s(text) {}
+
+    J parse() {
+        J v = value();
+        skip();
+        if (i < s.size()) fail("unexpected text");
+        return v;
+    }
+
+private:
+    [[noreturn]] void fail(const string& msg) const {
+        throw invalid_argument(msg + " at column " + to_string(i + 1) + " of: " + s);
+    }
+
+    void skip() { while (i < s.size() && isspace((unsigned char) s[i])) i++; }
+
+    bool word(const char* w) {
+        size_t n = strlen(w);
+        if (s.compare(i, n, w) != 0) return false;
+        i += n;
+        return true;
+    }
+
+    J value() {
+        skip();
+        if (i >= s.size()) fail("missing value");
+        J v;
+        if (s[i] == '[') {
+            i++;
+            v.kind = J::ARR;
+            skip();
+            if (i < s.size() && s[i] == ']') { i++; return v; }
+            while (true) {
+                v.items.push_back(value());
+                skip();
+                if (i >= s.size()) fail("missing ]");
+                char d = s[i++];
+                if (d == ']') return v;
+                if (d != ',') fail("expected , or ]");
+            }
+        }
+        if (s[i] == '"') { v.kind = J::STR; v.s = str(); return v; }
+        if (word("true")) { v.kind = J::BOOL; v.b = true; return v; }
+        if (word("false")) { v.kind = J::BOOL; return v; }
+        if (word("null")) return v;
+        size_t start = i;
+        while (i < s.size() && s[i] != ',' && s[i] != ']') i++;
+        string tok = s.substr(start, i - start);
+        while (!tok.empty() && isspace((unsigned char) tok.back())) tok.pop_back();
+        static const regex number(R"([-+]?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?)");
+        v.kind = regex_match(tok, number) ? J::NUM : J::STR;  // a bare word is read as a string
+        v.s = tok;
+        return v;
+    }
+
+    string str() {
+        string out;
+        i++;  // opening quote
+        while (i < s.size()) {
+            char c = s[i++];
+            if (c == '"') return out;
+            if (c != '\\' || i >= s.size()) { out += c; continue; }
+            char e = s[i++];
+            switch (e) {
+                case 'n': out += '\n'; break;
+                case 't': out += '\t'; break;
+                case 'r': out += '\r'; break;
+                case 'b': out += '\b'; break;
+                case 'f': out += '\f'; break;
+                case 'u': {
+                    unsigned cp = stoul(s.substr(i, 4), nullptr, 16);
+                    i += 4;
+                    if (cp < 0x80) out += char(cp);
+                    else if (cp < 0x800) { out += char(0xC0 | (cp >> 6)); out += char(0x80 | (cp & 0x3F)); }
+                    else { out += char(0xE0 | (cp >> 12)); out += char(0x80 | ((cp >> 6) & 0x3F)); out += char(0x80 | (cp & 0x3F)); }
+                    break;
+                }
+                default: out += e;
+            }
+        }
+        fail("missing closing quote");
+    }
+};
+
+// ------------------------------------------------------------ type traits
+
+template <class T, class = void> struct has_next : false_type {};
+template <class T> struct has_next<T, void_t<decltype(declval<T&>().next)>> : true_type {};
+template <class T, class = void> struct has_left : false_type {};
+template <class T> struct has_left<T, void_t<decltype(declval<T&>().left)>> : true_type {};
+template <class T, class = void> struct is_iterable : false_type {};
+template <class T>
+struct is_iterable<T, void_t<decltype(begin(declval<T&>())), decltype(end(declval<T&>()))>> : true_type {};
+template <class T> struct is_pair : false_type {};
+template <class A, class B> struct is_pair<pair<A, B>> : true_type {};
+template <class> inline constexpr bool always_false = false;
+
+// ------------------------------------------------------------ input -> parameter types
+
+template <class T> T conv(const J& j);
+
+template <class N> N* make_node(const J& j) {
+    using V = decltype(declval<N&>().val);
+    return new N(conv<V>(j));
+}
+
+template <class T> T conv(const J& j) {
+    if constexpr (is_same_v<T, bool>) {
+        if (j.kind == J::BOOL) return j.b;
+        return j.s == "true" || j.s == "1";
+    } else if constexpr (is_same_v<T, char>) {
+        if (j.s.empty()) throw invalid_argument("expected a character like \"a\"");
+        return j.s[0];
+    } else if constexpr (is_integral_v<T>) {
+        if (j.kind != J::NUM) throw invalid_argument("expected an integer, got: " + (j.kind == J::ARR ? string("a list") : j.s));
+        return (T) stoll(j.s);
+    } else if constexpr (is_floating_point_v<T>) {
+        if (j.kind != J::NUM) throw invalid_argument("expected a number, got: " + (j.kind == J::ARR ? string("a list") : j.s));
+        return (T) stod(j.s);
+    } else if constexpr (is_same_v<T, string>) {
+        if (j.kind == J::ARR) throw invalid_argument("expected a string, got a list");
+        return j.s;
+    } else if constexpr (is_pointer_v<T>) {
+        using N = remove_pointer_t<T>;
+        if (j.kind == J::NUL) return nullptr;
+        if (j.kind != J::ARR) throw invalid_argument("expected a list like [1,2,3]");
+        if constexpr (has_next<N>::value) {  // ListNode: [1,2,3]
+            N *head = nullptr, *tail = nullptr;
+            for (const J& e : j.items) {
+                N* n = make_node<N>(e);
+                if (!head) head = n; else tail->next = n;
+                tail = n;
+            }
+            return head;
+        } else if constexpr (has_left<N>::value) {  // TreeNode: level order with nulls
+            if (j.items.empty() || j.items[0].kind == J::NUL) return nullptr;
+            N* root = make_node<N>(j.items[0]);
+            queue<N*> q;
+            q.push(root);
+            size_t i = 1;
+            while (!q.empty() && i < j.items.size()) {
+                N* n = q.front();
+                q.pop();
+                if (i < j.items.size() && j.items[i].kind != J::NUL) { n->left = make_node<N>(j.items[i]); q.push(n->left); }
+                i++;
+                if (i < j.items.size() && j.items[i].kind != J::NUL) { n->right = make_node<N>(j.items[i]); q.push(n->right); }
+                i++;
+            }
+            return root;
+        } else {
+            static_assert(always_false<T>, "unsupported pointer parameter type");
+        }
+    } else if constexpr (is_pair<T>::value) {
+        if (j.kind != J::ARR || j.items.size() != 2) throw invalid_argument("expected a pair like [1,2]");
+        return T(conv<typename T::first_type>(j.items[0]), conv<typename T::second_type>(j.items[1]));
+    } else if constexpr (is_iterable<T>::value) {  // vector, set, deque, ...
+        if (j.kind != J::ARR) throw invalid_argument("expected a list like [1,2,3], got: " + j.s);
+        T out;
+        for (const J& e : j.items) out.insert(out.end(), conv<typename T::value_type>(e));
+        return out;
+    } else {
+        static_assert(always_false<T>, "unsupported parameter type");
+    }
+}
+
+// One input line -> parameter. A string or char can be typed without quotes (the whole line).
+template <class T> T arg(const string& line) {
+    if constexpr (is_same_v<T, string>) {
+        if (line.empty() || line[0] != '"') return line;
+    }
+    if constexpr (is_same_v<T, char>) {
+        if (line.empty() || line[0] != '"') return line.empty() ? ' ' : line[0];
+    }
+    return conv<T>(Parser(line).parse());
+}
+
+// ------------------------------------------------------------ output in LeetCode notation
+
+inline string quote(const string& s) {
+    string out = "\"";
+    for (char c : s) {
+        switch (c) {
+            case '"': out += "\\\""; break;
+            case '\\': out += "\\\\"; break;
+            case '\n': out += "\\n"; break;
+            case '\t': out += "\\t"; break;
+            case '\r': out += "\\r"; break;
+            default: out += c;
+        }
+    }
+    return out + "\"";
+}
+
+inline string join(const vector<string>& parts) {
+    string out = "[";
+    for (size_t k = 0; k < parts.size(); k++) out += (k ? "," : "") + parts[k];
+    return out + "]";
+}
+
+template <class T> string fmt(const T& v) {
+    if constexpr (is_same_v<T, bool>) {
+        return v ? "true" : "false";
+    } else if constexpr (is_same_v<T, char>) {
+        return quote(string(1, v));
+    } else if constexpr (is_integral_v<T>) {
+        return to_string(v);
+    } else if constexpr (is_floating_point_v<T>) {
+        char buf[64];
+        snprintf(buf, sizeof buf, "%.5f", (double) v);
+        return buf;
+    } else if constexpr (is_same_v<T, string>) {
+        return quote(v);
+    } else if constexpr (is_same_v<decay_t<T>, const char*> || is_same_v<decay_t<T>, char*>) {
+        return quote(string(v));
+    } else if constexpr (is_pointer_v<T>) {
+        using N = remove_cv_t<remove_pointer_t<T>>;
+        if constexpr (has_next<N>::value) {
+            vector<string> parts;
+            for (const N* n = v; n; n = n->next) {
+                if (parts.size() > 100000) { parts.push_back("...cycle"); break; }
+                parts.push_back(fmt(n->val));
+            }
+            return join(parts);
+        } else if constexpr (has_left<N>::value) {
+            vector<string> parts;
+            queue<const N*> q;
+            if (v) q.push(v);
+            while (!q.empty()) {
+                const N* n = q.front();
+                q.pop();
+                if (!n) { parts.push_back("null"); continue; }
+                parts.push_back(fmt(n->val));
+                q.push(n->left);
+                q.push(n->right);
+            }
+            while (!parts.empty() && parts.back() == "null") parts.pop_back();
+            return join(parts);
+        } else {
+            return v ? "<pointer>" : "null";
+        }
+    } else if constexpr (is_pair<T>::value) {
+        return "[" + fmt(v.first) + "," + fmt(v.second) + "]";
+    } else if constexpr (is_iterable<T>::value) {
+        vector<string> parts;
+        for (const auto& e : v) parts.push_back(fmt(e));
+        return join(parts);
+    } else {
+        static_assert(always_false<T>, "unsupported return type");
+    }
+}
+
+// ------------------------------------------------------------ helpers for main()
+
+inline bool next_line(string& line) {
+    while (getline(cin, line)) {
+        size_t a = line.find_first_not_of(" \t\r\n");
+        if (a == string::npos) continue;
+        size_t b = line.find_last_not_of(" \t\r\n");
+        line = line.substr(a, b - a + 1);
+        return true;
+    }
+    return false;
+}
+
+[[noreturn]] inline void missing(int k, const string& name) {
+    throw invalid_argument("missing input line for parameter " + to_string(k) + " (" + name + ")");
+}
+
+}  // namespace leetio
+'''
 
 
-def resolve(target):
-    """Path of the .java file for a file, a problem folder or a problem title."""
+# ================================================================ Python
+
+PY_MAIN = r'''# Generated by Leetcode/run.py: reads LeetCode-style input, calls the solution, prints the result.
+import collections
+import inspect
+import json
+import re
+import sys
+import types
+import typing
+
+SOLUTION = %SOLUTION%
+CLASS = %CLASS%
+METHOD = %METHOD%  # None: design problem (constructor + operations)
+
+# What LeetCode makes available to Python solutions
+PRELUDE = """
+from typing import *
+from collections import *
+from heapq import *
+from bisect import *
+from itertools import *
+from functools import *
+import collections, heapq, bisect, itertools, functools, math, string, re, random, operator, sys
+"""
+
+
+class ListNode:
+    def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
+
+
+class TreeNode:
+    def __init__(self, val=0, left=None, right=None):
+        self.val = val
+        self.left = left
+        self.right = right
+
+
+ns = {"__name__": "__solution__", "ListNode": ListNode, "TreeNode": TreeNode, "xrange": range, "unicode": str}
+exec(PRELUDE, ns)
+with open(SOLUTION, encoding="utf-8") as f:
+    exec(compile(f.read(), SOLUTION, "exec"), ns)  # tracebacks show the original file and lines
+
+UNIONS = (typing.Union,) + ((types.UnionType,) if hasattr(types, "UnionType") else ())
+
+
+# ------------------------------------------------------------ types
+
+def hints(func):
+    """Parameter / return types: annotations, or the ':type x:' lines of old (Python 2 style) docstrings."""
+    try:
+        found = typing.get_type_hints(func, ns)
+    except Exception:
+        found = {}
+    doc = func.__doc__ or ""
+    for name, text in re.findall(r":type\s+(\w+):\s*([^\n]+)", doc):
+        if name not in found:
+            try:
+                found[name] = eval(text.strip(), ns)
+            except Exception:
+                pass
+    if "return" not in found:
+        m = re.search(r":rtype:\s*([^\n]+)", doc)
+        if m:
+            text = m.group(1).strip()
+            if text.startswith(("void", "None")):
+                found["return"] = type(None)
+            else:
+                try:
+                    found["return"] = eval(text, ns)
+                except Exception:
+                    pass
+    if "Do not return anything" in doc:
+        found["return"] = type(None)
+    return found
+
+
+def unwrap(t):
+    """Optional[X] -> X"""
+    if typing.get_origin(t) in UNIONS:
+        args = [a for a in typing.get_args(t) if a is not type(None)]
+        return args[0] if args else None
+    return t
+
+
+def node_name(t):
+    t = unwrap(t)
+    return t.__name__ if isinstance(t, type) and t.__name__ in ("ListNode", "TreeNode") else None
+
+
+# ------------------------------------------------------------ input
+
+def next_line():
+    while True:
+        line = sys.stdin.readline()
+        if not line:
+            return None
+        if line.strip():
+            return line.strip()
+
+
+def parse_line(line, t):
+    if unwrap(t) is str and not line.startswith('"'):
+        return line  # a string typed without quotes
+    try:
+        value = json.loads(line)
+    except ValueError as e:
+        if line[:1] in "[{\"":
+            raise ValueError(f"cannot read {line!r}: {e}") from None
+        value = line  # a bare word
+    return convert(value, t)
+
+
+def make_list(values, cls):
+    head = tail = None
+    for v in values:
+        node = cls(v)
+        if head is None:
+            head = node
+        else:
+            tail.next = node
+        tail = node
+    return head
+
+
+def make_tree(values, cls):
+    if not values or values[0] is None:
+        return None
+    root = cls(values[0])
+    queue, i = collections.deque([root]), 1
+    while queue and i < len(values):
+        node = queue.popleft()
+        for side in ("left", "right"):
+            if i < len(values):
+                if values[i] is not None:
+                    child = cls(values[i])
+                    setattr(node, side, child)
+                    queue.append(child)
+                i += 1
+    return root
+
+
+def convert(v, t):
+    t = unwrap(t)
+    if v is None or t is None or t is typing.Any or t is inspect.Parameter.empty:
+        return v
+    origin = typing.get_origin(t) or t
+    if origin in (list, set, frozenset, tuple, collections.deque):
+        args = typing.get_args(t)
+        inner = args[0] if args else None
+        if not isinstance(v, list):
+            raise ValueError(f"expected a list like [1,2,3], got {fmt(v)}")
+        return origin(convert(x, inner) for x in v)
+    if t is int:
+        return int(v)
+    if t is float:
+        return float(v)
+    if t is bool:
+        return v if isinstance(v, bool) else str(v).lower() == "true"
+    if t is str:
+        return v if isinstance(v, str) else json.dumps(v)
+    if isinstance(t, type) and t.__name__ == "ListNode":
+        return make_list(v, t)
+    if isinstance(t, type) and t.__name__ == "TreeNode":
+        return make_tree(v, t)
+    return v
+
+
+# ------------------------------------------------------------ output in LeetCode notation
+
+def fmt(v):
+    if v is None:
+        return "null"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, float):
+        return f"{v:.5f}"
+    if isinstance(v, str):
+        return json.dumps(v, ensure_ascii=False)
+    if isinstance(v, dict):
+        return "{" + ",".join(f"{fmt(k)}:{fmt(x)}" for k, x in v.items()) + "}"
+    if hasattr(v, "val") and hasattr(v, "next") and not hasattr(v, "left"):
+        parts, seen = [], 0
+        while v is not None:
+            seen += 1
+            if seen > 100000:
+                parts.append("...cycle")
+                break
+            parts.append(fmt(v.val))
+            v = v.next
+        return "[" + ",".join(parts) + "]"
+    if hasattr(v, "val") and hasattr(v, "left"):
+        parts, queue = [], collections.deque([v])
+        while queue:
+            node = queue.popleft()
+            if node is None:
+                parts.append("null")
+                continue
+            parts.append(fmt(node.val))
+            queue.append(node.left)
+            queue.append(node.right)
+        while parts and parts[-1] == "null":
+            parts.pop()
+        return "[" + ",".join(parts) + "]"
+    if isinstance(v, (list, tuple, set, frozenset, collections.deque)) or inspect.isgenerator(v) or isinstance(v, map):
+        return "[" + ",".join(fmt(x) for x in v) + "]"
+    return str(v)
+
+
+def fmt_result(result, func_hints):
+    if result is None and node_name(func_hints.get("return")):
+        return "[]"  # empty list / tree
+    return fmt(result)
+
+
+# ------------------------------------------------------------ runners
+
+def parameters(func):
+    params = list(inspect.signature(func).parameters.values())
+    return params[1:] if params and params[0].name in ("self", "cls") else params
+
+
+def run_solution():
+    cls = ns[CLASS]
+    func = getattr(cls, METHOD)
+    params, h = parameters(func), hints(func)
+    void = h.get("return", object) is type(None)
+    while True:
+        values = []
+        for k, p in enumerate(params):
+            line = next_line()
+            if line is None:
+                if k == 0:
+                    return
+                raise ValueError(f"missing input line for parameter {k + 1} ({p.name})")
+            try:
+                values.append(parse_line(line, h.get(p.name)))
+            except (ValueError, TypeError) as e:
+                sys.exit(f"Input error for parameter {k + 1} ({p.name}): {e}")
+        result = getattr(cls(), METHOD)(*values)
+        if void:
+            print(fmt(values[0]) if values else "null", flush=True)
+        else:
+            print(fmt_result(result, h), flush=True)
+        if not params:
+            return
+
+
+def run_design():
+    cls = ns[CLASS]
+    while True:
+        ops_line = next_line()
+        if ops_line is None:
+            return
+        args_line = next_line()
+        if args_line is None:
+            raise ValueError(f"missing the arguments line after {ops_line}")
+        ops, all_args = json.loads(ops_line), json.loads(args_line)
+        if len(ops) != len(all_args):
+            raise ValueError(f"{len(ops)} operations but {len(all_args)} argument lists")
+        obj, out = None, []
+        for k, (op, args) in enumerate(zip(ops, all_args)):
+            if k == 0 or op == cls.__name__:
+                h = hints(cls.__init__)
+                params = parameters(cls.__init__)
+                obj = cls(*[convert(a, h.get(p.name)) for a, p in zip(args, params)])
+                out.append("null")
+            else:
+                func = getattr(cls, op)
+                h = hints(func)
+                params = parameters(func)
+                result = getattr(obj, op)(*[convert(a, h.get(p.name)) for a, p in zip(args, params)])
+                out.append("null" if h.get("return", object) is type(None) else fmt_result(result, h))
+        print("[" + ",".join(out) + "]", flush=True)
+
+
+if __name__ == "__main__":
+    if METHOD is None:
+        run_design()
+    else:
+        run_solution()
+'''
+
+
+# ================================================================ finding the solution
+
+
+def numbered(paths):
+    """Sorted so that the highest-numbered file (1, 2, 10, ...) comes last."""
+    return sorted(paths, key=lambda p: (p.stem.isdigit(), int(p.stem) if p.stem.isdigit() else 0, p.name))
+
+
+def ask_language(options, folder):
+    """Ask on the terminal (not stdin: that may be the test input) which language to test."""
+    labels = [f"{LANGUAGES[ext]} ({path.name})" for ext, path in options]
+    try:
+        # separate read / write handles: "r+" fails on a terminal (not seekable)
+        with open("/dev/tty") as tty_in, open("/dev/tty", "w") as tty:
+            tty.write(f"{folder.name} has solutions in more than one language:\n")
+            for k, label in enumerate(labels, 1):
+                tty.write(f"  {k}) {label}\n")
+            while True:
+                tty.write(f"Which one to test? [1-{len(options)}, default 1]: ")
+                tty.flush()
+                answer = tty_in.readline().strip().lower()
+                if not answer:
+                    return options[0]
+                if answer.isdigit() and 1 <= int(answer) <= len(options):
+                    return options[int(answer) - 1]
+                for ext, path in options:
+                    if answer in (ext, LANGUAGES[ext].lower(), "c++" if ext == "cpp" else ext, "python" if ext == "py" else ext):
+                        return ext, path
+                tty.write("  invalid choice\n")
+    except OSError:
+        sys.exit(f"{folder.name} has solutions in {', '.join(labels)}: choose one with --lang "
+                 f"{'|'.join(ext for ext, _ in options)}")
+
+
+def resolve(target, lang=None):
+    """(path, language) for a solution file, a problem folder or a problem title."""
     for candidate in (Path(target), RES / target):
         if candidate.is_file():
-            return candidate
+            ext = candidate.suffix.lstrip(".")
+            if ext not in LANGUAGES:
+                sys.exit(f"Unsupported language: {candidate.name} (supported: .cpp, .java, .py)")
+            return candidate, ext
         if candidate.is_dir():
-            files = sorted(candidate.glob("*.java"),
-                           key=lambda p: (not p.stem.isdigit(), int(p.stem) if p.stem.isdigit() else 0, p.name))
-            if not files:
-                sys.exit(f"No .java solution in {candidate}")
-            if len(files) > 1:
-                print(f"Using {files[-1].name} (also in the folder: {', '.join(f.name for f in files[:-1])})",
-                      file=sys.stderr)
-            return files[-1]
-    sys.exit(f"Not found: {target} (give a .java file, a problem folder or a title from Leetcode/res)")
+            options = []
+            for ext in LANGUAGES:
+                files = numbered(candidate.glob(f"*.{ext}"))
+                if files:
+                    if len(files) > 1:
+                        print(f"{LANGUAGES[ext]}: using {files[-1].name} "
+                              f"(also in the folder: {', '.join(f.name for f in files[:-1])})", file=sys.stderr)
+                    options.append((ext, files[-1]))
+            if lang:
+                options = [o for o in options if o[0] == lang]
+                if not options:
+                    sys.exit(f"No {LANGUAGES[lang]} solution in {candidate}")
+            if not options:
+                sys.exit(f"No C++, Java or Python solution in {candidate}")
+            ext, path = options[0] if len(options) == 1 else ask_language(options, candidate)
+            return path, ext
+    sys.exit(f"Not found: {target} (give a solution file, a problem folder or a title from Leetcode/res)")
+
+
+# ================================================================ source analysis (C++ / Java)
 
 
 def strip_comments(code):
-    """Code with comments and string contents removed (good enough to look for declarations)."""
+    """Code with comments removed and string / char contents emptied (line numbers are kept)."""
     pattern = re.compile(r'//[^\n]*|/\*.*?\*/|"(?:\\.|[^"\\\n])*"|\'(?:\\.|[^\'\\\n])*\'', re.S)
-    return pattern.sub(lambda m: '""' if m.group(0)[0] in "\"'" else " " * 0 + "\n" * m.group(0).count("\n"), code)
+    return pattern.sub(lambda m: '""' if m.group(0)[0] in "\"'" else "\n" * m.group(0).count("\n"), code)
 
 
-def class_body(code, name):
-    """Text of the body of class `name` (code without comments), or None."""
-    m = re.search(rf"\bclass\s+{name}\b[^{{]*\{{", code)
+def find_class(code, name, keywords="class"):
+    """(keyword, body) of class `name` in code without comments, or None."""
+    m = re.search(rf"\b({keywords})\s+{re.escape(name)}\b[^{{;]*\{{", code)
     if not m:
         return None
     depth, i = 1, m.end()
     while i < len(code) and depth:
         depth += {"{": 1, "}": -1}.get(code[i], 0)
         i += 1
-    return code[m.end():i - 1]
+    return m.group(1), code[m.end():i - 1]
 
 
-def top_level_params(params):
-    """Number of parameters in a Java parameter list (commas inside <> do not count)."""
-    params = params.strip()
-    if not params:
-        return 0
-    depth, count = 0, 1
+def split_params(params):
+    """Parameters of a list, split at top-level commas (not inside <> or ())."""
+    parts, depth, current = [], 0, ""
     for ch in params:
-        if ch == "<":
+        if ch in "<(":
             depth += 1
-        elif ch == ">":
+        elif ch in ">)":
             depth -= 1
-        elif ch == "," and depth == 0:
-            count += 1
-    return count
+        if ch == "," and depth == 0:
+            parts.append(current)
+            current = ""
+        else:
+            current += ch
+    parts.append(current)
+    return [p.strip() for p in parts if p.strip()]
 
 
-def analyse(code, method=None, cls=None):
-    """(class, method, parameter count) to call. Method '' means a design problem."""
+def pick_entry(funcs, called_in):
+    """The method LeetCode calls: the first public one that no other method of the class calls
+    (helpers are called by the main method). funcs: list of dict(name, public, ...);
+    called_in(f, name) tells whether function f calls `name`."""
+    called = {f["name"] for f in funcs for g in funcs if g is not f and called_in(g, f["name"])}
+    public = [f for f in funcs if f["public"]] or funcs
+    entry = [f for f in public if f["name"] not in called]
+    return (entry or public)[0] if public else None
+
+
+def text_calls(f, name):
+    return re.search(rf"(?<![\w.]){re.escape(name)}\s*\(|\bthis\s*(?:\.|->)\s*{re.escape(name)}\s*\(",
+                     f.get("body", "")) is not None
+
+
+def param_names(params_text):
+    """Names of a Java / C++ parameter list: 'int arr[], final List<Integer> xs' -> ['arr', 'xs']."""
+    names = []
+    for k, param in enumerate(split_params(params_text)):
+        param = re.split(r"=(?!=)", param)[0]
+        m = re.search(r"(\w+)\s*(?:\[\s*\])*\s*$", param)
+        names.append(m.group(1) if m else f"p{k}")
+    return names
+
+
+def describe_call(cls, method, params_text):
+    params_text = " ".join(params_text.split())
+    return f"{cls}.{method}({params_text})"
+
+
+# ---------------------------------------------------------------- Java
+
+
+def java_analyse(code, method=None, cls=None):
+    """dict(cls, method, params, display). method None means a design problem."""
     plain = strip_comments(code)
-    method_re = r"(?:public|protected|private|static|final|synchronized|\s)*[\w<>\[\],.?\s]+?\s+(\w+)\s*\(([^)]*)\)\s*(?:throws[\w\s,.]+)?\{"
-    if cls is None and class_body(plain, "Solution") is not None:
-        body = class_body(plain, "Solution")
+    if cls is None and find_class(plain, "Solution"):
+        cls = "Solution"
+    if cls == "Solution" or method:
+        found = find_class(plain, cls)
+        if not found:
+            sys.exit(f"No class {cls} in the solution")
+        funcs = [dict(f, public="public" in f["ret"].split()) for f in cpp_members(found[1], "class")
+                 if f["name"] != cls and f["ret"]]
         if method:
-            m = re.search(rf"\b{re.escape(method)}\s*\(([^)]*)\)\s*(?:throws[\w\s,.]+)?\{{", body)
-            if not m:
-                sys.exit(f"No method {method} in class Solution")
-            return "Solution", method, top_level_params(m.group(1))
-        m = re.search(r"\bpublic\s+" + method_re, body)
-        if not m:
-            sys.exit("Could not find a public method in class Solution: give it with --method NAME")
-        return "Solution", m.group(1), top_level_params(m.group(2))
+            chosen = next((f for f in funcs if f["name"] == method), None)
+            if not chosen:
+                sys.exit(f"No method {method} in class {cls}")
+        else:
+            chosen = pick_entry(funcs, text_calls)
+            if not chosen:
+                sys.exit(f"Could not find a method in class {cls}: give it with --method NAME")
+        params = chosen["params"]
+        return dict(cls=cls, method=chosen["name"], params=len(split_params(params)), names=param_names(params),
+                    display=describe_call(cls, chosen["name"], params))
 
-    # design problem: the class with a constructor (or the one given)
-    if cls is None:
+    if cls is None:  # design problem: the class with a constructor
         classes = re.findall(r"\bclass\s+(\w+)", plain)
-        with_ctor = [c for c in classes if re.search(rf"\b{c}\s*\([^)]*\)\s*\{{", class_body(plain, c) or "")]
-        candidates = [c for c in with_ctor if c not in ("ListNode", "TreeNode", "Node")] or classes
+        with_ctor = [c for c in classes if c not in NODE_CLASSES
+                     and re.search(rf"\b{c}\s*\([^)]*\)\s*\{{", find_class(plain, c)[1])]
+        candidates = with_ctor or [c for c in classes if c not in NODE_CLASSES] or classes
         if not candidates:
             sys.exit("No class found in the solution")
         cls = candidates[-1]
-    elif class_body(plain, cls) is None:
+    elif not find_class(plain, cls):
         sys.exit(f"No class {cls} in the solution")
-    if method:
-        return cls, method, -1
-    return cls, "", -1
+    return dict(cls=cls, method=None, params=-1, display=f"design problem {cls}")
 
 
-# ---------------------------------------------------------------- build and run
+def java_build(source, method=None, cls=None):
+    code = source.read_text(encoding="utf-8")
+    info = java_analyse(code, method, cls)
 
-
-def build(source_path, method=None, cls=None):
-    code = source_path.read_text(encoding="utf-8")
-    cls, method, params = analyse(code, method, cls)
-
-    if BUILD.exists():
-        shutil.rmtree(BUILD)
-    BUILD.mkdir()
-
-    # LeetCode adds the imports itself; keep line numbers by putting them on line 1. A package line would
+    # LeetCode adds the imports itself; put them on line 1 to keep line numbers. A package line would
     # break the default-package layout, so it is blanked.
-    lines = code.splitlines()
-    lines = ["" if re.match(r"\s*package\s+[\w.]+\s*;", line) else line for line in lines] or [""]
-    lines[0] = IMPORTS + lines[0]
-    public = re.search(r"\bpublic\s+(?:final\s+|abstract\s+)*class\s+(\w+)", strip_comments(code))
-    solution_file = BUILD / f"{public.group(1) if public else cls}.java"
+    lines = ["" if re.match(r"\s*package\s+[\w.]+\s*;", line) else line for line in code.splitlines()] or [""]
+    lines[0] = JAVA_IMPORTS + lines[0]
+    plain = strip_comments(code)
+    public = re.search(r"\bpublic\s+(?:final\s+|abstract\s+)*class\s+(\w+)", plain)
+    solution_file = BUILD / f"{public.group(1) if public else info['cls']}.java"
     solution_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    plain = strip_comments(code)
-    for name, text in (("ListNode", LIST_NODE), ("TreeNode", TREE_NODE)):
+    for name, text in (("ListNode", JAVA_LIST_NODE), ("TreeNode", JAVA_TREE_NODE)):
         if re.search(rf"\b{name}\b", plain) and not re.search(rf"\bclass\s+{name}\b", plain):
             (BUILD / f"{name}.java").write_text(text, encoding="utf-8")
 
-    main = MAIN.replace("%CLASS%", cls).replace("%METHOD%", method).replace("%PARAMS%", str(params))
+    main = (JAVA_MAIN.replace("%CLASS%", info["cls"]).replace("%METHOD%", info["method"] or "")
+            .replace("%PARAMS%", str(info["params"])))
     (BUILD / "Main.java").write_text(main, encoding="utf-8")
 
     sources = sorted(str(p) for p in BUILD.glob("*.java"))
-    result = subprocess.run(["javac", "-encoding", "UTF-8", "-nowarn", "-d", str(BUILD)] + sources,
-                            capture_output=True, text=True)
+    compile_or_exit(["javac", "-encoding", "UTF-8", "-nowarn", "-d", str(BUILD)] + sources,
+                    {str(solution_file): os.path.relpath(source)})
+    return info, ["java", "-Dfile.encoding=UTF-8", "-cp", str(BUILD), "Main"], BUILD / "Main.java"
+
+
+# ---------------------------------------------------------------- C++
+
+
+def cpp_members(body, keyword):
+    """Functions defined in a class body: list of dict(name, ret, params, access)."""
+    access = "public" if keyword == "struct" else "private"
+    members, depth, start, current = [], 0, 0, None
+    label = re.compile(r"\b(public|private|protected)\s*:(?!:)")
+
+    def take(segment):
+        nonlocal access
+        last = None
+        for last in label.finditer(segment):
+            access = last.group(1)
+        return segment[last.end():] if last else segment
+
+    for i, ch in enumerate(body):
+        if ch == "{":
+            if depth == 0:
+                header = take(body[start:i]).strip()
+                current = cpp_header(header)
+                if current:
+                    current["access"] = access
+                    current["open"] = i + 1
+                    members.append(current)
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                start = i + 1
+                if current:
+                    current["body"] = body[current.pop("open"):i]
+                    current = None
+        elif ch == ";" and depth == 0:
+            take(body[start:i])
+            start = i + 1
+    return members
+
+
+def cpp_header(header):
+    """dict(name, ret, params) for a function header 'ret name(params) const ...', else None."""
+    if not header or header.startswith("template") or re.search(r"\b(class|struct|union|enum|record|interface)\b", header):
+        return None
+    m = re.search(r"(~?\w+)\s*\(", header)
+    if not m or m.group(1) in ("if", "for", "while", "switch", "return", "operator", "catch"):
+        return None
+    depth, end = 0, None
+    for j in range(m.end() - 1, len(header)):
+        depth += {"(": 1, ")": -1}.get(header[j], 0)
+        if depth == 0:
+            end = j
+            break
+    if end is None:
+        return None
+    ret = re.sub(r"\b(static|inline|virtual|explicit|constexpr|friend)\b", "", header[:m.start()]).strip()
+    return dict(name=m.group(1), ret=" ".join(ret.split()), params=header[m.end():end])
+
+
+def cpp_param(param, k):
+    """(type, name) of one parameter: 'const vector<int>& nums' -> ('vector<int>', 'nums')."""
+    param = re.split(r"=(?!=)", param)[0]  # drop a default value
+    param = param.replace("&", " ")
+    m = re.search(r"(\w+)\s*$", param)
+    if not m or not re.search(r"[\w>*]\s*[\s*]\s*\w+\s*$", param):
+        name, type_ = f"p{k}", param  # no name given
+    else:
+        name, type_ = m.group(1), param[:m.start()]
+    type_ = re.sub(r"\bconst\b", "", type_)
+    type_ = re.sub(r"\s*\*\s*", "*", " ".join(type_.split()))
+    return type_.strip(), name
+
+
+def cpp_analyse(code, method=None, cls=None):
+    plain = strip_comments(code)
+    kinds = "class|struct"
+    if cls is None and find_class(plain, "Solution", kinds):
+        cls = "Solution"
+    target = cls
+    if target is None:  # design problem: the last class with a constructor
+        names = [n for n in re.findall(r"\b(?:class|struct)\s+(\w+)[^{;]*\{", plain) if n not in NODE_CLASSES]
+        if not names:
+            sys.exit("No class found in the solution")
+        with_ctor = [n for n in names
+                     if any(f["name"] == n for f in cpp_members(find_class(plain, n, kinds)[1], find_class(plain, n, kinds)[0]))]
+        target = (with_ctor or names)[-1]
+    found = find_class(plain, target, kinds)
+    if not found:
+        sys.exit(f"No class {target} in the solution")
+    members = cpp_members(found[1], found[0])
+    funcs = [f for f in members if f["name"] not in (target, "~" + target)]
+
+    if target == "Solution" or method:
+        if method:
+            chosen = next((f for f in funcs if f["name"] == method), None)
+            if not chosen:
+                sys.exit(f"No method {method} in class {target}")
+        else:
+            chosen = pick_entry([dict(f, public=f["access"] == "public") for f in funcs], text_calls)
+            if not chosen:
+                sys.exit(f"Could not find a method in class {target}: give it with --method NAME")
+        params = [cpp_param(p, k) for k, p in enumerate(split_params(chosen["params"]))]
+        return dict(cls=target, method=chosen["name"], ret=chosen["ret"], params=params,
+                    names=[n for _, n in params], display=describe_call(target, chosen["name"], chosen["params"]))
+
+    ctors = [[cpp_param(p, k) for k, p in enumerate(split_params(f["params"]))]
+             for f in members if f["name"] == target and f["access"] == "public"] or [[]]
+    methods = [dict(f, params=[cpp_param(p, k) for k, p in enumerate(split_params(f["params"]))])
+               for f in funcs if f["access"] == "public" and not f["name"].startswith("~")]
+    return dict(cls=target, method=None, ctors=ctors, methods=methods, display=f"design problem {target}")
+
+
+def cpp_convert_args(params, source, indent):
+    """Lines declaring p0, p1, ... from J values source[0], source[1], ... and the call argument list."""
+    lines = [f"{indent}auto p{k} = leetio::conv<{t}>({source}[{k}]);" for k, (t, _) in enumerate(params)]
+    return lines, ", ".join(f"p{k}" for k in range(len(params)))
+
+
+def cpp_main(info):
+    out = ["int main() {", "    try {"]
+    if info["method"]:
+        params, call_args = info["params"], ", ".join(f"p{k}" for k in range(len(info["params"])))
+        call = f"sol->{info['method']}({call_args})"
+        if info["ret"] == "void":
+            show = [f"{call};", f"cout << {'leetio::fmt(p0)' if params else chr(34) + 'null' + chr(34)} << endl;"]
+        else:
+            show = [f"cout << leetio::fmt({call}) << endl;"]
+        if params:
+            out += ["        string line;", "        while (leetio::next_line(line)) {"]
+            for k, (t, name) in enumerate(params):
+                if k:
+                    out.append(f'            if (!leetio::next_line(line)) leetio::missing({k + 1}, "{name}");')
+                out.append(f"            auto p{k} = leetio::arg<{t}>(line);")
+            out.append(f"            auto sol = make_unique<{info['cls']}>();")
+            out += ["            " + s for s in show]
+            out.append("        }")
+        else:
+            out.append(f"        auto sol = make_unique<{info['cls']}>();")
+            out += ["        " + s for s in show]
+    else:
+        cls = info["cls"]
+        out += [
+            "        string ops_line, args_line;",
+            "        while (leetio::next_line(ops_line)) {",
+            '            if (!leetio::next_line(args_line)) throw invalid_argument("missing the arguments line after " + ops_line);',
+            "            leetio::J ops = leetio::Parser(ops_line).parse(), all = leetio::Parser(args_line).parse();",
+            "            if (ops.kind != leetio::J::ARR || all.kind != leetio::J::ARR || ops.items.size() != all.items.size())",
+            '                throw invalid_argument("expected two lists of the same size: the operations and their arguments");',
+            f"            unique_ptr<{cls}> obj;",
+            "            vector<string> out;",
+            "            for (size_t k = 0; k < ops.items.size(); k++) {",
+            "                const string& op = ops.items[k].s;",
+            "                const vector<leetio::J>& a = all.items[k].items;",
+            "                if (k == 0) {",
+        ]
+        for n, params in enumerate(info["ctors"]):
+            lines, call_args = cpp_convert_args(params, "a", "                        ")
+            out.append(f"                    {'else ' if n else ''}if (a.size() == {len(params)}) {{")
+            out += lines
+            out.append(f"                        obj = make_unique<{cls}>({call_args});")
+            out.append("                    }")
+        out.append(f'                    else throw invalid_argument("no constructor of {cls} takes " + to_string(a.size()) + " arguments");')
+        out.append('                    out.push_back("null");')
+        out.append("                }")
+        for f in info["methods"]:
+            lines, call_args = cpp_convert_args(f["params"], "a", "                    ")
+            out.append(f'                else if (op == "{f["name"]}" && a.size() == {len(f["params"])}) {{')
+            out += lines
+            if f["ret"] == "void":
+                out += [f"                    obj->{f['name']}({call_args});", '                    out.push_back("null");']
+            else:
+                out.append(f"                    out.push_back(leetio::fmt(obj->{f['name']}({call_args})));")
+            out.append("                }")
+        out += [
+            '                else throw invalid_argument("unknown operation " + op + " with " + to_string(a.size()) + " arguments");',
+            "            }",
+            "            cout << leetio::join(out) << endl;",
+            "        }",
+        ]
+    out += ["    } catch (const exception& e) {", '        cerr << "Error: " << e.what() << endl;', "        return 1;",
+            "    }", "}"]
+    return "\n".join(out) + "\n"
+
+
+def cpp_build(source, method=None, cls=None):
+    if not shutil.which("g++"):
+        sys.exit("g++ not found: install it (sudo apt-get install g++).")
+    code = source.read_text(encoding="utf-8")
+    info = cpp_analyse(code, method, cls)
+    plain = strip_comments(code)
+    (BUILD / "leetio.h").write_text(CPP_HEADER, encoding="utf-8")
+
+    main_cpp = BUILD / "main.cpp"
+    head = ['#include "leetio.h"']
+    for name, text in (("ListNode", CPP_LIST_NODE), ("TreeNode", CPP_TREE_NODE)):
+        if re.search(rf"\b{name}\b", plain) and not re.search(rf"\b(?:class|struct)\s+{name}\b", plain):
+            head.append(text)
+    shown = os.path.relpath(source).replace("\\", "\\\\").replace('"', '\\"')
+    # #line makes compiler errors point at the original file and line
+    text = "\n".join(head + [f'#line 1 "{shown}"']) + "\n" + code.rstrip("\n") + "\n"
+    text += f'#line {text.count(chr(10)) + 2} "{os.path.relpath(main_cpp)}"\n' + cpp_main(info)
+    main_cpp.write_text(text, encoding="utf-8")
+
+    binary = BUILD / "main"
+    compile_or_exit(["g++", "-std=c++17", "-O2", "-I", str(BUILD), "-o", str(binary), str(main_cpp)])
+    return info, [str(binary)], main_cpp
+
+
+# ---------------------------------------------------------------- Python
+
+
+def py_analyse(code, method=None, cls=None):
+    try:
+        tree = ast.parse(code)
+    except SyntaxError as e:
+        sys.exit(f"Syntax error in the solution, line {e.lineno}: {e.msg} (Python 2 code is not supported)")
+    classes = [c for c in tree.body if isinstance(c, ast.ClassDef)]
+    by_name = {c.name: c for c in classes}
+
+    def functions(c):
+        return [f for f in c.body if isinstance(f, (ast.FunctionDef, ast.AsyncFunctionDef))]
+
+    def signature(f):
+        args = f.args.args[1:] if f.args.args and f.args.args[0].arg in ("self", "cls") else f.args.args
+        return ", ".join(ast.unparse(a) for a in args)
+
+    if cls is None and "Solution" in by_name:
+        cls = "Solution"
+    if cls == "Solution" or method:
+        if cls not in by_name:
+            sys.exit(f"No class {cls} in the solution")
+        funcs = functions(by_name[cls])
+        if method:
+            chosen = next((f for f in funcs if f.name == method), None)
+            if not chosen:
+                sys.exit(f"No method {method} in class {cls}")
+        else:
+            def calls(f, name):
+                return any(isinstance(n, ast.Call) and (getattr(n.func, "attr", None) == name or
+                                                        getattr(n.func, "id", None) == name)
+                           for n in ast.walk(f["node"]))
+            entry = pick_entry([dict(name=f.name, public=not f.name.startswith("_"), node=f) for f in funcs], calls)
+            if not entry:
+                sys.exit(f"Could not find a method in class {cls}: give it with --method NAME")
+            chosen = entry["node"]
+        args = chosen.args.args
+        names = [a.arg for a in (args[1:] if args and args[0].arg in ("self", "cls") else args)]
+        return dict(cls=cls, method=chosen.name, names=names, display=f"{cls}.{chosen.name}({signature(chosen)})")
+
+    if cls is None:  # design problem: the last class with __init__
+        candidates = [c.name for c in classes if c.name not in NODE_CLASSES]
+        with_init = [n for n in candidates if any(f.name == "__init__" for f in functions(by_name[n]))]
+        if not candidates:
+            sys.exit("No class found in the solution")
+        cls = (with_init or candidates)[-1]
+    elif cls not in by_name:
+        sys.exit(f"No class {cls} in the solution")
+    return dict(cls=cls, method=None, display=f"design problem {cls}")
+
+
+def py_build(source, method=None, cls=None):
+    info = py_analyse(source.read_text(encoding="utf-8"), method, cls)
+    main_py = BUILD / "main.py"
+    main_py.write_text(PY_MAIN.replace("%SOLUTION%", repr(str(source.resolve())))
+                       .replace("%CLASS%", repr(info["cls"])).replace("%METHOD%", repr(info["method"])),
+                       encoding="utf-8")
+    return info, [sys.executable, str(main_py)], main_py
+
+
+# ================================================================ build and run
+
+
+def compile_or_exit(command, rename=None):
+    result = subprocess.run(command, capture_output=True, text=True)
     if result.returncode != 0:
-        # errors point at the copy in build/; show the original file instead (same line numbers)
-        message = (result.stdout + result.stderr).replace(str(solution_file), str(source_path))
+        message = result.stdout + result.stderr
+        for old, new in (rename or {}).items():
+            message = message.replace(old, new)
         sys.exit(f"Compilation failed:\n{message}")
-    return cls, method, params
 
 
-def describe_input(cls, method, params, source_path):
-    code = strip_comments(source_path.read_text(encoding="utf-8"))
-    if not method:
-        return (f"Design problem {cls}: two lines per test, e.g.\n"
-                f'  ["{cls}","method",...]\n  [[],[args],...]')
-    m = re.search(rf"\b{re.escape(method)}\s*\(([^)]*)\)", class_body(code, cls) or code)
-    params_text = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
-    if not params:
-        return f"{cls}.{method}() takes no parameters"
-    return f"{cls}.{method}({params_text}): one line per parameter, LeetCode notation"
+BUILDERS = {"java": java_build, "cpp": cpp_build, "py": py_build}
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Compile and run a LeetCode Java solution (generates its main()).",
-        epilog='Example: python3 Leetcode/run.py "Two Sum" --input in.txt --output out.txt')
-    parser.add_argument("solution", help=".java file, problem folder, or problem title from Leetcode/res")
+        description="Compile and run a LeetCode solution (C++, Java or Python 3): generates its main(), "
+                    "reads the input in LeetCode notation and prints the results.",
+        epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("solution", help="solution file, problem folder, or problem title from Leetcode/res")
     parser.add_argument("-i", "--input", type=Path, help="read the input from this file (default: type it)")
     parser.add_argument("-o", "--output", type=Path, help="write the output to this file (default: print it)")
+    parser.add_argument("-l", "--lang", choices=list(LANGUAGES), help="language to test when there are several")
     parser.add_argument("-m", "--method", help="method to call (default: first public method of Solution)")
     parser.add_argument("-c", "--class", dest="cls", metavar="NAME", help="class to test in a design problem")
     if len(sys.argv) == 1:
         parser.print_help()
         return
     args = parser.parse_args()
-
-    if not shutil.which("javac") or not shutil.which("java"):
-        sys.exit("javac / java not found: install a JDK.")
     if args.input and not args.input.is_file():
         sys.exit(f"Input file not found: {args.input}")
 
-    source = resolve(args.solution)
-    if source.suffix != ".java":
-        sys.exit(f"Only Java solutions are supported: {source}")
-    cls, method, params = build(source, args.method, args.cls)
-    print(f"Compiled {os.path.relpath(source)} -> {os.path.relpath(BUILD / 'Main.java')}", file=sys.stderr)
+    source, lang = resolve(args.solution, args.lang)
+    if lang == "java" and not (shutil.which("javac") and shutil.which("java")):
+        sys.exit("javac / java not found: install a JDK.")
+    if BUILD.exists():
+        shutil.rmtree(BUILD)
+    BUILD.mkdir()
+    info, command, generated = BUILDERS[lang](source, args.method, args.cls)
+    print(f"{LANGUAGES[lang]}: {os.path.relpath(source)} -> {os.path.relpath(generated)}", file=sys.stderr)
 
     stdin = open(args.input, "rb") if args.input else None
     stdout = open(args.output, "wb") if args.output else None
     if stdin is None and sys.stdin.isatty():
-        print(describe_input(cls, method, params, source), file=sys.stderr)
-        print("Type the input (Ctrl+D to finish):", file=sys.stderr)
+        print(f"Calling {info['display']}", file=sys.stderr)
+        print("Type the input in LeetCode notation, one line per parameter (see --help); Ctrl+D to finish:",
+              file=sys.stderr)
     try:
-        code = subprocess.run(["java", "-Dfile.encoding=UTF-8", "-cp", str(BUILD), "Main"],
-                              stdin=stdin, stdout=stdout).returncode
+        code = subprocess.run(command, stdin=stdin, stdout=stdout).returncode
     except KeyboardInterrupt:
         code = 130
     finally:
