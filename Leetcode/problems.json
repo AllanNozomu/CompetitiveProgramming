@@ -1450,5 +1450,11 @@
     "slug": "valid-word",
     "difficulty": "Easy",
     "paid": false
+  },
+  "Find Pivot Index": {
+    "id": 724,
+    "slug": "find-pivot-index",
+    "difficulty": "Easy",
+    "paid": false
   }
 }

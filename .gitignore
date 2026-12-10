@@ -21,3 +21,6 @@ template.cpp
 # leetcode_sync.py progress of a stopped run
 .leetcode_sync_progress.json
 .leetcode_sync_progress.tmp
+
+# Leetcode/run.py generated files
+Leetcode/build/
