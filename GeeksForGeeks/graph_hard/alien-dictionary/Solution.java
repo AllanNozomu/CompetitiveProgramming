@@ -18,6 +18,10 @@ public String findOrder(String[] words) {
         var before = words[w - 1];
         var current = words[w];
 
+        if (before.startsWith(current) && before.length() > current.length()) {
+            return "";
+        }
+
         for (int i = 0; i < before.length() && i < current.length(); ++i) {
             if (before.charAt(i) != current.charAt(i)) {
                 graphAfter.get(before.charAt(i)).add(current.charAt(i));
@@ -27,7 +31,7 @@ public String findOrder(String[] words) {
         }
     }
 
-    String order = "";
+    StringBuilder order = new StringBuilder();
     LinkedList<Character> toRemove = new LinkedList<Character>();
     for (var entry : graphAfter.entrySet()) {
         if (entry.getValue().isEmpty()) {
@@ -36,7 +40,7 @@ public String findOrder(String[] words) {
     }
     while(!toRemove.isEmpty()) {
         var curr = toRemove.poll();
-        order = curr + order;
+        order.append(curr);
 
         for (var before : graphBefore.get(curr)) {
             var afterSet = graphAfter.get(before);
@@ -47,7 +51,7 @@ public String findOrder(String[] words) {
         }
     }
     if (order.length() == graphAfter.size()) {
-        return order;
+        return order.reverse().toString();
     }
     return "";
 }
