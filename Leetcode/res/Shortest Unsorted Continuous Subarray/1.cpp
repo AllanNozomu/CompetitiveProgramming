@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 36 ms
-Memory: 10.7 MB*\
-
 class Solution {
 public:
     int findUnsortedSubarray(vector<int>& nums) {

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 28 ms
-Memory: 20 MB*\
-
 class TicTacToe {
 private:
     vector<int> row_counter_1;

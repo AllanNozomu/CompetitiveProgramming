@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 116 ms
-Memory: 14.7 MB*\
-
 class Solution {
 public:
     vector<int> findDisappearedNumbers(vector<int>& nums) {

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 44 ms
-Memory: 10.7 MB*\
-
 class Solution {
 public:
     int partitionDisjoint(vector<int>& A) {        

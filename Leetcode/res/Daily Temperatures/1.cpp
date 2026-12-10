@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 192 ms
-Memory: 15.9 MB*\
-
 class Solution {
 public:
     vector<int> dailyTemperatures(vector<int>& T) {

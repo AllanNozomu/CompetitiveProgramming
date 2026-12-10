@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Download my accepted Codeforces submissions into Codeforces/<contest>/<index>.<ext>.
 
-Usage: python3 codeforces_sync.py [--dry-run]
+Usage:
+    python3 codeforces_sync.py --sync            download missing solutions
+    python3 codeforces_sync.py --force           delete all solutions and download everything again
+    python3 codeforces_sync.py --dry-run         list what --sync would write (with --force: what it would do)
+    python3 codeforces_sync.py --update-tokens   enter new handle / API key / secret
+Without parameters only this help is shown, so nothing runs by mistake.
 
 Credentials live in .env at the repository root (git-ignored):
     CF_HANDLE=...
@@ -13,8 +18,10 @@ https://codeforces.com/settings/api
 Sources are only returned for your own submissions, through an authorized call
 (apiKey + time + apiSig, see https://codeforces.com/apiHelp).
 
-Only missing files are added: a solution already in the repository (synced
-before or written by hand) is never updated. For each problem and language
+--sync only adds missing files: a solution already in the repository (synced
+before or written by hand) is never updated. --force deletes every solution
+file in Codeforces/<contest>/ (README.md and _template/ stay) and writes all
+accepted submissions again; it asks for confirmation first. For each problem and language
 the latest accepted submission is used.
 """
 
@@ -34,6 +41,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+CODEFORCES = ROOT / "Codeforces"
 ENV_FILE = ROOT / ".env"
 API = "https://codeforces.com/api/"
 PAGE_SIZE = 1000
@@ -71,11 +79,23 @@ def read_env():
     return values
 
 
-def load_credentials():
+def save_env(updates):
+    """Replace or add the given keys in .env, keeping every other line."""
+    lines = ENV_FILE.read_text(encoding="utf-8").splitlines() if ENV_FILE.exists() else []
+    lines = [l for l in lines if l.split("=", 1)[0].strip() not in updates]
+    lines += [f"{key}={value}" for key, value in updates.items()]
+    ENV_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    try:
+        ENV_FILE.chmod(0o600)
+    except OSError:
+        pass
+
+
+def load_credentials(keys=ENV_KEYS):
     """Read credentials from the environment or .env, prompting for and saving missing ones."""
     stored = read_env()
     values, missing = {}, []
-    for key, prompt, secret in ENV_KEYS:
+    for key, prompt, secret in keys:
         value = os.environ.get(key) or stored.get(key)
         if not value:
             ask = getpass.getpass if secret else input
@@ -86,16 +106,30 @@ def load_credentials():
         values[key] = value
 
     if missing:
-        lines = ENV_FILE.read_text(encoding="utf-8").splitlines() if ENV_FILE.exists() else []
-        lines = [l for l in lines if l.split("=", 1)[0].strip() not in missing]
-        lines += [f"{key}={values[key]}" for key in missing]
-        ENV_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
-        try:
-            ENV_FILE.chmod(0o600)
-        except OSError:
-            pass
+        save_env({key: values[key] for key in missing})
         print(f"Saved {', '.join(missing)} to {ENV_FILE.name}")
     return values
+
+
+def update_credentials(keys=ENV_KEYS):
+    """Ask for every credential again (Enter keeps the saved value) and save the changes."""
+    stored = read_env()
+    changed = {}
+    for key, prompt, secret in keys:
+        current = stored.get(key)
+        ask = getpass.getpass if secret else input
+        hint = " (Enter keeps the saved one)" if current else ""
+        value = ask(f"{prompt}{hint}: ").strip() or current
+        if not value:
+            sys.exit(f"{key} is required.")
+        if value != current:
+            changed[key] = value
+    if changed:
+        save_env(changed)
+        print(f"Saved {', '.join(changed)} to {ENV_FILE.name}")
+    else:
+        print("Nothing changed.")
+    return {key: os.environ.get(key) or read_env().get(key) for key, _, _ in keys}
 
 
 # ---------------------------------------------------------------- api
@@ -170,10 +204,45 @@ def source_of(submission):
     return None
 
 
+def contest_folders():
+    """Codeforces/<contest>/ folders (numeric names); README.md and _template/ are not touched."""
+    if not CODEFORCES.is_dir():
+        return []
+    return [d for d in CODEFORCES.iterdir() if d.is_dir() and d.name.isdigit()]
+
+
+def solution_files():
+    return [f for d in contest_folders() for f in d.iterdir() if f.is_file()]
+
+
+def wipe(files):
+    for f in files:
+        f.unlink()
+    for d in contest_folders():
+        if not any(d.iterdir()):
+            d.rmdir()
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Sync accepted Codeforces submissions.")
-    parser.add_argument("-n", "--dry-run", action="store_true", help="list what would be written")
+    parser = argparse.ArgumentParser(
+        description="Download my accepted Codeforces submissions into Codeforces/<contest>/<index>.<ext>.",
+        epilog="Without parameters only this help is shown.")
+    parser.add_argument("-s", "--sync", action="store_true", help="download missing solutions")
+    parser.add_argument("-f", "--force", action="store_true",
+                        help="delete every solution in Codeforces/<contest>/ and download everything again (asks first)")
+    parser.add_argument("-n", "--dry-run", action="store_true",
+                        help="only list what --sync (or --force) would do")
+    parser.add_argument("-t", "--update-tokens", action="store_true",
+                        help="enter a new handle / API key / API secret (Enter keeps each saved value)")
+    if len(sys.argv) == 1:
+        parser.print_help()
+        return
     args = parser.parse_args()
+
+    if args.update_tokens:
+        update_credentials()
+    if not (args.sync or args.force or args.dry_run):
+        return
 
     creds = load_credentials()
     submissions = all_submissions(creds["CF_HANDLE"], creds["CF_API_KEY"], creds["CF_API_SECRET"])
@@ -194,11 +263,24 @@ def main():
         fields = sorted(next(iter(latest.values())))
         sys.exit(f"No source code in the response (fields: {', '.join(fields)}).")
 
+    if args.force:  # only after the download succeeded, so a failed call deletes nothing
+        old = solution_files()
+        rel_cf = CODEFORCES.relative_to(ROOT)
+        if args.dry_run:
+            print(f"Would delete {len(old)} files in {rel_cf}/<contest>/")
+        else:
+            answer = input(f"Delete all {len(old)} solution files in {rel_cf}/<contest>/ "
+                           f"and re-sync {len(latest)}? [y/N]: ").strip().lower()
+            if answer not in ("y", "yes"):
+                sys.exit("Aborted.")
+            wipe(old)
+            print(f"Deleted {len(old)} files")
+
     written = kept = 0
     for (contest, index, ext), s in sorted(latest.items()):
-        path = ROOT / "Codeforces" / contest / f"{index}.{ext}"
+        path = CODEFORCES / contest / f"{index}.{ext}"
         rel = path.relative_to(ROOT)
-        if path.exists():  # never update what is already synced
+        if path.exists() and not args.force:  # never update what is already synced
             kept += 1
             continue
         source = source_of(s)

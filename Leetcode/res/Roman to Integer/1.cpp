@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 76 ms
-Memory: N/A*\
-
 class Solution {
 public:
     int value_of_c(char c){

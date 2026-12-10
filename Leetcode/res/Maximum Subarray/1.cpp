@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.2 MB*\
-
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {

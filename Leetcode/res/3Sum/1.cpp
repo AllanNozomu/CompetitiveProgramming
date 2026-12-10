@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 108 ms
-Memory: 14.6 MB*\
-
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {

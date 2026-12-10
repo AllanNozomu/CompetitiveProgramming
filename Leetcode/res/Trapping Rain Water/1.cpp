@@ -1,32 +1,25 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.2 MB*\
-
 class Solution {
 public:
     int trap(vector<int>& height) {
-        if (!height.size())
-            return 0;
-        vector<int> left_right = vector<int>(height.size());
-        vector<int> right_left = vector<int>(height.size());
+        if (height.size() == 0) return 0;
         
-        left_right[0] = height[0];
-        right_left[height.size()-1] = height[height.size()-1];
+        int length = height.size();
+
+        vector<int> maxFromLeftRight = vector<int>(length, 0);
+        vector<int> maxFromRightLeft = vector<int>(length, 0);
         
-        int ini, end;
-        for (ini = 1, end = height.size() - 2; ini < height.size(); ++ini, --end){
-            left_right[ini] = max(height[ini], left_right[ini-1]);
-            right_left[end] = max(height[end], right_left[end+1]);
+        maxFromLeftRight[0] = height[0];
+        maxFromRightLeft[length - 1] = height[length - 1];
+        
+        for (int i = 1; i < length; ++i) {
+            maxFromLeftRight[i] = max(height[i], maxFromLeftRight[i-1]);
+            maxFromRightLeft[length - i - 1] = max(height[length - i - 1], maxFromRightLeft[length - i]);
         }
-        int trapped = 0;
-        for (int i = 0 ; i < height.size(); ++i){
-            int smallest = min(left_right[i], right_left[i]);
-            if (smallest){
-                trapped += smallest - height[i];
-                
-            }
+        
+        int trappedWater = 0;
+        for (int i = 0 ; i < length; ++i){
+            trappedWater += min(maxFromLeftRight[i], maxFromRightLeft[i]) - height[i];
         }
-        return trapped;
+        return trappedWater;
     }
 };

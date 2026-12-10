@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 11.5 MB*\
-
 class Solution {
 private:
     int minimun_removed;

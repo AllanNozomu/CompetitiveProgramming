@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 10.3 MB*\
-
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {

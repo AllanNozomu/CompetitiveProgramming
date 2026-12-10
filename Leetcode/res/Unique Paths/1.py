@@ -1,7 +1,3 @@
-# Author: allannozomu
-# Runtime: 36 ms
-# Memory: N/A
-
 class Solution:
     def uniquePaths(self, m, n):
         """

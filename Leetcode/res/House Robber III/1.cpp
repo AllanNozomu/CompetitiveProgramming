@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 26.9 MB*\
-
 /**
  * Definition for a binary tree node.
  * struct TreeNode {
@@ -14,12 +9,12 @@ Memory: 26.9 MB*\
  */
 class Solution {
 public:
-    int robHelper(TreeNode* curr, bool parent_taken, unordered_map<TreeNode*, int> memo){
+    int robHelper(TreeNode* curr, bool parent_taken, unordered_map<TreeNode*, int> memo[]){
         if (curr == NULL){
             return 0;
         }
-        if (memo[parent_taken == 0 ? 1 : 0,curr] > 0){
-            return memo[parent_taken == 0 ? 1 : 0,curr];
+        if (memo[parent_taken == 0 ? 1 : 0][curr] > 0){
+            return memo[parent_taken == 0 ? 1 : 0][curr];
         }
         
         int res_taken = 0;
@@ -31,8 +26,8 @@ public:
         int res_not_taken = robHelper(curr->left, false, memo) +
                 robHelper(curr->right, false, memo); 
         
-        memo[parent_taken == 0 ? 1 : 0,curr] = max(res_taken, res_not_taken);
-        return memo[parent_taken == 0 ? 1 : 0,curr];
+        memo[parent_taken == 0 ? 1 : 0][curr] = max(res_taken, res_not_taken);
+        return memo[parent_taken == 0 ? 1 : 0][curr];
     }
     
     int rob(TreeNode* root) {

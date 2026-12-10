@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 12.8 MB*\
-
 class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {

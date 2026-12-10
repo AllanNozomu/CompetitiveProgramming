@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 10 MB*\
-
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {

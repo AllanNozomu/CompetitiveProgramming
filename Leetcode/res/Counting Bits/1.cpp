@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 52 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     vector<int> countBits(int num) {

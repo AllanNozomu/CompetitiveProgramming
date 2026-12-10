@@ -1,18 +1,13 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 19.2 MB*\
-
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& grid){
         if (row < 0 || col < 0 || row >= grid.size() || col >= grid[0].size()) return false;
-        return grid[row,col];
+        return grid[row][col];
     }
     
     void dfs(int row, int col, vector<vector<int>>& grid, string& code){
-        grid[row,col] = 0;
-        code.push_back(grid[row,col]);
+        grid[row][col] = 0;
+        code.push_back(grid[row][col]);
         
         vector<tuple<int, int, char>> neighbours = {{1, 0, '1'},{-1, 0, '2'},{0, 1, '3'},{0, -1, '4'}};
         for (auto neigh : neighbours){
@@ -33,7 +28,7 @@ public:
         
         for (int i = 0 ; i < grid.size(); ++i){
             for (int j = 0 ; j < grid[0].size(); ++j){
-                if (grid[i,j] == 1){
+                if (grid[i][j] == 1){
                     string code = "";
                     dfs(i, j, grid, code);
                     if (islands.find(code) == islands.end()){

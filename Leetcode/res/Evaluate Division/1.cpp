@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 9.5 MB*\
-
 class Solution {
 private:
     unordered_map<string, vector<pair<string, double>> > graph;

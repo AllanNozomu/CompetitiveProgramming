@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 68 ms
-Memory: 13.1 MB*\
-
 class Solution {
 public:
     string make_key(int a, int b, int c, int d){

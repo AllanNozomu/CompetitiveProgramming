@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 12 ms
-Memory: 10 MB*\
-
 class Solution {
 public:
     int findDuplicate(vector<int>& nums) {

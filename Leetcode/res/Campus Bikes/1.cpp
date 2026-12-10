@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 360 ms
-Memory: 39.9 MB*\
-
 class Solution {
 public:
 

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     pair<vector<int>, vector<char>> separateNumbersOperations(string& input){
@@ -34,7 +29,7 @@ public:
     vector<int> diffWaysToComputeAux(vector<int>& numbers, vector<char>& operations, int start, int end, vector<vector<int>>& visited, vector<vector<vector<int>>>&memo) {
         if (start == end) return  {numbers[start]};
         
-        if (visited[start,end]) return memo[start,end];
+        if (visited[start][end]) return memo[start][end];
         
         vector<int> all_res;
         for (int i = 0; start + i <= end - 1; ++i){
@@ -46,9 +41,9 @@ public:
                 }
             }
         }
-        visited[start,end] = 1;
-        memo[start,end] = all_res;
-        return memo[start,end];
+        visited[start][end] = 1;
+        memo[start][end] = all_res;
+        return memo[start][end];
     }
     
     vector<int> diffWaysToCompute(string input) {

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 12.8 MB*\
-
 class Solution {
 public:
     bool canAttendMeetings(vector<vector<int>>& intervals) {

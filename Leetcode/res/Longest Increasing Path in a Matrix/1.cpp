@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 72 ms
-Memory: 21.7 MB*\
-
 class Solution {
 public:
     
@@ -10,21 +5,21 @@ public:
         if (row < 0 || col < 0 || row >= matrix.size() || col >= matrix[0].size()){
             return 0;
         }
-        return matrix[row,col] > previous;
+        return matrix[row][col] > previous;
     }
     
     int dfs(int row, int col, vector<vector<int>>& matrix, vector<vector<int>>& memo){
         int longestPath = 1;
         
-        if (memo[row,col]) return memo[row,col];
+        if (memo[row][col]) return memo[row][col];
         
         vector<pair<int, int>> neighbours = {{row+1, col},{row-1, col},{row, col+1},{row, col-1}};
         for (pair<int, int> neighbour : neighbours){
-            if (valid(neighbour.first, neighbour.second, matrix, matrix[row,col])){
+            if (valid(neighbour.first, neighbour.second, matrix, matrix[row][col])){
                 longestPath = max(longestPath, 1 + dfs(neighbour.first, neighbour.second, matrix, memo));
             }
         }
-        memo[row,col] = longestPath;
+        memo[row][col] = longestPath;
         return longestPath;
     }
     

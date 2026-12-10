@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 12.7 MB*\
-
 class Solution {
 public:
     int firstUniqChar(string s) {

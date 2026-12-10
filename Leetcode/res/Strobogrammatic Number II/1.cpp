@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 24.4 MB*\
-
 class Solution {
 public:
     string build_from_mask(vector<char>& mask){

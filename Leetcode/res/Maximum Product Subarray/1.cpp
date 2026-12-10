@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 9 MB*\
-
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {

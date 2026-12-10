@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 96 ms
-Memory: 21.9 MB*\
-
 class Solution {
 public:
     bool validPalindrome(string s) {

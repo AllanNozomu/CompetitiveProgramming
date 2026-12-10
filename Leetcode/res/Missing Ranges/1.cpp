@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.6 MB*\
-
 class Solution {
 public:
     vector<string> findMissingRanges(vector<int>& nums, long long lower, long long upper) {

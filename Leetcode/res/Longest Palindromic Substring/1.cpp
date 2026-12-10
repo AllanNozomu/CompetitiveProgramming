@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 8.8 MB*\
-
 class Solution {
 private:
     pair<int, int> getPalindromicSubstr(string& s, int left, int right){

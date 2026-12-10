@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 80 ms
-Memory: 67.5 MB*\
-
 class Trie {
 private:
     typedef struct Node {

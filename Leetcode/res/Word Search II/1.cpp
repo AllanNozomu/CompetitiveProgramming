@@ -1,19 +1,14 @@
-\*
-Author: allannozomu
-Runtime: 820 ms
-Memory: 12.7 MB*\
-
 class Solution {
 public:
     
     bool dfs (int row, int col, string& word, int level, vector<vector<char>>& board, vector<vector<int>>& visited){
         if (row < 0 || col < 0 || row >= board.size() || col >= board[0].size()) return false;
-        if (visited[row,col]) return false;
+        if (visited[row][col]) return false;
         
-        if (level == word.size() - 1 && word[level] == board[row,col]) return true;
-        if (word[level] != board[row,col]) return false;
+        if (level == word.size() - 1 && word[level] == board[row][col]) return true;
+        if (word[level] != board[row][col]) return false;
         
-        visited[row,col] = 1;
+        visited[row][col] = 1;
         
         bool res = false;
         
@@ -23,7 +18,7 @@ public:
         if (!res) res |= dfs(row, col+1, word, level, board, visited);
         if (!res) res |= dfs(row, col-1, word, level, board, visited);
         
-        visited[row,col] = 0;
+        visited[row][col] = 0;
         return res;
     }
     
@@ -34,7 +29,7 @@ public:
         
         for (int i = 0 ; i < board.size(); ++i){
             for (int j = 0; j < board[0].size(); ++j){
-                initial_chars[board[i,j]].push_back({i, j});
+                initial_chars[board[i][j]].push_back({i, j});
             }
         }
         

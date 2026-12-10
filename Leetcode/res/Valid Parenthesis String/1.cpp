@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.2 MB*\
-
 class Solution {
 public:
     bool checkValidString(string s) {

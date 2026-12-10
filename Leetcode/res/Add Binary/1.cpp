@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 9.3 MB*\
-
 class Solution {
 public:
     int sumChar(char a, char b, int carry){

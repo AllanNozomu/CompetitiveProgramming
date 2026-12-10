@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 48 ms
-Memory: 9.5 MB*\
-
 class Solution {
 public:
     int leastInterval(vector<char>& tasks, int n) {

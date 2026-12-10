@@ -1,7 +1,3 @@
-# Author: allannozomu
-# Runtime: 140 ms
-# Memory: 19.9 MB
-
 # Definition for a binary tree node.
 # class TreeNode(object):
 #     def __init__(self, x):
@@ -17,10 +13,10 @@ class Codec:
         :type root: TreeNode
         :rtype: str
         """
-        nodes_list = 
+        nodes_list = []
         nodes_queue = [root]
         while nodes_queue:
-            new_nodes = 
+            new_nodes = []
             for node in nodes_queue:
                 if node != None:
                     nodes_list.append(node.val)
@@ -50,7 +46,7 @@ class Codec:
         next_nodes = values[1:]
         
         while prev_nodes:
-            new_nodes = 
+            new_nodes = []
             for i in range(len(prev_nodes)):
                 curr = prev_nodes[i]
                 if next_nodes[i * 2] is not None:

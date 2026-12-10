@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 244 ms
-Memory: 47.5 MB*\
-
 class Solution {
 public:
     int fourSumCount(vector<int>& A, vector<int>& B, vector<int>& C, vector<int>& D) {

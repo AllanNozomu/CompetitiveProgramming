@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 16.6 MB*\
-
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {

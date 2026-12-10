@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 32 ms
-Memory: 15.9 MB*\
-
 class Solution {
 public:
     vector<vector<int>> getSkyline(vector<vector<int>>& buildings) {
@@ -39,7 +34,7 @@ public:
                 }
             }
             
-            previous = {skyline[skyline.size() - 1,0], skyline[skyline.size() - 1,1]};
+            previous = {skyline[skyline.size() - 1][0], skyline[skyline.size() - 1][1]};
         }
         
         return skyline;

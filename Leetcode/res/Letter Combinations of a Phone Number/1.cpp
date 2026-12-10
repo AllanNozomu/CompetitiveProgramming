@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.6 MB*\
-
 class Solution {
 public:
     vector<char> getCharacters(char c){

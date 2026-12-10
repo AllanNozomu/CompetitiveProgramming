@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 20 ms
-Memory: 11.8 MB*\
-
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {

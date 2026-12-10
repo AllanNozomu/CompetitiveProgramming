@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.9 MB*\
-
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {

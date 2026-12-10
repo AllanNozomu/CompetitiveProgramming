@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 9.8 MB*\
-
 class Solution {
 public:
     string alienOrder(vector<string>& words) {

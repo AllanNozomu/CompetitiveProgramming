@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 8.3 MB*\
-
 class Solution {
 public:
     void print(vector<int>& nums){

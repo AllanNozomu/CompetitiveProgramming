@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 22.6 MB*\
-
 class Solution {
 public:
     int numWays(int n, int k, int last, int can_repeat, vector<vector<vector<int>>>& memo){
@@ -13,7 +8,7 @@ public:
             return 1;
         }
 
-        if (last >= 0 && memo[n,last,can_repeat]) return memo[n,last,can_repeat];
+        if (last >= 0 && memo[n][last][can_repeat]) return memo[n][last][can_repeat];
         
         int count = 0;
         for (int i = 0 ; i < k; ++i){
@@ -24,7 +19,7 @@ public:
                 count += numWays(n - 1, k, i, 1, memo);
             }
         }
-        if (last >= 0) memo[n,last,can_repeat] = count;
+        if (last >= 0) memo[n][last][can_repeat] = count;
         return count;
     }
     

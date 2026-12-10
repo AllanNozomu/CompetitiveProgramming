@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     string cleanString(string& s){

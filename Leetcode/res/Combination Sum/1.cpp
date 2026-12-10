@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {

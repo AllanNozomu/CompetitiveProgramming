@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.1 MB*\
-
 class Solution {
 public:
     int hammingDistance(int x, int y) {

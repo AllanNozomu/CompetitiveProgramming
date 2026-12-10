@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 12 ms
-Memory: 11.1 MB*\
-
 class Solution {
 public:
     int jump(vector<int>& nums) {

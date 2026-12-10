@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 52 ms
-Memory: 8.7 MB*\
-
 class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {

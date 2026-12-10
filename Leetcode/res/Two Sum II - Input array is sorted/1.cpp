@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 9.4 MB*\
-
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {

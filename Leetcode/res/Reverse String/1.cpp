@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 56 ms
-Memory: 15.3 MB*\
-
 class Solution {
 public:
     void reverseString(vector<char>& s) {

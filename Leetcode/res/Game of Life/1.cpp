@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.8 MB*\
-
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& board){
@@ -15,7 +10,7 @@ public:
     int isAlive(pair<int, int>& neighbour, vector<vector<int>>& board){
         int row = neighbour.first, col = neighbour.second;
         if (valid(row, col, board)){
-            switch (board[row,col]) {
+            switch (board[row][col]) {
                 case 1: 
                     return 1; break;
                 case -2:
@@ -43,21 +38,21 @@ public:
                     }
                 }
                 
-                if (board[i,j]){
+                if (board[i][j]){
                     if (living_neighbour != 2 && living_neighbour != 3) 
-                        board[i,j] = -2;
+                        board[i][j] = -2;
                 } else {
                     if (living_neighbour == 3) 
-                        board[i,j] = -1;
+                        board[i][j] = -1;
                 }
             }   
         }
         for (int i = 0 ; i < board.size(); ++i){
             for (int j = 0 ; j < board[0].size(); ++j){
-                if (board[i,j] == -2)
-                    board[i,j] = 0;
-                else if (board[i,j] == -1)
-                    board[i,j] = 1;
+                if (board[i][j] == -2)
+                    board[i][j] = 0;
+                else if (board[i][j] == -1)
+                    board[i][j] = 1;
             }
         }
     }

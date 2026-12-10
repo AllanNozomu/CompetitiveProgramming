@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 108 ms
-Memory: 43.7 MB*\
-
 class Solution {
 public:
     string changeOneCharacter(string a, int i){

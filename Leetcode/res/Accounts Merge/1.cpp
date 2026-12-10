@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 180 ms
-Memory: 55.9 MB*\
-
 class Solution {
 public:
     vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {

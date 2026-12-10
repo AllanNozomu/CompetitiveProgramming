@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.1 MB*\
-
 class Solution {
 public:
     int longestValidParentheses(string s) {

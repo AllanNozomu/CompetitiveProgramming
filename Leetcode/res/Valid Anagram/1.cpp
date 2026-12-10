@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 36 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     bool isAnagram(string s, string t) {

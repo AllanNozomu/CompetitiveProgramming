@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 112 ms
-Memory: 32.2 MB*\
-
 class Solution {
 public:
     int networkDelayTime(vector<vector<int>>& times, int N, int K) {

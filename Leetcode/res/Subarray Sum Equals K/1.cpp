@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 18 MB*\
-
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {

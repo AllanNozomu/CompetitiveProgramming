@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 8.8 MB*\
-
 class Solution {
 public:
     int minCostClimbingStairs(vector<int>& cost) {

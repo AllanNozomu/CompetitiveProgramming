@@ -1,14 +1,9 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     int multiplyElement(vector<vector<int>>& A, int row, vector<vector<int>>& B, int col){
         int res = 0;
         for (int i = 0 ; i < B.size(); ++i){
-            res += A[row,i] * B[i,col];
+            res += A[row][i] * B[i][col];
         }
         return res;
     }
@@ -23,7 +18,7 @@ public:
         
         for (int r = 0; r < rows; ++r){
             for (int c = 0; c < cols; ++c){
-                res[r,c] = multiplyElement(A, r, B, c);
+                res[r][c] = multiplyElement(A, r, B, c);
             }
         }
         return res;

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 12 ms
-Memory: 9.8 MB*\
-
 class Solution {
 public:
     bool canJump(vector<int>& nums) {

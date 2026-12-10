@@ -1,16 +1,11 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 11.7 MB*\
-
 class Solution {
 public:
     int valid_pos(vector<vector<int>>& grid, int x, int y, vector<vector<int>>& visited, bool start){
         if (x < 0 || y < 0 || x >= grid.size() || y >= grid[0].size()) return false;
-        if (visited[x,y]) return false;
+        if (visited[x][y]) return false;
         if (!start)
-            return grid[x,y] != 2;
-        return grid[x,y] == 0;
+            return grid[x][y] != 2;
+        return grid[x][y] == 0;
     }
     
     vector<pair<int, int>> valid_neighbours(vector<vector<int>>& grid, int x, int y, vector<vector<int>>& visited, bool start){
@@ -36,7 +31,7 @@ public:
         queue<pair<int, pair<int, int>>> q;
         
         for (auto neigh : valid_neighbours(grid, start_x, start_y, visited, true)){
-            visited[neigh.first,neigh.second] = 1;
+            visited[neigh.first][neigh.second] = 1;
             q.push({1, {neigh.first, neigh.second}});
         }
         
@@ -46,13 +41,13 @@ public:
             int distance = front.first;
             int x = front.second.first, y = front.second.second;
             
-            if (grid[x,y] == 1){
+            if (grid[x][y] == 1){
                 num_buildings--;
             } else {
-                hit[x,y].first ++;
-                hit[x,y].second += distance;
+                hit[x][y].first ++;
+                hit[x][y].second += distance;
                 for (auto neigh : valid_neighbours(grid, x, y, visited, false)){
-                    visited[neigh.first,neigh.second] = 1;
+                    visited[neigh.first][neigh.second] = 1;
                     q.push({distance + 1, {neigh.first, neigh.second}});
                 }
             }
@@ -68,7 +63,7 @@ public:
         
         for (int i = 0 ; i < grid.size(); ++i){
             for(int j = 0 ; j < grid[i].size(); ++j){
-                int cell = grid[i,j];
+                int cell = grid[i][j];
                 if (cell == 1){
                     num_buildings++;
                     cities.push_back({i, j});

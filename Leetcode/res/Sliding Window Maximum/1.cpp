@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 68 ms
-Memory: 18.3 MB*\
-
 class Solution {
 public:
     vector<int> maxSlidingWindow(vector<int>& nums, int k) {

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 11.4 MB*\
-
 class Solution {
 public:
     typedef struct Node{

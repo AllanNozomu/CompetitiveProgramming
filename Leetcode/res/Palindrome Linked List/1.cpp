@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 28 ms
-Memory: 12.6 MB*\
-
 /**
  * Definition for singly-linked list.
  * struct ListNode {

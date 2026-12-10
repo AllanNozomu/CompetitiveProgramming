@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 88 ms
-Memory: 19.6 MB*\
-
 class Solution {
 public:
     int findLHS(vector<int>& nums) {

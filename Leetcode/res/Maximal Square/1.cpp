@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 11.1 MB*\
-
 class Solution {
 public:
     int maximalSquare(vector<vector<char>>& matrix) {
@@ -13,13 +8,13 @@ public:
         
         for (int i = 0 ; i < matrix.size(); ++i){
             for (int j = 0; j < matrix[0].size(); ++j){
-                if (matrix[i,j] == '1'){
+                if (matrix[i][j] == '1'){
                     if (i == 0 || j == 0){
-                        dp[i,j] = 1;
+                        dp[i][j] = 1;
                     } else {
-                        dp[i,j] = min({dp[i,j-1], dp[i-1,j-1], dp[i-1,j]}) + 1;
+                        dp[i][j] = min({dp[i][j-1], dp[i-1][j-1], dp[i-1][j]}) + 1;
                     }
-                    maximumSquare = max(maximumSquare, dp[i,j]);
+                    maximumSquare = max(maximumSquare, dp[i][j]);
                 }
             }
         }

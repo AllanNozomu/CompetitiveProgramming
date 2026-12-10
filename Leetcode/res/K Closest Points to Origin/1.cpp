@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 1112 ms
-Memory: 269.8 MB*\
-
 class Solution {
     
 static double distance(vector<int> p){

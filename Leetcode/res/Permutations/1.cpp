@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 12 ms
-Memory: 9.5 MB*\
-
 class Solution {
 public:
     vector<vector<int>> res;

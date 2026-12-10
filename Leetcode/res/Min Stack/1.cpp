@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 32 ms
-Memory: 16.9 MB*\
-
 class MinStack {
 public:
     /** initialize your data structure here. */

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 8.7 MB*\
-
 class Solution {
 public:
     void swap(vector<int>& nums, int i, int j){

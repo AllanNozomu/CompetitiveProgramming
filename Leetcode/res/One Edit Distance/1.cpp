@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.9 MB*\
-
 class Solution {
 public:
     bool addOneEditDistance(string smaller, string bigger){

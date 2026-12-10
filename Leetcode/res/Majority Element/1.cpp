@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 11.2 MB*\
-
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {

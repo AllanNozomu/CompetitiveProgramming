@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 28 ms
-Memory: 9.6 MB*\
-
 class Solution {
 public:
     static int cmp(int a, int b){

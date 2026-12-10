@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9 MB*\
-
 class Solution {
 public:
     bool isAlienSorted(vector<string>& words, string order) {

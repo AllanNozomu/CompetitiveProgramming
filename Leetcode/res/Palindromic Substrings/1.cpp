@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.5 MB*\
-
 class Solution {
 private:
     int countExpandingInCenter(string& s, int left, int right){

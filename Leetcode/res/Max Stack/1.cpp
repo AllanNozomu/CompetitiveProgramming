@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 104 ms
-Memory: 33.4 MB*\
-
 class MaxStack {
 private:
     map<int, vector<list<int>::iterator>> nodes;

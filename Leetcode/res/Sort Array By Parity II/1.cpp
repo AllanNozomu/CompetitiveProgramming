@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 80 ms
-Memory: 11.8 MB*\
-
 class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& A) {

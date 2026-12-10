@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 96 ms
-Memory: 11.3 MB*\
-
 class Solution {
 public:
     int numSquares(int n) {

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 104 ms
-Memory: 32.6 MB*\
-
 class Solution {
 public:
     
@@ -15,20 +10,20 @@ public:
     }
     
     bool exists(string word, const vector<vector<char>>& board, int x, int y, int pos){
-        if (pos == word.size() - 1 && board[x,y] == word[pos]) return true;
+        if (pos == word.size() - 1 && board[x][y] == word[pos]) return true;
         
-        visited[x,y] = true;
-        if (board[x,y] == word[pos]){
+        visited[x][y] = true;
+        if (board[x][y] == word[pos]){
             vector<pair<int, int>> neighbours = {{x,y+1}, {x,y-1}, {x+1,y}, {x-1,y}};
             for (auto neighbour : neighbours){
-                if (in_bounds(neighbour.first, neighbour.second, board) && !visited[neighbour.first,neighbour.second] ){
+                if (in_bounds(neighbour.first, neighbour.second, board) && !visited[neighbour.first][neighbour.second] ){
                     if (exists(word, board, neighbour.first, neighbour.second, pos + 1)){
                         return true;
                     }
                 }
             }
         }
-        visited[x,y] = false;
+        visited[x][y] = false;
         return false;
     }
     
@@ -43,7 +38,7 @@ public:
         int count = 0;
         for (int i = 0 ; i < board.size(); ++i){
             for (int j = 0 ; j < board[0].size(); ++j){
-                if (board[i,j] == word[0]){
+                if (board[i][j] == word[0]){
                     start_positions[count++] = {i,j};
                 }
             }

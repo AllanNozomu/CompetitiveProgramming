@@ -1,23 +1,32 @@
-\*
-Author: allannozomu
-Runtime: 40 ms
-Memory: 20 MB*\
-
 class Solution {
 public:
-    vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        unordered_map<string, vector<string>> mapa;
+    string countSort(string& s) {
+        int alphabet[26] = {};
         
-        for (const string& str : strs){
-            string key = str;
-            sort(key.begin(), key.end());
-            mapa[key].push_back(str);
+        for (auto c : s){
+            alphabet[c - 'a']++;
+        }
+        string sorted;
+        for (int i = 0; i < 26; ++i) {
+            for (int j = 0 ; j < alphabet[i]; j++) {
+                sorted += (i + 'a');
+            }
+        }
+        return sorted;
+    }
+    
+    vector<vector<string>> groupAnagrams(vector<string>& strs) {
+        unordered_map<string, vector<string>> groupedAnagrams;
+        
+        for (auto current : strs) {
+            groupedAnagrams[countSort(current)].push_back(current);
         }
         
         vector<vector<string>> res;
-        for (auto key : mapa){
-            res.push_back(key.second);
+        for (pair<string, vector<string>> groupedAnagram : groupedAnagrams) {
+            res.push_back(groupedAnagram.second);
         }
+        
         return res;
     }
 };

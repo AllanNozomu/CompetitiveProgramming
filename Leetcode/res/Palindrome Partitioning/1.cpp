@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 32 ms
-Memory: 29.4 MB*\
-
 class Solution {
 private:
     unordered_map<int, vector<vector<string>>> memo;

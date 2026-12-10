@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.8 MB*\
-
 class Solution {
 public:
     int search(vector<int>& nums, int target) {

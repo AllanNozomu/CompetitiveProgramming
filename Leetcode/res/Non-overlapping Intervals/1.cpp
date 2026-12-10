@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 11.5 MB*\
-
 class Solution {
 public:
     int eraseOverlapIntervals(vector<vector<int>>& intervals) {
@@ -16,9 +11,9 @@ public:
         int answer = 0;
         
         for (int i = 1; i < intervals.size(); ++i){
-            if (intervals[i,0] < curr_interval[1]){
+            if (intervals[i][0] < curr_interval[1]){
                 answer++;
-                if (curr_interval[1] > intervals[i,1]) {
+                if (curr_interval[1] > intervals[i][1]) {
                     curr_interval = intervals[i];
                 }
             } else {

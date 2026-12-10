@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.3 MB*\
-
 class Solution {
 public:
     int scoreOfParentheses(string S) {

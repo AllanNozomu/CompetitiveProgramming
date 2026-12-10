@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 20 ms
-Memory: 11.4 MB*\
-
 class Solution {
 public:
     bool isBipartite(vector<vector<int>>& graph) {

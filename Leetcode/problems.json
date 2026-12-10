@@ -125,6 +125,12 @@
     "difficulty": "Hard",
     "paid": false
   },
+  "Swap Nodes in Pairs": {
+    "id": 24,
+    "slug": "swap-nodes-in-pairs",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Reverse Nodes in k-Group": {
     "id": 25,
     "slug": "reverse-nodes-in-k-group",
@@ -140,6 +146,12 @@
   "Implement strStr()": {
     "id": 28,
     "slug": "implement-strstr",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Find the Index of the First Occurrence in a String": {
+    "id": 28,
+    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
     "difficulty": "Easy",
     "paid": false
   },
@@ -167,10 +179,22 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Search Insert Position": {
+    "id": 35,
+    "slug": "search-insert-position",
+    "difficulty": "Easy",
+    "paid": false
+  },
   "Valid Sudoku": {
     "id": 36,
     "slug": "valid-sudoku",
     "difficulty": "Medium",
+    "paid": false
+  },
+  "Sudoku Solver": {
+    "id": 37,
+    "slug": "sudoku-solver",
+    "difficulty": "Hard",
     "paid": false
   },
   "Count and Say": {
@@ -182,6 +206,12 @@
   "Combination Sum": {
     "id": 39,
     "slug": "combination-sum",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Combination Sum II": {
+    "id": 40,
+    "slug": "combination-sum-ii",
     "difficulty": "Medium",
     "paid": false
   },
@@ -212,6 +242,12 @@
   "Permutations": {
     "id": 46,
     "slug": "permutations",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Permutations II": {
+    "id": 47,
+    "slug": "permutations-ii",
     "difficulty": "Medium",
     "paid": false
   },
@@ -248,6 +284,12 @@
   "Merge Intervals": {
     "id": 56,
     "slug": "merge-intervals",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Insert Interval": {
+    "id": 57,
+    "slug": "insert-interval",
     "difficulty": "Medium",
     "paid": false
   },
@@ -383,6 +425,18 @@
     "difficulty": "Easy",
     "paid": false
   },
+  "Construct Binary Tree from Preorder and Inorder Traversal": {
+    "id": 105,
+    "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Convert Sorted Array to Binary Search Tree": {
+    "id": 108,
+    "slug": "convert-sorted-array-to-binary-search-tree",
+    "difficulty": "Easy",
+    "paid": false
+  },
   "Balanced Binary Tree": {
     "id": 110,
     "slug": "balanced-binary-tree",
@@ -392,6 +446,12 @@
   "Flatten Binary Tree to Linked List": {
     "id": 114,
     "slug": "flatten-binary-tree-to-linked-list",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Populating Next Right Pointers in Each Node": {
+    "id": 116,
+    "slug": "populating-next-right-pointers-in-each-node",
     "difficulty": "Medium",
     "paid": false
   },
@@ -449,10 +509,22 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Gas Station": {
+    "id": 134,
+    "slug": "gas-station",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Single Number": {
     "id": 136,
     "slug": "single-number",
     "difficulty": "Easy",
+    "paid": false
+  },
+  "Single Number II": {
+    "id": 137,
+    "slug": "single-number-ii",
+    "difficulty": "Medium",
     "paid": false
   },
   "Word Break": {
@@ -470,6 +542,12 @@
   "Linked List Cycle II": {
     "id": 142,
     "slug": "linked-list-cycle-ii",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Insertion Sort List": {
+    "id": 147,
+    "slug": "insertion-sort-list",
     "difficulty": "Medium",
     "paid": false
   },
@@ -623,6 +701,12 @@
     "difficulty": "Easy",
     "paid": false
   },
+  "Basic Calculator II": {
+    "id": 227,
+    "slug": "basic-calculator-ii",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Palindrome Linked List": {
     "id": 234,
     "slug": "palindrome-linked-list",
@@ -707,6 +791,12 @@
     "difficulty": "Easy",
     "paid": false
   },
+  "Ugly Number II": {
+    "id": 264,
+    "slug": "ugly-number-ii",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Alien Dictionary": {
     "id": 269,
     "slug": "alien-dictionary",
@@ -767,6 +857,12 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Word Pattern": {
+    "id": 290,
+    "slug": "word-pattern",
+    "difficulty": "Easy",
+    "paid": false
+  },
   "Serialize and Deserialize Binary Tree": {
     "id": 297,
     "slug": "serialize-and-deserialize-binary-tree",
@@ -797,6 +893,12 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Minimum Height Trees": {
+    "id": 310,
+    "slug": "minimum-height-trees",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Sparse Matrix Multiplication": {
     "id": 311,
     "slug": "sparse-matrix-multiplication",
@@ -820,6 +922,12 @@
     "slug": "coin-change",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Maximum Size Subarray Sum Equals k": {
+    "id": 325,
+    "slug": "maximum-size-subarray-sum-equals-k",
+    "difficulty": "Medium",
+    "paid": true
   },
   "Longest Increasing Path in a Matrix": {
     "id": 329,
@@ -959,6 +1067,12 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Add Two Numbers II": {
+    "id": 445,
+    "slug": "add-two-numbers-ii",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Find All Numbers Disappeared in an Array": {
     "id": 448,
     "slug": "find-all-numbers-disappeared-in-an-array",
@@ -969,6 +1083,12 @@
     "id": 454,
     "slug": "4sum-ii",
     "difficulty": "Medium",
+    "paid": false
+  },
+  "Poor Pigs": {
+    "id": 458,
+    "slug": "poor-pigs",
+    "difficulty": "Hard",
     "paid": false
   },
   "Hamming Distance": {
@@ -1001,10 +1121,22 @@
     "difficulty": "Easy",
     "paid": false
   },
+  "Reverse Words in a String III": {
+    "id": 557,
+    "slug": "reverse-words-in-a-string-iii",
+    "difficulty": "Easy",
+    "paid": false
+  },
   "Subarray Sum Equals K": {
     "id": 560,
     "slug": "subarray-sum-equals-k",
     "difficulty": "Medium",
+    "paid": false
+  },
+  "Binary Tree Tilt": {
+    "id": 563,
+    "slug": "binary-tree-tilt",
+    "difficulty": "Easy",
     "paid": false
   },
   "Shortest Unsorted Continuous Subarray": {
@@ -1016,6 +1148,12 @@
   "Delete Operation for Two Strings": {
     "id": 583,
     "slug": "delete-operation-for-two-strings",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Valid Square": {
+    "id": 593,
+    "slug": "valid-square",
     "difficulty": "Medium",
     "paid": false
   },
@@ -1061,10 +1199,22 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "24 Game": {
+    "id": 679,
+    "slug": "24-game",
+    "difficulty": "Hard",
+    "paid": false
+  },
   "Valid Palindrome II": {
     "id": 680,
     "slug": "valid-palindrome-ii",
     "difficulty": "Easy",
+    "paid": false
+  },
+  "Employee Importance": {
+    "id": 690,
+    "slug": "employee-importance",
+    "difficulty": "Medium",
     "paid": false
   },
   "Top K Frequent Words": {
@@ -1127,6 +1277,24 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Bus Routes": {
+    "id": 815,
+    "slug": "bus-routes",
+    "difficulty": "Hard",
+    "paid": false
+  },
+  "Flipping an Image": {
+    "id": 832,
+    "slug": "flipping-an-image",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Longest Mountain in Array": {
+    "id": 845,
+    "slug": "longest-mountain-in-array",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Backspace String Compare": {
     "id": 874,
     "slug": "backspace-string-compare",
@@ -1139,10 +1307,28 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Word Subsets": {
+    "id": 916,
+    "slug": "word-subsets",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Monotonic Array": {
     "id": 932,
     "slug": "monotonic-array",
     "difficulty": "Easy",
+    "paid": false
+  },
+  "Range Sum of BST": {
+    "id": 938,
+    "slug": "range-sum-of-bst",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Minimum Area Rectangle": {
+    "id": 939,
+    "slug": "minimum-area-rectangle",
+    "difficulty": "Medium",
     "paid": false
   },
   "Sort Array By Parity": {
@@ -1193,6 +1379,12 @@
     "difficulty": "Medium",
     "paid": false
   },
+  "Maximum Difference Between Node and Ancestor": {
+    "id": 1026,
+    "slug": "maximum-difference-between-node-and-ancestor",
+    "difficulty": "Medium",
+    "paid": false
+  },
   "Interval List Intersections": {
     "id": 1028,
     "slug": "interval-list-intersections",
@@ -1226,6 +1418,36 @@
   "Last Stone Weight": {
     "id": 1127,
     "slug": "last-stone-weight",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Minimum Cost to Move Chips to The Same Position": {
+    "id": 1217,
+    "slug": "minimum-cost-to-move-chips-to-the-same-position",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Find the Smallest Divisor Given a Threshold": {
+    "id": 1283,
+    "slug": "find-the-smallest-divisor-given-a-threshold",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Consecutive Characters": {
+    "id": 1446,
+    "slug": "consecutive-characters",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Where Will the Ball Fall": {
+    "id": 1706,
+    "slug": "where-will-the-ball-fall",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Valid Word": {
+    "id": 3136,
+    "slug": "valid-word",
     "difficulty": "Easy",
     "paid": false
   }

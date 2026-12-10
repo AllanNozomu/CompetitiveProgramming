@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.2 MB*\
-
 class Solution {
 public:
     int lengthOfLongestSubstringKDistinct(string s, int k) {

@@ -17,3 +17,7 @@ template.cpp
 
 # Codeforces API credentials (codeforces_sync.py)
 .env
+
+# leetcode_sync.py progress of a stopped run
+.leetcode_sync_progress.json
+.leetcode_sync_progress.tmp

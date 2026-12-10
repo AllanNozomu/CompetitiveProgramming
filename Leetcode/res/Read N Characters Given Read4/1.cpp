@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.3 MB*\
-
 // Forward declaration of the read4 API.
 int read4(char *buf);
 

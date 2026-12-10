@@ -1,42 +1,32 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.8 MB*\
-
-/**
- * Definition for an interval.
- * struct Interval {
- *     int start;
- *     int end;
- *     Interval() : start(0), end(0) {}
- *     Interval(int s, int e) : start(s), end(e) {}
- * };
- */
-bool comp(Interval a, Interval b){
-        return a.start < b.start;
-}
 class Solution {
 public:
-   
-    
-    vector<Interval> merge(vector<Interval>& intervals) {
-        if (intervals.size() == 0)
-            return intervals;
+    vector<vector<int>> merge(vector<vector<int>>& intervals) {
+        vector<pair<int, int>> all_events;
         
-        sort(intervals.begin(), intervals.end(), comp);
+        for (auto interval : intervals){
+            all_events.push_back({interval[0], 0});
+            all_events.push_back({interval[1], 1});
+        }
         
-        vector<Interval> res;
-        Interval previous = intervals[0];
+        sort(all_events.begin(), all_events.end());
         
-        for(Interval interval : intervals){
-            if (previous.end >= interval.start){
-                previous = Interval(previous.start, max(interval.end, previous.end));
-            }else {
-                res.push_back(previous);
-                previous = interval;
+        int open_count = 0;
+        int open_time = 0;
+        vector<vector<int>> merged_intervals;
+        
+        for (auto event : all_events){
+            if (event.second == 0){
+                if (open_count == 0){
+                    open_time = event.first;
+                } 
+                open_count++;
+            } else {
+                open_count--;
+                if (open_count == 0){
+                    merged_intervals.push_back({open_time, event.first});
+                }
             }
         }
-        res.push_back(previous);
-        return res;
+        return merged_intervals;
     }
 };

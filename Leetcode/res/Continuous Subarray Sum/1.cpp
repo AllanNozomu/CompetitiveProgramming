@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 11.5 MB*\
-
 class Solution {
 public:
     bool checkSubarraySum(vector<int>& nums, int k) {

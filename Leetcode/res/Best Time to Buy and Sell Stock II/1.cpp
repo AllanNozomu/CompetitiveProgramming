@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.5 MB*\
-
 class Solution {
 public:
     int maxProfit(vector<int>& prices) {

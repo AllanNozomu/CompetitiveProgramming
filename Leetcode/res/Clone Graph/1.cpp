@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 28 ms
-Memory: 16.5 MB*\
-
 /*
 // Definition for a Node.
 class Node {

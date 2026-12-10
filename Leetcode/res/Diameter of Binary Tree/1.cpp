@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 20.9 MB*\
-
 /**
  * Definition for a binary tree node.
  * struct TreeNode {

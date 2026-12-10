@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 0 ms
-Memory: 8.2 MB*\
-
 class Solution {
 public:
     int numTrees(int n) {

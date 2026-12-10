@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 204 ms
-Memory: 10.9 MB*\
-
 class Solution {
 private:
     vector<int> primes;

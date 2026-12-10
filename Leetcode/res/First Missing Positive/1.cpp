@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.5 MB*\
-
 class Solution {
 public:
     int firstMissingPositive(vector<int>& nums) {

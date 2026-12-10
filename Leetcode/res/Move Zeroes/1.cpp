@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 9.4 MB*\
-
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {

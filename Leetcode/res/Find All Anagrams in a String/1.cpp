@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 24 ms
-Memory: 10.4 MB*\
-
 class Solution {
 public:
     vector<int> findAnagrams(string s, string p) {

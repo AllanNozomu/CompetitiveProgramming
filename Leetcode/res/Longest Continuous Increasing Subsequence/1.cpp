@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 16 ms
-Memory: 9.4 MB*\
-
 class Solution {
 public:
     int findLengthOfLCIS(vector<int>& nums) {

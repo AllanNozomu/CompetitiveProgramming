@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: N/A*\
-
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {   

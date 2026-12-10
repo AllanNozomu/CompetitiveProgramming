@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 10.1 MB*\
-
 class Solution {
 public:
     string shiftToA(string s){

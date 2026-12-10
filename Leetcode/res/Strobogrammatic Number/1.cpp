@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.3 MB*\
-
 class Solution {
 public:
     int compareStrobogrammatic(char a, char b){

@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 4 ms
-Memory: 8.3 MB*\
-
 // Forward declaration of isBadVersion API.
 bool isBadVersion(int version);
 

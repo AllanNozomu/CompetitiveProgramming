@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 340 ms
-Memory: 17.3 MB*\
-
 class Solution {
 public:
     pair<long, long> operate(long acc, char operation, long num, long previous){

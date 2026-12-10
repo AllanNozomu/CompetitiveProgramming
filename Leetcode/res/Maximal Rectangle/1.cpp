@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 28 ms
-Memory: 10.4 MB*\
-
 class Solution {
 public:
     int maxRectangle(vector<int>& v){
@@ -26,7 +21,7 @@ public:
         
         for (int i = 0; i < matrix.size(); ++i){
             for (int j = 0; j < matrix[0].size(); ++j){
-                if (matrix[i,j] == '1'){
+                if (matrix[i][j] == '1'){
                     heights[j]++;
                 } else {
                     heights[j] = 0;

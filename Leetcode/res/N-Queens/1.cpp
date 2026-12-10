@@ -1,8 +1,3 @@
-\*
-Author: allannozomu
-Runtime: 8 ms
-Memory: 10.4 MB*\
-
 class Solution {
 public:
     vector<string> make_board(vector<int>& state){
