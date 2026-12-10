@@ -1,6 +1,15 @@
-in*
+# Test input/output files
+CSES/graphs/1193/input
+URI/1_iniciante/input
+URI/2_adhoc/input
+URI/3_strings/input
+URI/4_estruturas/input
+URI/4_estruturas/output
+URI/5_matematica/input
+URI/7_grafos/input
+URI/7_grafos/output
+
 CP.code-workspace
-out*
 ouput
 __pycache__/
 *.exe
