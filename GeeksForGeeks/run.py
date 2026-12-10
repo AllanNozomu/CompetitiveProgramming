@@ -13,9 +13,7 @@ import json
 import os
 import re
 import shutil
-import subprocess
 import sys
-import threading
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -26,6 +24,7 @@ _spec = importlib.util.spec_from_file_location("leetcode_run", ROOT / "Leetcode"
 lr = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(lr)
 lr.BUILD = HERE / "build"
+judge_run = lr.judge_run  # shared: running, timing, checking the output
 
 USAGE_NOTES = r"""
 choosing the solution:
@@ -61,7 +60,9 @@ output
 examples:
   python3 GeeksForGeeks/run.py rotten-oranges                     type / paste the input (Ctrl+D ends it)
   python3 GeeksForGeeks/run.py rotten-oranges --input in.txt      read it from a file
-  python3 GeeksForGeeks/run.py rotten-oranges -i in.txt -o out.txt  and write the output to a file
+  python3 GeeksForGeeks/run.py rotten-oranges -i in.txt -o out.txt  and also write the output to a file
+  python3 GeeksForGeeks/run.py rotten-oranges -i in.txt -e expected.txt  check it: OK or WRONG ANSWER
+  python3 run.py gfg rotten-oranges                               the same, through the root script
 
 The generated files stay in GeeksForGeeks/build/; the last build can be run again with
   C++: GeeksForGeeks/build/main    Java: java -cp GeeksForGeeks/build Main
@@ -208,12 +209,13 @@ def feed(source, sink, names):
 
 def main():
     parser = argparse.ArgumentParser(
+        prog=os.path.relpath(Path(__file__).resolve()),
         description="Compile and run a GeeksForGeeks solution (C++, Java or Python 3): generates its main(), "
                     "reads the input as written in the GfG examples and prints the results.",
         epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("solution", help="solution file, problem folder, problem slug (or prefix), or GfG URL")
     parser.add_argument("-i", "--input", type=Path, help="read the input from this file (default: type it)")
-    parser.add_argument("-o", "--output", type=Path, help="write the output to this file (default: print it)")
+    judge_run.add_test_options(parser)
     parser.add_argument("-l", "--lang", choices=list(lr.LANGUAGES), help="language to test when there are several")
     parser.add_argument("-m", "--method", help="method to call (default: the entry method of Solution)")
     parser.add_argument("-c", "--class", dest="cls", metavar="NAME", help="class to test in a design problem")
@@ -234,27 +236,12 @@ def main():
     print(f"{lr.LANGUAGES[lang]}: {os.path.relpath(source)} -> {os.path.relpath(generated)}", file=sys.stderr)
     names = info.get("names") if info.get("method") else None  # design problems: lines are passed as they are
 
-    source_in = open(args.input, encoding="utf-8") if args.input else sys.stdin
-    stdout = open(args.output, "wb") if args.output else None
     if not args.input and sys.stdin.isatty():
         print(f"Calling {info['display']}", file=sys.stderr)
         example = ", ".join(f"{n} = ..." for n in names) if names else "the two lines of operations and arguments"
         print(f"Paste the example's Input line ({example}), one test per line, or one value per line; "
               "Ctrl+D to finish:", file=sys.stderr)
-    process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=stdout)
-    threading.Thread(target=feed, args=(source_in, process.stdin, names), daemon=True).start()
-    try:
-        code = process.wait()
-    except KeyboardInterrupt:
-        process.kill()
-        code = 130
-    finally:
-        for f in (stdout, source_in if args.input else None):
-            if f:
-                f.close()
-    if args.output and code == 0:
-        print(f"Output written to {args.output}", file=sys.stderr)
-    sys.exit(code)
+    judge_run.execute(command, args, args.input, feed=lambda source, sink: feed(source, sink, names))
 
 
 if __name__ == "__main__":

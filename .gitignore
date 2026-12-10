@@ -31,6 +31,12 @@ template.cpp
 .leetcode_sync_progress.json
 .leetcode_sync_progress.tmp
 
-# Leetcode/run.py generated files
+# run.py generated files (Leetcode/run.py, GeeksForGeeks/run.py, judge_run.py)
 Leetcode/build/
 GeeksForGeeks/build/
+CSES/build/
+Codeforces/build/
+Kattis/build/
+OBI/build/
+URI/build/
+UVa/build/

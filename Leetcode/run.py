@@ -17,6 +17,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RES = HERE / "res"
+sys.path.insert(0, str(HERE.parent))
+import judge_run  # noqa: E402  (shared: running, timing, checking the output)
+
 BUILD = HERE / "build"
 
 LANGUAGES = {"cpp": "C++", "java": "Java", "py": "Python 3"}
@@ -25,8 +28,8 @@ NODE_CLASSES = ("ListNode", "TreeNode", "Node")
 USAGE_NOTES = r"""
 choosing the solution:
   SOLUTION is a solution file, a problem folder or a problem title, e.g. "Two Sum"
-  for Leetcode/res/Two Sum/. In a folder the highest-numbered file of each language
-  is used (1.cpp, 2.cpp -> 2.cpp). When the folder has solutions in more than one
+  for Leetcode/res/Two Sum/ (its slug two-sum or LeetCode URL work too). In a
+  folder the highest-numbered file of each language is used (1.cpp, 2.cpp -> 2.cpp). When the folder has solutions in more than one
   language, you are asked which one to test (or pass --lang cpp|java|py).
   The method called is the first public method of class Solution (or --method NAME).
 
@@ -66,7 +69,9 @@ input and output: LeetCode notation
 examples:
   python3 Leetcode/run.py "Two Sum"                               type the input (Ctrl+D ends it)
   python3 Leetcode/run.py "Two Sum" --input in.txt                read it from a file
-  python3 Leetcode/run.py "Two Sum" -i in.txt -o out.txt          and write the output to a file
+  python3 Leetcode/run.py "Two Sum" -i in.txt -o out.txt          and also write the output to a file
+  python3 Leetcode/run.py "Two Sum" -i in.txt -e expected.txt     check it: OK or WRONG ANSWER
+  python3 run.py lc "Two Sum"                                     the same, through the root script
   python3 Leetcode/run.py "Leetcode/res/Word Search/1.java"
 
 The generated files stay in Leetcode/build/; the last build can be run again with
@@ -1145,9 +1150,22 @@ def ask_language(options, folder):
                  f"{'|'.join(ext for ext, _ in options)}")
 
 
+def title_of(target):
+    """Problem title for a LeetCode URL or slug ("two-sum" -> "Two Sum"), from problems.json."""
+    m = re.search(r"leetcode\.com/problems/([\w-]+)", target)
+    slug = (m.group(1) if m else target).strip("/").lower()
+    try:
+        import json
+        problems = json.loads((HERE / "problems.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return next((title for title, meta in problems.items() if meta.get("slug") == slug), None)
+
+
 def resolve(target, lang=None):
-    """(path, language) for a solution file, a problem folder or a problem title."""
-    for candidate in (Path(target), RES / target):
+    """(path, language) for a solution file, a problem folder, a problem title, slug or URL."""
+    title = None if (Path(target).exists() or (RES / target).exists()) else title_of(target)
+    for candidate in (Path(target), RES / target) + ((RES / title,) if title else ()):
         if candidate.is_file():
             ext = candidate.suffix.lstrip(".")
             if ext not in LANGUAGES:
@@ -1170,7 +1188,8 @@ def resolve(target, lang=None):
                 sys.exit(f"No C++, Java or Python solution in {candidate}")
             ext, path = options[0] if len(options) == 1 else ask_language(options, candidate)
             return path, ext
-    sys.exit(f"Not found: {target} (give a solution file, a problem folder or a title from Leetcode/res)")
+    sys.exit(f"Not found: {target} (give a solution file, a problem folder, a title from Leetcode/res, "
+             "or the problem's slug or URL)")
 
 
 # ================================================================ source analysis (C++ / Java)
@@ -1592,12 +1611,13 @@ BUILDERS = {"java": java_build, "cpp": cpp_build, "py": py_build}
 
 def main():
     parser = argparse.ArgumentParser(
+        prog=os.path.relpath(Path(__file__).resolve()),
         description="Compile and run a LeetCode solution (C++, Java or Python 3): generates its main(), "
                     "reads the input in LeetCode notation and prints the results.",
         epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("solution", help="solution file, problem folder, or problem title from Leetcode/res")
     parser.add_argument("-i", "--input", type=Path, help="read the input from this file (default: type it)")
-    parser.add_argument("-o", "--output", type=Path, help="write the output to this file (default: print it)")
+    judge_run.add_test_options(parser)
     parser.add_argument("-l", "--lang", choices=list(LANGUAGES), help="language to test when there are several")
     parser.add_argument("-m", "--method", help="method to call (default: first public method of Solution)")
     parser.add_argument("-c", "--class", dest="cls", metavar="NAME", help="class to test in a design problem")
@@ -1617,23 +1637,11 @@ def main():
     info, command, generated = BUILDERS[lang](source, args.method, args.cls)
     print(f"{LANGUAGES[lang]}: {os.path.relpath(source)} -> {os.path.relpath(generated)}", file=sys.stderr)
 
-    stdin = open(args.input, "rb") if args.input else None
-    stdout = open(args.output, "wb") if args.output else None
-    if stdin is None and sys.stdin.isatty():
+    if args.input is None and sys.stdin.isatty():
         print(f"Calling {info['display']}", file=sys.stderr)
         print("Type the input in LeetCode notation, one line per parameter (see --help); Ctrl+D to finish:",
               file=sys.stderr)
-    try:
-        code = subprocess.run(command, stdin=stdin, stdout=stdout).returncode
-    except KeyboardInterrupt:
-        code = 130
-    finally:
-        for f in (stdin, stdout):
-            if f:
-                f.close()
-    if args.output and code == 0:
-        print(f"Output written to {args.output}", file=sys.stderr)
-    sys.exit(code)
+    judge_run.execute(command, args, args.input)
 
 
 if __name__ == "__main__":
