@@ -399,17 +399,6 @@ def generate_main(results):
             note = f" — {judge.profile_note}" if judge.profile_note else ""
             lines.append(f"- [{judge.name}]({judge.profile}){note}")
 
-    lines += [
-        "",
-        "## Tools",
-        "",
-        "- `new_problem.py` — creates the folder/file for a new solution from the problem URL, "
-        "using the judge's `_template/` starter files.",
-        "- `codeforces_sync.py` — downloads accepted Codeforces submissions that are not in the repository yet "
-        "(API credentials in a git-ignored `.env`).",
-        "- `readme_generator.py` — regenerates this README and the README of every judge folder.",
-        "- `off/` — reusable snippets (segment tree, sparse table, template) and a Makefile to build them.",
-    ]
     write(ROOT / "README.md", lines)
     print(f"README.md: {total} problems")
 
