@@ -1,3 +1,5 @@
+# Problem: Kattis: Giftbox (giftbox)
+# https://open.kattis.com/problems/giftbox
 n = int(input())
 
 boxes = []

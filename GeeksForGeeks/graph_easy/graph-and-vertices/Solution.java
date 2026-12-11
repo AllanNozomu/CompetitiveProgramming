@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Graph And Vertices (graph-and-vertices)
+// https://www.geeksforgeeks.org/problems/graph-and-vertices/1
 class Solution {
     static long count(int n) {
         return Math.round(Math.pow(2, sumUpTo(n)));

@@ -1,3 +1,5 @@
+# Problem: Leetcode 593. Valid Square (valid-square)
+# https://leetcode.com/problems/valid-square
 class Solution:
 
     def dist(a,b):

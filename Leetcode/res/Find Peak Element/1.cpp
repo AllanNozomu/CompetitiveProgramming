@@ -1,3 +1,5 @@
+// Problem: Leetcode 162. Find Peak Element (find-peak-element)
+// https://leetcode.com/problems/find-peak-element
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {   

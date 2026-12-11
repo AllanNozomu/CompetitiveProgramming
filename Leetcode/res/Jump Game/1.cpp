@@ -1,3 +1,5 @@
+// Problem: Leetcode 55. Jump Game (jump-game)
+// https://leetcode.com/problems/jump-game
 class Solution {
 public:
     bool canJump(vector<int>& nums) {

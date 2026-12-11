@@ -1,3 +1,5 @@
+// Problem: Leetcode 560. Subarray Sum Equals K (subarray-sum-equals-k)
+// https://leetcode.com/problems/subarray-sum-equals-k
 import java.util.HashMap;
 
 class Solution {

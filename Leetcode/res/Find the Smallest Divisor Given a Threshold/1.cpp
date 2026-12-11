@@ -1,3 +1,5 @@
+// Problem: Leetcode 1283. Find the Smallest Divisor Given a Threshold (find-the-smallest-divisor-given-a-threshold)
+// https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold
 class Solution {
 public:
     int getTreshold(vector<int>& nums, int divisor) {

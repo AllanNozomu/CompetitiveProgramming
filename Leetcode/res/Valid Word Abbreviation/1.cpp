@@ -1,3 +1,5 @@
+// Problem: Leetcode 408. Valid Word Abbreviation (valid-word-abbreviation)
+// https://leetcode.com/problems/valid-word-abbreviation
 class Solution {
 public:
     

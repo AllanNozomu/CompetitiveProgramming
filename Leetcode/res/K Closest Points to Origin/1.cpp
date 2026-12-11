@@ -1,3 +1,5 @@
+// Problem: Leetcode 1014. K Closest Points to Origin (k-closest-points-to-origin)
+// https://leetcode.com/problems/k-closest-points-to-origin
 class Solution {
     
 static double distance(vector<int> p){

@@ -1,3 +1,5 @@
+// Problem: Leetcode 120. Triangle (triangle)
+// https://leetcode.com/problems/triangle
 class Solution {
 public:
     int minimumTotal(vector<vector<int>>& triangle) {

@@ -1,3 +1,5 @@
+// Problem: Leetcode 951. Partition Array into Disjoint Intervals (partition-array-into-disjoint-intervals)
+// https://leetcode.com/problems/partition-array-into-disjoint-intervals
 class Solution {
 public:
     int partitionDisjoint(vector<int>& A) {        

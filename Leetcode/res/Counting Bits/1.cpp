@@ -1,3 +1,5 @@
+// Problem: Leetcode 338. Counting Bits (counting-bits)
+// https://leetcode.com/problems/counting-bits
 class Solution {
 public:
     vector<int> countBits(int num) {

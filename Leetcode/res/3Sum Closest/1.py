@@ -1,3 +1,5 @@
+# Problem: Leetcode 16. 3Sum Closest (3sum-closest)
+# https://leetcode.com/problems/3sum-closest
 class Solution:
     def threeSumClosest(self, nums: List[int], target: int) -> int:   
         nums.sort()

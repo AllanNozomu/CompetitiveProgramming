@@ -1,3 +1,5 @@
+# Problem: Leetcode 22. Generate Parentheses (generate-parentheses)
+# https://leetcode.com/problems/generate-parentheses
 class Solution:
     solution = []
     size = 0

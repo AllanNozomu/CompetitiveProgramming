@@ -1,3 +1,5 @@
+// Problem: Leetcode 523. Continuous Subarray Sum (continuous-subarray-sum)
+// https://leetcode.com/problems/continuous-subarray-sum
 class Solution {
 public:
     bool checkSubarraySum(vector<int>& nums, int k) {

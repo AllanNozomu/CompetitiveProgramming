@@ -1,3 +1,5 @@
+// Problem: URI / beecrowd 1006
+// https://judge.beecrowd.com/pt/problems/view/1006
 #include <stdio.h>
  
 int main() {

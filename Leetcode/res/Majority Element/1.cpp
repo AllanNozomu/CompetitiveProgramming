@@ -1,3 +1,5 @@
+// Problem: Leetcode 169. Majority Element (majority-element)
+// https://leetcode.com/problems/majority-element
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {

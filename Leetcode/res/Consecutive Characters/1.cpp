@@ -1,3 +1,5 @@
+// Problem: Leetcode 1446. Consecutive Characters (consecutive-characters)
+// https://leetcode.com/problems/consecutive-characters
 class Solution {
 public:
     int maxPower(string s) {

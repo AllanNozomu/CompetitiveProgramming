@@ -1,3 +1,5 @@
+# Problem: Leetcode 5. Longest Palindromic Substring (longest-palindromic-substring)
+# https://leetcode.com/problems/longest-palindromic-substring
 class Solution:
     dp = {}
     longest = (0,0)

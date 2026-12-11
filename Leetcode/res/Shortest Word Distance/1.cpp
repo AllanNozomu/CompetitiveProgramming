@@ -1,3 +1,5 @@
+// Problem: Leetcode 243. Shortest Word Distance (shortest-word-distance)
+// https://leetcode.com/problems/shortest-word-distance
 class Solution {
 public:
     int shortestDistance(vector<string>& words, string word1, string word2) {

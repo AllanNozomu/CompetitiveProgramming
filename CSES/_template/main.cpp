@@ -1,3 +1,4 @@
+// PROBLEM_HEADER  (new_problem.py replaces this line with the problem name and URL)
 bool debug = false;
 
 #include<bits/stdc++.h>

@@ -1,3 +1,5 @@
+// Problem: Leetcode 380. Insert Delete GetRandom O(1) (insert-delete-getrandom-o1)
+// https://leetcode.com/problems/insert-delete-getrandom-o1
 class RandomizedSet {
 private:
     unordered_map<int, int> map;

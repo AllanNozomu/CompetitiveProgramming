@@ -1,3 +1,5 @@
+// Problem: Leetcode 20. Valid Parentheses (valid-parentheses)
+// https://leetcode.com/problems/valid-parentheses
 class Solution {
 public:
     bool isValid(string s) {

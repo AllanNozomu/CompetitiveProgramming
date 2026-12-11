@@ -1,3 +1,5 @@
+// Problem: Leetcode 340. Longest Substring with At Most K Distinct Characters (longest-substring-with-at-most-k-distinct-characters)
+// https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters
 class Solution {
 public:
     int lengthOfLongestSubstringKDistinct(string s, int k) {

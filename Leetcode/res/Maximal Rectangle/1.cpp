@@ -1,3 +1,5 @@
+// Problem: Leetcode 85. Maximal Rectangle (maximal-rectangle)
+// https://leetcode.com/problems/maximal-rectangle
 class Solution {
 public:
     int maxRectangle(vector<int>& v){

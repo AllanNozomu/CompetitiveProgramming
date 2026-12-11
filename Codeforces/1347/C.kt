@@ -1,3 +1,5 @@
+// Problem: Codeforces 1347C (1347/C)
+// https://codeforces.com/contest/1347/problem/C
 import java.lang.Integer.max
 import java.lang.Integer.min
 import java.util.HashSet

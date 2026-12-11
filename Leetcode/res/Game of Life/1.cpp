@@ -1,3 +1,5 @@
+// Problem: Leetcode 289. Game of Life (game-of-life)
+// https://leetcode.com/problems/game-of-life
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& board){

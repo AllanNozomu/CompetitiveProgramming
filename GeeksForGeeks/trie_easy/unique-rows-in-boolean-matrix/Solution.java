@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Unique Rows In Boolean Matrix (unique-rows-in-boolean-matrix)
+// https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1
 import java.util.ArrayList;
 
 class Solution {

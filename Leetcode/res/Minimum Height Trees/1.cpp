@@ -1,3 +1,5 @@
+// Problem: Leetcode 310. Minimum Height Trees (minimum-height-trees)
+// https://leetcode.com/problems/minimum-height-trees
 class Solution {
 public:
     pair<vector<int>, int> bfs(int start, unordered_map<int,vector<int>>& graph) {

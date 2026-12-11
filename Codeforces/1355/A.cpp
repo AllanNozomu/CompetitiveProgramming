@@ -1,3 +1,5 @@
+// Problem: Codeforces 1355A (1355/A)
+// https://codeforces.com/contest/1355/problem/A
 #include<bits/stdc++.h>
 
 using namespace std;

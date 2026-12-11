@@ -1,3 +1,5 @@
+// Problem: Leetcode 217. Contains Duplicate (contains-duplicate)
+// https://leetcode.com/problems/contains-duplicate
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {

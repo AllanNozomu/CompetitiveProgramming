@@ -310,6 +310,8 @@ def collect(judge):
         parts = file.relative_to(base).parts
         if "_template" in parts:  # starter files used by new_problem.py
             continue
+        if parts == ("run.py",) or any(p in ("build", "__pycache__") for p in parts):  # run.py and its builds
+            continue
         problem = judge.parse(parts)
         if problem is None:
             continue

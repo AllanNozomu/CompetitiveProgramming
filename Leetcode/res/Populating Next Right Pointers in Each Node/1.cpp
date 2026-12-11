@@ -1,3 +1,5 @@
+// Problem: Leetcode 116. Populating Next Right Pointers in Each Node (populating-next-right-pointers-in-each-node)
+// https://leetcode.com/problems/populating-next-right-pointers-in-each-node
 /*
 // Definition for a Node.
 class Node {

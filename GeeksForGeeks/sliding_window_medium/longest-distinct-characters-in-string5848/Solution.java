@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Longest Distinct Characters In String (longest-distinct-characters-in-string5848)
+// https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1
 import java.util.HashMap;
 
 class Solution {

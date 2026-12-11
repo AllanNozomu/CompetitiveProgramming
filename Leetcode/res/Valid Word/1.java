@@ -1,3 +1,5 @@
+// Problem: Leetcode 3136. Valid Word (valid-word)
+// https://leetcode.com/problems/valid-word
 class Solution {
     public boolean isValid(String word) {
         boolean containsVowel = false;

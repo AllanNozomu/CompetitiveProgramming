@@ -1,3 +1,5 @@
+// Problem: Leetcode 1127. Last Stone Weight (last-stone-weight)
+// https://leetcode.com/problems/last-stone-weight
 class Solution {
 public:
     int lastStoneWeight(vector<int>& stones) {

@@ -1,3 +1,5 @@
+// Problem: Codeforces 991A (991/A)
+// https://codeforces.com/contest/991/problem/A
 bool debug = false;
 
 #include<vector>

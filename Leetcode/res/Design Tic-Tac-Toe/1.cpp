@@ -1,3 +1,5 @@
+// Problem: Leetcode 348. Design Tic-Tac-Toe (design-tic-tac-toe)
+// https://leetcode.com/problems/design-tic-tac-toe
 class TicTacToe {
 private:
     vector<int> row_counter_1;

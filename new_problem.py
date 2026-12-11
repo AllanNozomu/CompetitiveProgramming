@@ -21,6 +21,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import problem_header
 from readme_generator import LANGUAGES, ROOT
 
 TEMPLATE_DIR = "_template"
@@ -228,6 +229,7 @@ def main():
     shutil.copyfile(available[lang], path)
     for step in target.after:
         step()
+    problem_header.apply(path)  # after the steps: a new Leetcode problem is only then in problems.json
     print(f"Created: {rel}")
 
 

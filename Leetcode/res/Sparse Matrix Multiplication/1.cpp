@@ -1,3 +1,5 @@
+// Problem: Leetcode 311. Sparse Matrix Multiplication (sparse-matrix-multiplication)
+// https://leetcode.com/problems/sparse-matrix-multiplication
 class Solution {
 public:
     int multiplyElement(vector<vector<int>>& A, int row, vector<vector<int>>& B, int col){

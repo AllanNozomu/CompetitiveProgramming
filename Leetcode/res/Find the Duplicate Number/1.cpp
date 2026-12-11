@@ -1,3 +1,5 @@
+// Problem: Leetcode 287. Find the Duplicate Number (find-the-duplicate-number)
+// https://leetcode.com/problems/find-the-duplicate-number
 class Solution {
 public:
     int findDuplicate(vector<int>& nums) {

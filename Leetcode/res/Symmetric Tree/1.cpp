@@ -1,3 +1,5 @@
+// Problem: Leetcode 101. Symmetric Tree (symmetric-tree)
+// https://leetcode.com/problems/symmetric-tree
 /**
  * Definition for a binary tree node.
  * struct TreeNode {

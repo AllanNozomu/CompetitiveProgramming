@@ -1,3 +1,5 @@
+// Problem: Codeforces 1095E (1095/E)
+// https://codeforces.com/contest/1095/problem/E
 bool debug = false;
 
 #include<vector>

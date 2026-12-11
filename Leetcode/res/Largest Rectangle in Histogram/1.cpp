@@ -1,3 +1,5 @@
+// Problem: Leetcode 84. Largest Rectangle in Histogram (largest-rectangle-in-histogram)
+// https://leetcode.com/problems/largest-rectangle-in-histogram
 class Solution {
 public:
     int largestRectangleArea(vector<int>& heights) {

@@ -1,3 +1,5 @@
+// Problem: Leetcode 67. Add Binary (add-binary)
+// https://leetcode.com/problems/add-binary
 class Solution {
 public:
     int sumChar(char a, char b, int carry){

@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Smallest Subarray With Sum Greater Than X (smallest-subarray-with-sum-greater-than-x5651)
+// https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1
 class Solution {
     public int smallestSubWithSum(int[] arr, int x) {
         int minSize = arr.length + 1;

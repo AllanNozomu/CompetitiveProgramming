@@ -1,3 +1,5 @@
+// Problem: Leetcode 543. Diameter of Binary Tree (diameter-of-binary-tree)
+// https://leetcode.com/problems/diameter-of-binary-tree
 /**
  * Definition for a binary tree node.
  * struct TreeNode {

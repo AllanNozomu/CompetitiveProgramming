@@ -1,3 +1,5 @@
+// Problem: Leetcode 721. Accounts Merge (accounts-merge)
+// https://leetcode.com/problems/accounts-merge
 class Solution {
 public:
     vector<vector<string>> accountsMerge(vector<vector<string>>& accounts) {

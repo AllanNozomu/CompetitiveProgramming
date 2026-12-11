@@ -1,3 +1,5 @@
+// Problem: Leetcode 583. Delete Operation for Two Strings (delete-operation-for-two-strings)
+// https://leetcode.com/problems/delete-operation-for-two-strings
 class Solution {
 public:
     int minDistance(string word1, string word2) {

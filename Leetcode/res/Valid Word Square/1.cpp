@@ -1,3 +1,5 @@
+// Problem: Leetcode 422. Valid Word Square (valid-word-square)
+// https://leetcode.com/problems/valid-word-square
 class Solution {
 public:
     bool validWordSquare(vector<string>& words) {

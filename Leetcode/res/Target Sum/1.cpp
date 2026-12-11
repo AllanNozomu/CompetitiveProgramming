@@ -1,3 +1,5 @@
+// Problem: Leetcode 494. Target Sum (target-sum)
+// https://leetcode.com/problems/target-sum
 class Solution {
 public:
     int findTargetSumWays(vector<int>& nums, int S) {

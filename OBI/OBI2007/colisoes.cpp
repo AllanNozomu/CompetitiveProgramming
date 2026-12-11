@@ -1,3 +1,4 @@
+// Problem: OBI 2007: colisoes
 #include <bits/stdc++.h>
 
 using namespace std;

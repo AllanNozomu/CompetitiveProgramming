@@ -1,3 +1,5 @@
+# Problem: URI / beecrowd 1120
+# https://judge.beecrowd.com/pt/problems/view/1120
 dim = input().split(' ')
 
 while not (dim[0] == '0' and dim[1] == '0'):

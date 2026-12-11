@@ -1,3 +1,5 @@
+// Problem: Leetcode 34. Find First and Last Position of Element in Sorted Array (find-first-and-last-position-of-element-in-sorted-array)
+// https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {

@@ -1,3 +1,4 @@
+// Problem: OBI 2015: quebra
 #include<bits/stdc++.h>
 #define mkp(a,b) make_pair(a,b)
 

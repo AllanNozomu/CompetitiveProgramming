@@ -1,3 +1,5 @@
+// Problem: UVa 101 (00101)
+// https://onlinejudge.org/external/1/101.pdf
 bool debug = false;
 
 #include<vector>

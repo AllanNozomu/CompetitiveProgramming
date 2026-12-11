@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Rotten Oranges (rotten-oranges2536)
+// https://www.geeksforgeeks.org/problems/rotten-oranges2536/1
 import java.util.LinkedList;
 import java.util.Queue;
 

@@ -1,3 +1,5 @@
+// Problem: Leetcode 47. Permutations II (permutations-ii)
+// https://leetcode.com/problems/permutations-ii
 class Solution {
 public:
     vector<vector<int>> permuteUnique(vector<int>& nums) {

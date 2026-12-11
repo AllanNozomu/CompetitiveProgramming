@@ -1,3 +1,5 @@
+// Problem: Leetcode 744. Network Delay Time (network-delay-time)
+// https://leetcode.com/problems/network-delay-time
 class Solution {
 public:
     int networkDelayTime(vector<vector<int>>& times, int N, int K) {

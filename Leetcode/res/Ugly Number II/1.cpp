@@ -1,3 +1,5 @@
+// Problem: Leetcode 264. Ugly Number II (ugly-number-ii)
+// https://leetcode.com/problems/ugly-number-ii
 class Solution {
 public:
     int nthUglyNumber(int n) {

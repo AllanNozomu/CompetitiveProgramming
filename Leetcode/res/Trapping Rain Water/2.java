@@ -1,3 +1,5 @@
+// Problem: Leetcode 42. Trapping Rain Water (trapping-rain-water)
+// https://leetcode.com/problems/trapping-rain-water
 class Solution {
     public int trap(int[] height) {
         int nCells = height.length;

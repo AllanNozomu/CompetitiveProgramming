@@ -1,3 +1,5 @@
+// Problem: Leetcode 56. Merge Intervals (merge-intervals)
+// https://leetcode.com/problems/merge-intervals
 class Solution {
 public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {

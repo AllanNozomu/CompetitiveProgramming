@@ -1,3 +1,5 @@
+// Problem: Leetcode 461. Hamming Distance (hamming-distance)
+// https://leetcode.com/problems/hamming-distance
 class Solution {
 public:
     int hammingDistance(int x, int y) {

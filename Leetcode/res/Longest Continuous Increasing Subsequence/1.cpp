@@ -1,3 +1,5 @@
+// Problem: Leetcode 674. Longest Continuous Increasing Subsequence (longest-continuous-increasing-subsequence)
+// https://leetcode.com/problems/longest-continuous-increasing-subsequence
 class Solution {
 public:
     int findLengthOfLCIS(vector<int>& nums) {

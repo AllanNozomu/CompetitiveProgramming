@@ -1,3 +1,5 @@
+// Problem: URI / beecrowd 3526
+// https://judge.beecrowd.com/pt/problems/view/3526
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;

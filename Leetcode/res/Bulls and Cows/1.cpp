@@ -1,3 +1,5 @@
+// Problem: Leetcode 299. Bulls and Cows (bulls-and-cows)
+// https://leetcode.com/problems/bulls-and-cows
 class Solution {
 public:
     string getHint(string secret, string guess) {

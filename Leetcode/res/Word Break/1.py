@@ -1,3 +1,5 @@
+# Problem: Leetcode 139. Word Break (word-break)
+# https://leetcode.com/problems/word-break
 class Solution:
     
     def word_break_aux(self, s: str, wordDict: List[str], dp) -> bool:

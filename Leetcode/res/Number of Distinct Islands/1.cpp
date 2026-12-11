@@ -1,3 +1,5 @@
+// Problem: Leetcode 694. Number of Distinct Islands (number-of-distinct-islands)
+// https://leetcode.com/problems/number-of-distinct-islands
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& grid){

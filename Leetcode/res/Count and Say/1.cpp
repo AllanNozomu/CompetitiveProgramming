@@ -1,3 +1,5 @@
+// Problem: Leetcode 38. Count and Say (count-and-say)
+// https://leetcode.com/problems/count-and-say
 class Solution {
 public:
     string buildCountAndSay(string s){

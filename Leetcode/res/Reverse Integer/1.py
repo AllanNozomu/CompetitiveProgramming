@@ -1,3 +1,5 @@
+# Problem: Leetcode 7. Reverse Integer (reverse-integer)
+# https://leetcode.com/problems/reverse-integer
 class Solution:
     def reverse(self, x: int) -> int:
         if abs(x) > ((1<<31) - 1):

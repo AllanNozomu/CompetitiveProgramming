@@ -1,3 +1,5 @@
+// Problem: Codeforces 1347B (1347/B)
+// https://codeforces.com/contest/1347/problem/B
 import java.lang.Integer.max
 import java.lang.Integer.min
 

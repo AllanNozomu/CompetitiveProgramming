@@ -1,3 +1,5 @@
+// Problem: Leetcode 406. Queue Reconstruction by Height (queue-reconstruction-by-height)
+// https://leetcode.com/problems/queue-reconstruction-by-height
 class Solution {
 public:
     vector<vector<int>> reconstructQueue(vector<vector<int>>& people) {

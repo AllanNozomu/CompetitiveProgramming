@@ -1,3 +1,5 @@
+// Problem: Leetcode 594. Longest Harmonious Subsequence (longest-harmonious-subsequence)
+// https://leetcode.com/problems/longest-harmonious-subsequence
 class Solution {
 public:
     int findLHS(vector<int>& nums) {

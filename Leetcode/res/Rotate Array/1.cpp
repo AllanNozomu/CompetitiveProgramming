@@ -1,3 +1,5 @@
+// Problem: Leetcode 189. Rotate Array (rotate-array)
+// https://leetcode.com/problems/rotate-array
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {

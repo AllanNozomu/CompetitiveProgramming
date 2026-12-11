@@ -1,3 +1,5 @@
+// Problem: Leetcode 252. Meeting Rooms (meeting-rooms)
+// https://leetcode.com/problems/meeting-rooms
 class Solution {
 public:
     bool canAttendMeetings(vector<vector<int>>& intervals) {

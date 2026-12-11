@@ -1,3 +1,5 @@
+// Problem: Leetcode 300. Longest Increasing Subsequence (longest-increasing-subsequence)
+// https://leetcode.com/problems/longest-increasing-subsequence
 class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {

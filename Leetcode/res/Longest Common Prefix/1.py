@@ -1,3 +1,5 @@
+# Problem: Leetcode 14. Longest Common Prefix (longest-common-prefix)
+# https://leetcode.com/problems/longest-common-prefix
 class Solution:
     def longestCommonPrefix(self, strs: List[str]) -> str:
         if not len(strs):

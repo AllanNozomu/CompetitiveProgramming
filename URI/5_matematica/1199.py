@@ -1,3 +1,5 @@
+# Problem: URI / beecrowd 1199
+# https://judge.beecrowd.com/pt/problems/view/1199
 while True:
     a = input()
     if a[0:2] == "0x":

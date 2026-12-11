@@ -1,3 +1,5 @@
+// Problem: Leetcode 1076. Brace Expansion (brace-expansion)
+// https://leetcode.com/problems/brace-expansion
 class Solution {
 public:
     

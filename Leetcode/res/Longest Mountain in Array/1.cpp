@@ -1,3 +1,5 @@
+// Problem: Leetcode 845. Longest Mountain in Array (longest-mountain-in-array)
+// https://leetcode.com/problems/longest-mountain-in-array
 class Solution {
 public:
     int longestMountain(vector<int>& A) {

@@ -1,3 +1,5 @@
+// Problem: Leetcode 716. Max Stack (max-stack)
+// https://leetcode.com/problems/max-stack
 class MaxStack {
 private:
     map<int, vector<list<int>::iterator>> nodes;

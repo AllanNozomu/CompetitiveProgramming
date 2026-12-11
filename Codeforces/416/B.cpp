@@ -1,3 +1,5 @@
+// Problem: Codeforces 416B (416/B)
+// https://codeforces.com/contest/416/problem/B
 bool debug = true;
 
 #include<vector>

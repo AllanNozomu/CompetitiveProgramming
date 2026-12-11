@@ -1,3 +1,5 @@
+// Problem: URI / beecrowd 1000
+// https://judge.beecrowd.com/pt/problems/view/1000
 import java.io.IOException;
  
 /**

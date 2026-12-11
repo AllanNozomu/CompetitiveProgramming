@@ -1,3 +1,5 @@
+# Problem: URI / beecrowd 1837
+# https://judge.beecrowd.com/pt/problems/view/1837
 nums = input().split(' ')
 a = int(nums[0])
 b = int(nums[1])

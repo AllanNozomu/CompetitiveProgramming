@@ -1,3 +1,5 @@
+// Problem: Leetcode 678. Valid Parenthesis String (valid-parenthesis-string)
+// https://leetcode.com/problems/valid-parenthesis-string
 class Solution {
 public:
     bool checkValidString(string s) {

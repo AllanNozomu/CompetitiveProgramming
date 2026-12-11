@@ -1,3 +1,5 @@
+// Problem: Leetcode 17. Letter Combinations of a Phone Number (letter-combinations-of-a-phone-number)
+// https://leetcode.com/problems/letter-combinations-of-a-phone-number
 class Solution {
 public:
     vector<char> getCharacters(char c){

@@ -1,3 +1,5 @@
+// Problem: Leetcode 325. Maximum Size Subarray Sum Equals k (maximum-size-subarray-sum-equals-k)
+// https://leetcode.com/problems/maximum-size-subarray-sum-equals-k
 class Solution {
 public:
     int maxSubArrayLen(vector<int>& nums, int k) {

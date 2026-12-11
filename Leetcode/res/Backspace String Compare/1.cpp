@@ -1,3 +1,5 @@
+// Problem: Leetcode 874. Backspace String Compare (backspace-string-compare)
+// https://leetcode.com/problems/backspace-string-compare
 class Solution {
 public:
     stack<char> build_stack(string& s){

@@ -1,3 +1,5 @@
+// Problem: Leetcode 416. Partition Equal Subset Sum (partition-equal-subset-sum)
+// https://leetcode.com/problems/partition-equal-subset-sum
 class Solution {
 public:
     bool canPartition(vector<int>& nums) {

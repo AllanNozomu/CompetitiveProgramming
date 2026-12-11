@@ -1,3 +1,5 @@
+// Problem: Codeforces 1369A (1369/A)
+// https://codeforces.com/contest/1369/problem/A
 #include <bits/stdc++.h>
 #define ff first
 #define ss second

@@ -1,3 +1,5 @@
+// Problem: Leetcode 350. Intersection of Two Arrays II (intersection-of-two-arrays-ii)
+// https://leetcode.com/problems/intersection-of-two-arrays-ii
 class Solution {
 public:
     vector<int> intersect(vector<int>& nums1, vector<int>& nums2) {

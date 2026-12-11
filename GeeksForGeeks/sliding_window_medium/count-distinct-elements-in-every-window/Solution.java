@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Count Distinct Elements In Every Window (count-distinct-elements-in-every-window)
+// https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1
 import java.util.ArrayList;
 import java.util.HashMap;
 

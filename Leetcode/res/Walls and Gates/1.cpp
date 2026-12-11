@@ -1,3 +1,5 @@
+// Problem: Leetcode 286. Walls and Gates (walls-and-gates)
+// https://leetcode.com/problems/walls-and-gates
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& rooms){

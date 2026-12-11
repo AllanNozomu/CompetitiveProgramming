@@ -1,3 +1,5 @@
+// Problem: Leetcode 249. Group Shifted Strings (group-shifted-strings)
+// https://leetcode.com/problems/group-shifted-strings
 class Solution {
 public:
     string shiftToA(string s){

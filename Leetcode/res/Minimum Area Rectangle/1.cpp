@@ -1,3 +1,5 @@
+// Problem: Leetcode 939. Minimum Area Rectangle (minimum-area-rectangle)
+// https://leetcode.com/problems/minimum-area-rectangle
 class Solution {
 public:
     int area(pair<int, int>& diagonal1, pair<int, int>& diagonal2) {

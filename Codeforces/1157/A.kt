@@ -1,3 +1,5 @@
+// Problem: Codeforces 1157A (1157/A)
+// https://codeforces.com/contest/1157/problem/A
 private fun readln() = readLine()!!
 private fun readInt() = readln().toInt()
 private fun readStrings() = readln().split(" ")

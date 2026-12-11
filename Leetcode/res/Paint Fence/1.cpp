@@ -1,3 +1,5 @@
+// Problem: Leetcode 276. Paint Fence (paint-fence)
+// https://leetcode.com/problems/paint-fence
 class Solution {
 public:
     int numWays(int n, int k, int last, int can_repeat, vector<vector<vector<int>>>& memo){

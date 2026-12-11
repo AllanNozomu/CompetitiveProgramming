@@ -1,3 +1,5 @@
+# Problem: URI / beecrowd 1129
+# https://judge.beecrowd.com/pt/problems/view/1129
 n = int(input())
 letters = ['A', 'B', 'C', 'D', 'E']
 

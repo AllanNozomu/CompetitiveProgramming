@@ -1,3 +1,5 @@
+# Problem: URI / beecrowd 1124
+# https://judge.beecrowd.com/pt/problems/view/1124
 dimensions = [int(n) for n in input().strip().split(' ')]
 
 while(dimensions[0] != 0):

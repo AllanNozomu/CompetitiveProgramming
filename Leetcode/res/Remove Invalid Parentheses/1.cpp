@@ -1,3 +1,5 @@
+// Problem: Leetcode 301. Remove Invalid Parentheses (remove-invalid-parentheses)
+// https://leetcode.com/problems/remove-invalid-parentheses
 class Solution {
 private:
     int minimun_removed;

@@ -48,6 +48,7 @@ import urllib.request
 from getpass import getpass
 from pathlib import Path
 
+import problem_header
 from codeforces_sync import ENV_FILE, read_env, save_env, update_credentials
 from new_problem import next_number
 
@@ -485,7 +486,8 @@ def run(args, progress):
         print(f"  {'would write' if args.dry_run else 'write'} {rel}")
         if not args.dry_run:
             folder.mkdir(parents=True, exist_ok=True)
-            path.write_text(code.replace("\r\n", "\n"), encoding="utf-8")
+            # problems.json already has a new problem (saved above), so the header gets its id and title
+            path.write_text(problem_header.with_header(code.replace("\r\n", "\n"), path), encoding="utf-8")
         written += 1
 
     if added:

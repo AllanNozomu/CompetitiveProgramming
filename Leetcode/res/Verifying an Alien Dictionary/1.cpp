@@ -1,3 +1,5 @@
+// Problem: Leetcode 990. Verifying an Alien Dictionary (verifying-an-alien-dictionary)
+// https://leetcode.com/problems/verifying-an-alien-dictionary
 class Solution {
 public:
     bool isAlienSorted(vector<string>& words, string order) {

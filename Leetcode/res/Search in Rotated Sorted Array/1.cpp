@@ -1,3 +1,5 @@
+// Problem: Leetcode 33. Search in Rotated Sorted Array (search-in-rotated-sorted-array)
+// https://leetcode.com/problems/search-in-rotated-sorted-array
 class Solution {
 public:
     int search(vector<int>& nums, int target) {

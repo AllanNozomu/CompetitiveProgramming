@@ -1,3 +1,5 @@
+// Problem: Leetcode 51. N-Queens (n-queens)
+// https://leetcode.com/problems/n-queens
 class Solution {
 public:
     vector<string> make_board(vector<int>& state){

@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Detect Cycle In A Directed Graph (detect-cycle-in-a-directed-graph)
+// https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;

@@ -1,3 +1,5 @@
+// Problem: Leetcode 247. Strobogrammatic Number II (strobogrammatic-number-ii)
+// https://leetcode.com/problems/strobogrammatic-number-ii
 class Solution {
 public:
     string build_from_mask(vector<char>& mask){

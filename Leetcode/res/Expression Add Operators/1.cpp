@@ -1,3 +1,5 @@
+// Problem: Leetcode 282. Expression Add Operators (expression-add-operators)
+// https://leetcode.com/problems/expression-add-operators
 class Solution {
 public:
     pair<long, long> operate(long acc, char operation, long num, long previous){

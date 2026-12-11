@@ -1,3 +1,5 @@
+// Problem: Leetcode 1706. Where Will the Ball Fall (where-will-the-ball-fall)
+// https://leetcode.com/problems/where-will-the-ball-fall
 class Solution {
 public:
     vector<int> findBall(vector<vector<int>>& grid) {

@@ -1,3 +1,5 @@
+// Problem: Leetcode 782. Jewels and Stones (jewels-and-stones)
+// https://leetcode.com/problems/jewels-and-stones
 class Solution {
 public:
     int numJewelsInStones(string J, string S) {

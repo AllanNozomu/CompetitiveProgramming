@@ -1,3 +1,5 @@
+// Problem: Leetcode 409. Longest Palindrome (longest-palindrome)
+// https://leetcode.com/problems/longest-palindrome
 class Solution {
 public:
     int longestPalindrome(string s) {

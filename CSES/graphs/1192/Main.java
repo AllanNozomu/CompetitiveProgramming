@@ -1,3 +1,5 @@
+// Problem: CSES 1192
+// https://cses.fi/problemset/task/1192
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;

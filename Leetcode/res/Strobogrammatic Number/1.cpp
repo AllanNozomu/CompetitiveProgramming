@@ -1,3 +1,5 @@
+// Problem: Leetcode 246. Strobogrammatic Number (strobogrammatic-number)
+// https://leetcode.com/problems/strobogrammatic-number
 class Solution {
 public:
     int compareStrobogrammatic(char a, char b){

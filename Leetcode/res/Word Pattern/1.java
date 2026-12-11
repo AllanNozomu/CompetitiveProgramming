@@ -1,3 +1,5 @@
+// Problem: Leetcode 290. Word Pattern (word-pattern)
+// https://leetcode.com/problems/word-pattern
 class Solution {
     public boolean wordPattern(String pattern, String s) {
         final char[] patternChars = pattern.toCharArray();

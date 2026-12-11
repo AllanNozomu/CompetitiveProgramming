@@ -1,3 +1,5 @@
+// Problem: Leetcode 10. Regular Expression Matching (regular-expression-matching)
+// https://leetcode.com/problems/regular-expression-matching
 class Solution {
 public:
     int isMatch(string s, string p) {

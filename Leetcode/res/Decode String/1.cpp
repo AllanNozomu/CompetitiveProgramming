@@ -1,3 +1,5 @@
+// Problem: Leetcode 394. Decode String (decode-string)
+// https://leetcode.com/problems/decode-string
 class Solution {
 public:
     string decodeStringAux(string s, int start, int end){

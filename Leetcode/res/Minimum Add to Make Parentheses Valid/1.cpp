@@ -1,3 +1,5 @@
+// Problem: Leetcode 957. Minimum Add to Make Parentheses Valid (minimum-add-to-make-parentheses-valid)
+// https://leetcode.com/problems/minimum-add-to-make-parentheses-valid
 class Solution {
 public:
     int minAddToMakeValid(string S) {

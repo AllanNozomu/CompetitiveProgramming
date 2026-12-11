@@ -1,3 +1,5 @@
+// Problem: Leetcode 916. Word Subsets (word-subsets)
+// https://leetcode.com/problems/word-subsets
 class Solution {
     public List<String> wordSubsets(String[] words1, String[] words2) {
 

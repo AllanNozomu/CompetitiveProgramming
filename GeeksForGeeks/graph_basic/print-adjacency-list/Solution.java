@@ -1,3 +1,5 @@
+// Problem: GeeksForGeeks: Print Adjacency List (print-adjacency-list)
+// https://www.geeksforgeeks.org/problems/print-adjacency-list/1
 import java.util.ArrayList;
 
 class Solution {

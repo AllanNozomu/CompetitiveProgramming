@@ -1,3 +1,5 @@
+// Problem: Codeforces 1347E (1347/E)
+// https://codeforces.com/contest/1347/problem/E
 import java.util.*
 
 private fun readln() = readLine()!!

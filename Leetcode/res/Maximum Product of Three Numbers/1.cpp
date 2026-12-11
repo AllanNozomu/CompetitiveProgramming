@@ -1,3 +1,5 @@
+// Problem: Leetcode 628. Maximum Product of Three Numbers (maximum-product-of-three-numbers)
+// https://leetcode.com/problems/maximum-product-of-three-numbers
 class Solution {
 public:
     int maximumProduct(vector<int>& nums) {

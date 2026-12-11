@@ -1,3 +1,5 @@
+// Problem: Leetcode 647. Palindromic Substrings (palindromic-substrings)
+// https://leetcode.com/problems/palindromic-substrings
 class Solution {
 private:
     int countExpandingInCenter(string& s, int left, int right){

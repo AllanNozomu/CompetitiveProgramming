@@ -1,3 +1,5 @@
+// Problem: Leetcode 200. Number of Islands (number-of-islands)
+// https://leetcode.com/problems/number-of-islands
 class Solution {
 public:
     int valid(int row, int col, vector<vector<int>>& visited){

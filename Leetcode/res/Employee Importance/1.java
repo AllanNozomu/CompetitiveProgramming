@@ -1,3 +1,5 @@
+// Problem: Leetcode 690. Employee Importance (employee-importance)
+// https://leetcode.com/problems/employee-importance
 /*
 // Definition for Employee.
 class Employee {

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Problem: URI / beecrowd 1061
+# https://judge.beecrowd.com/pt/problems/view/1061
 
 startD = int(input().replace("Dia ", ""))
 startT = [int(x) for x in input().replace(": ", "").split(" ")]

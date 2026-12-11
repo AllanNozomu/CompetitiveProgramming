@@ -40,6 +40,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import problem_header
+
 ROOT = Path(__file__).resolve().parent
 CODEFORCES = ROOT / "Codeforces"
 ENV_FILE = ROOT / ".env"
@@ -290,7 +292,8 @@ def main():
         print(f"  {'would write' if args.dry_run else 'write'} {rel}  ({s['problem']['name']})")
         if not args.dry_run:
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(source.replace("\r\n", "\n"), encoding="utf-8")
+            code = problem_header.with_header(source.replace("\r\n", "\n"), path, title=s["problem"].get("name"))
+            path.write_text(code, encoding="utf-8")
         written += 1
 
     if skipped_languages:

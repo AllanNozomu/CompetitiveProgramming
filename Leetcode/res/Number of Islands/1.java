@@ -1,3 +1,5 @@
+// Problem: Leetcode 200. Number of Islands (number-of-islands)
+// https://leetcode.com/problems/number-of-islands
 class Solution {
     public int numIslands(char[][] grid) {
         int counter = 0;

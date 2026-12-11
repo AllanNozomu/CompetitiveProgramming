@@ -1,3 +1,5 @@
+// Problem: Leetcode 801. Is Graph Bipartite? (is-graph-bipartite)
+// https://leetcode.com/problems/is-graph-bipartite
 class Solution {
 public:
     bool isBipartite(vector<vector<int>>& graph) {

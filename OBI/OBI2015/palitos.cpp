@@ -1,3 +1,4 @@
+// Problem: OBI 2015: palitos
 #include<bits/stdc++.h>
 
 using namespace std;
