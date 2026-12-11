@@ -3,10 +3,7 @@
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
-import java.util.ArrayList;
-import java.util.Collections;
 import java.util.LinkedList;
-import java.util.List;
 import java.util.Map;
 import java.util.Queue;
 import java.util.Map.Entry;
@@ -45,22 +42,30 @@ public class Main {
         Queue<Entry<Integer, Integer>> q = new LinkedList<Entry<Integer, Integer>>();
 
         q.add(Map.entry(x, y));
+        visited[x][y] = true;
+
         while(!q.isEmpty()) {
             var curr = q.poll();
             var currX = curr.getKey();
             var currY = curr.getValue();
 
-            if (inbounds(currX, currY, graph) && !visited[currX][currY] && graph[currX][currY] == '.') {
-                visited[currX][currY] = true;
-                q.add(Map.entry(currX + 1, currY));
-                q.add(Map.entry(currX - 1, currY));
-                q.add(Map.entry(currX, currY + 1));
-                q.add(Map.entry(currX, currY - 1));
-            }
+            checkAddQueue(currX + 1, currY, graph, visited, q);
+            checkAddQueue(currX - 1, currY, graph, visited, q);
+            checkAddQueue(currX, currY + 1, graph, visited, q);
+            checkAddQueue(currX, currY - 1, graph, visited, q);
         }
     }
 
     static boolean inbounds(int x, int y, char[][] graph) {
         return x >= 0 && y >= 0 && x < graph.length && y < graph[0].length;
+    }
+
+    static void checkAddQueue(int x, int y, char[][] graph, boolean[][] visited, Queue<Entry<Integer, Integer>> q) {
+        if (!inbounds(x, y, graph)) return ;
+        if (visited[x][y]) return ;
+        if (graph[x][y] != '.') return ;
+        
+        visited[x][y] = true;
+        q.add(Map.entry(x, y));
     }
 }

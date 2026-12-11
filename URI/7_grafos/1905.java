@@ -55,11 +55,10 @@ class Main {
         boolean[][] visited = new boolean[5][5];
     
         queue.add(new Position(0, 0));
+        visited[0][0] = true;
         while(!queue.isEmpty()) {
             var pos = queue.poll();
             if (pos.x == 4 && pos.y == 4) return true;
-
-            visited[pos.x][pos.y] = true;
 
             enqueue(new Position(pos.x - 1, pos.y), queue, maze, visited);
             enqueue(new Position(pos.x + 1, pos.y), queue, maze, visited);
@@ -81,5 +80,6 @@ class Main {
         if (visited[pos.x][pos.y]) return;
         if (maze[pos.x][pos.y] == 1) return;
         queue.add(pos);
+        visited[pos.x][pos.y] = true;
     }
 }

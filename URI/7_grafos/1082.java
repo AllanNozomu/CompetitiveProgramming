@@ -59,15 +59,17 @@ class Main {
         var components = new HashSet<String>();
 
         queue.add(index);
+        visited.add(index);
         while(!queue.isEmpty()) {
             var current = queue.poll();
 
-            visited.add(current);
             components.add(intToString(current));
 
             for (var neigh : graph.get(current)) {
-                if (!visited.contains(neigh))
+                if (!visited.contains(neigh)) {
                     queue.add(neigh);
+                    visited.add(neigh);
+                }
             }
         }
 
