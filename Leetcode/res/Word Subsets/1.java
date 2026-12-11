@@ -3,7 +3,7 @@
 class Solution {
     public List<String> wordSubsets(String[] words1, String[] words2) {
 
-        final List<String> result = new ArrayList();
+        final List<String> result = new ArrayList<>();
         final int[] charCounter = reduceStrings(words2);
 
         for (final var word : words1) {

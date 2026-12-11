@@ -17,7 +17,7 @@ class Solution {
             employeesMap.put(employee.id, employee);
         }
 
-        final Set<Integer> visited =  new HashSet();
+        final Set<Integer> visited =  new HashSet<>();
         return getImportance(employeesMap.get(id), employeesMap, visited);
     }
 
