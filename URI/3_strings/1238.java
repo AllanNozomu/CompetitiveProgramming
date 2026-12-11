@@ -34,18 +34,18 @@ class Main {
             biggest = null;
         }
 
-        String res = "";
+        StringBuilder res = new StringBuilder();
         int i;
         for (i = 0 ; i < minSize; ++i) {
-            res += a.charAt(i) + "" + b.charAt(i);
+            res.append(a.charAt(i)).append(b.charAt(i));
         }
         if (biggest == null) {
-            return res;
+            return res.toString();
         }
         for (; i < biggest.length(); ++i) {
-            res += biggest.charAt(i);
+            res.append(biggest.charAt(i));
         }
-        return res;
+        return res.toString();
 
     }
 }

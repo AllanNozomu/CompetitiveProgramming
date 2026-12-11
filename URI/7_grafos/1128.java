@@ -3,6 +3,7 @@
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
+import java.util.ArrayDeque;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedList;
@@ -56,7 +57,7 @@ class Main {
     }
 
     public static boolean bfsReachAll(HashMap<Integer, HashSet<Integer>> graph) {
-        var q = new LinkedList<Integer>();
+        var q = new ArrayDeque<Integer>();
         var visited = new HashSet<Integer>();
         q.push(0);
         visited.add(0);
@@ -66,7 +67,7 @@ class Main {
             
             for (var neigh : graph.get(curr)) {
                 if (!visited.contains(neigh)) {
-                    q.push(neigh);
+                    q.offer(neigh);
                     visited.add(neigh);
                 }
             }

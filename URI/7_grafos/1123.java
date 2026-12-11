@@ -62,6 +62,7 @@ class Main {
         var q = new PriorityQueue<QueueEntry>();
         var visited = new HashSet<Integer>();
         q.add(new QueueEntry(start, 0));
+        
 
 
         while(!q.isEmpty()) {
@@ -69,8 +70,8 @@ class Main {
             if (curr.city == end) {
                 return curr.cost;
             }
+            if (visited.contains(curr.city)) continue;
             visited.add(curr.city);
-
 
             for (var road : graph.get(curr.city).entrySet()) {
                 var roadCity = road.getKey();
