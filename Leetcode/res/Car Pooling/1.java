@@ -1,11 +1,5 @@
 // Problem: Leetcode 1094. Car Pooling (car-pooling)
 // https://leetcode.com/problems/car-pooling
-/*
-Author: allannozomu
-Runtime: ms
-Memory: MB
-*/
-
 import java.util.ArrayList;
 import java.util.PriorityQueue;
 

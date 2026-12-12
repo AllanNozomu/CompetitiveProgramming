@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile and run a LeetCode solution (C++, Java or Python 3) locally.
+"""Compile and run a LeetCode solution (Java, Python 3 or C++) locally.
 
 LeetCode solutions have no main(): this script generates one in Leetcode/build/
 (git-ignored), compiles it with the solution and runs it. See NOTATION below
@@ -22,7 +22,7 @@ import judge_run  # noqa: E402  (shared: running, timing, checking the output)
 
 BUILD = HERE / "build"
 
-LANGUAGES = {"cpp": "C++", "java": "Java", "py": "Python 3"}
+LANGUAGES = {"java": "Java", "py": "Python 3", "cpp": "C++"}  # order: the order languages are offered in
 NODE_CLASSES = ("ListNode", "TreeNode", "Node")
 
 USAGE_NOTES = r"""
@@ -30,7 +30,7 @@ choosing the solution:
   SOLUTION is a solution file, a problem folder or a problem title, e.g. "Two Sum"
   for Leetcode/res/Two Sum/ (its slug two-sum or LeetCode URL work too). In a
   folder the highest-numbered file of each language is used (1.cpp, 2.cpp -> 2.cpp). When the folder has solutions in more than one
-  language, you are asked which one to test (or pass --lang cpp|java|py).
+  language, you are asked which one to test (or pass --lang java|py|cpp).
   The method called is the first public method of class Solution (or --method NAME).
 
 input and output: LeetCode notation
@@ -1185,7 +1185,7 @@ def resolve(target, lang=None):
                 if not options:
                     sys.exit(f"No {LANGUAGES[lang]} solution in {candidate}")
             if not options:
-                sys.exit(f"No C++, Java or Python solution in {candidate}")
+                sys.exit(f"No Java, Python or C++ solution in {candidate}")
             ext, path = options[0] if len(options) == 1 else ask_language(options, candidate)
             return path, ext
     sys.exit(f"Not found: {target} (give a solution file, a problem folder, a title from Leetcode/res, "
@@ -1612,7 +1612,7 @@ BUILDERS = {"java": java_build, "cpp": cpp_build, "py": py_build}
 def main():
     parser = argparse.ArgumentParser(
         prog=os.path.relpath(Path(__file__).resolve()),
-        description="Compile and run a LeetCode solution (C++, Java or Python 3): generates its main(), "
+        description="Compile and run a LeetCode solution (Java, Python 3 or C++): generates its main(), "
                     "reads the input in LeetCode notation and prints the results.",
         epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("solution", help="solution file, problem folder, or problem title from Leetcode/res")

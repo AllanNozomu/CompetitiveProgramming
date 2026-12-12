@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile and run a GeeksForGeeks solution (C++, Java or Python 3) locally.
+"""Compile and run a GeeksForGeeks solution (Java, Python 3 or C++) locally.
 
 GfG "function problems" have no main(): like Leetcode/run.py (whose builders this
 script reuses), it generates one in GeeksForGeeks/build/ (git-ignored), compiles it
@@ -34,7 +34,7 @@ choosing the solution:
       python3 GeeksForGeeks/run.py https://www.geeksforgeeks.org/problems/rotten-oranges2536/1
       python3 GeeksForGeeks/run.py GeeksForGeeks/graph_medium/rotten-oranges2536/Solution.java
   When the folder has solutions in more than one language, you are asked which one to
-  test (or pass --lang cpp|java|py). The method called is the public method of class
+  test (or pass --lang java|py|cpp). The method called is the public method of class
   Solution that no other method calls (or --method NAME).
 
 input: one line per test case, as in the GfG examples
@@ -210,7 +210,7 @@ def feed(source, sink, names):
 def main():
     parser = argparse.ArgumentParser(
         prog=os.path.relpath(Path(__file__).resolve()),
-        description="Compile and run a GeeksForGeeks solution (C++, Java or Python 3): generates its main(), "
+        description="Compile and run a GeeksForGeeks solution (Java, Python 3 or C++): generates its main(), "
                     "reads the input as written in the GfG examples and prints the results.",
         epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("solution", help="solution file, problem folder, problem slug (or prefix), or GfG URL")

@@ -2,7 +2,7 @@
 """Create the folder/file for a new solution from the problem URL, using the
 judge's template (<Judge>/_template/).
 
-Usage: python3 new_problem.py URL [--lang cpp|java|py|c] [--topic NAME] [--dry-run]
+Usage: python3 new_problem.py URL [--lang java|py|cpp|c] [--topic NAME] [--dry-run]
 
 Supported URLs:
   https://cses.fi/problemset/task/1192                       -> CSES/<topic>/1192/Main.<ext>
@@ -23,6 +23,8 @@ from pathlib import Path
 
 import problem_header
 from readme_generator import LANGUAGES, ROOT
+
+LANGUAGE_ORDER = ["java", "py", "cpp"]
 
 TEMPLATE_DIR = "_template"
 
@@ -93,7 +95,6 @@ def next_number(folder, ext):
 @dataclass
 class Target:
     judge: str  # folder name
-    default_lang: str  # extension without dot
     folder: Path = None  # folder that will hold the file (set by resolve)
     filename: object = None  # callable(ext) -> file name
     after: list = field(default_factory=list)  # callables run after the file is created
@@ -103,12 +104,12 @@ def resolve_cses(m, args):
     task = m["id"]
     topic = args.topic or choose("CSES topic:", subfolders(ROOT / "CSES"), allow_new=True)
     folder = ROOT / "CSES" / topic / task
-    return Target("CSES", "java", folder, lambda ext: f"Main.{ext}")
+    return Target("CSES", folder, lambda ext: f"Main.{ext}")
 
 
 def resolve_codeforces(m, args):
     contest, index = m["contest"], m["index"].upper()
-    return Target("Codeforces", "cpp", ROOT / "Codeforces" / contest, lambda ext: f"{index}.{ext}")
+    return Target("Codeforces", ROOT / "Codeforces" / contest, lambda ext: f"{index}.{ext}")
 
 
 def resolve_gfg(m, args):
@@ -116,12 +117,12 @@ def resolve_gfg(m, args):
     slug = re.sub(r"-\d{5,}$", "", m["slug"])
     topic = args.topic or choose("GeeksForGeeks topic:", subfolders(ROOT / "GeeksForGeeks"), allow_new=True)
     folder = ROOT / "GeeksForGeeks" / topic / slug
-    return Target("GeeksForGeeks", "java", folder, lambda ext: f"Solution.{ext}")
+    return Target("GeeksForGeeks", folder, lambda ext: f"Solution.{ext}")
 
 
 def resolve_kattis(m, args):
     folder = ROOT / "Kattis" / m["name"]
-    return Target("Kattis", "py", folder, lambda ext: next_number(folder, ext))
+    return Target("Kattis", folder, lambda ext: next_number(folder, ext))
 
 
 def resolve_leetcode(m, args):
@@ -130,7 +131,7 @@ def resolve_leetcode(m, args):
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
 
     title = next((t for t, info in meta.items() if info.get("slug") == slug), None)
-    target = Target("Leetcode", "cpp")
+    target = Target("Leetcode")
     if title is None:
         print(f"'{slug}' is not in problems.json yet.")
         default_title = " ".join(w.capitalize() for w in slug.split("-"))
@@ -161,7 +162,7 @@ def resolve_beecrowd(m, args):
     existing = subfolders(ROOT / "URI")
     options = sorted(set(existing) | set(BEECROWD_CATEGORIES), key=lambda c: int(c.split("_")[0]))
     category = args.topic or choose("Beecrowd category:", options)
-    return Target("URI", "java", ROOT / "URI" / category, lambda ext: f"{pid}.{ext}")
+    return Target("URI", ROOT / "URI" / category, lambda ext: f"{pid}.{ext}")
 
 
 JUDGES = [
@@ -194,13 +195,15 @@ def templates(judge):
     found = {p.suffix[1:]: p for p in sorted(folder.glob("*")) if p.suffix in LANGUAGES}
     if not found:
         sys.exit(f"No templates in {folder.relative_to(ROOT)}")
-    return found
+    # Offered in this order, the first being the default; other languages follow
+    rank = {ext: k for k, ext in enumerate(LANGUAGE_ORDER)}
+    return dict(sorted(found.items(), key=lambda kv: (rank.get(kv[0], len(rank)), kv[0])))
 
 
 def main():
     parser = argparse.ArgumentParser(description="Create a new solution file from a problem URL.")
     parser.add_argument("url")
-    parser.add_argument("-l", "--lang", help="extension of the language: cpp, java, py, c")
+    parser.add_argument("-l", "--lang", help="extension of the language: java, py, cpp, c")
     parser.add_argument("-t", "--topic", help="topic/category folder (skips the prompt)")
     parser.add_argument("-n", "--dry-run", action="store_true", help="only print the path")
     args = parser.parse_args()
@@ -212,8 +215,7 @@ def main():
         if lang not in available:
             if lang:
                 print(f"No {lang} template for {target.judge}.")
-            default = target.default_lang if target.default_lang in available else next(iter(available))
-            lang = choose(f"Language ({target.judge}):", list(available), default)
+            lang = choose(f"Language ({target.judge}):", list(available), next(iter(available)))
     except (KeyboardInterrupt, EOFError):
         sys.exit("\nAborted.")
 

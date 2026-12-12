@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-LANGUAGES = {"cpp": "C++", "c": "C", "java": "Java", "kt": "Kotlin", "py": "Python 3"}
+LANGUAGES = {"java": "Java", "py": "Python 3", "cpp": "C++", "c": "C", "kt": "Kotlin"}  # order: the order languages are offered in
 SKIP_DIRS = {"build", "__pycache__"}  # plus folders starting with _ or . (templates, hidden)
 
 USAGE_NOTES = r"""
@@ -125,7 +125,8 @@ def pick(files, lang, what):
             sys.exit(f"No {LANGUAGES[lang]} solution for {what}")
     if len(options) == 1:
         return options[0]
-    options.sort(key=lambda p: p.as_posix())
+    order = list(LANGUAGES)
+    options.sort(key=lambda p: (order.index(p.suffix.lstrip(".")), p.as_posix()))
     labels = [f"{os.path.relpath(p)} ({LANGUAGES[p.suffix.lstrip('.')]})" for p in options]
     choice = ask_tty(f"{what} has more than one solution:", options, labels)
     if choice is None:
