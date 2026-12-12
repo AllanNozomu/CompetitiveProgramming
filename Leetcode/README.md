@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 4 | 10 | 93 |
-| Medium | 112 | 6 | 12 | 130 |
+| Easy | 79 | 5 | 10 | 94 |
+| Medium | 112 | 8 | 12 | 132 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 14 | 26 | 259 |
+| **Total** | 219 | 17 | 26 | 262 |
 
-_244 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_247 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 90
-- :yellow_heart: Medium: 122
+- :green_heart: Easy: 91
+- :yellow_heart: Medium: 124
 - :heart: Hard: 32
 
 ## Problems
@@ -72,6 +72,7 @@ _244 problems. Totals count solutions per language; a problem solved in two lang
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -109,6 +110,7 @@ _244 problems. Totals count solutions per language; a problem solved in two lang
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 126 | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -142,6 +144,7 @@ _244 problems. Totals count solutions per language; a problem solved in two lang
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 218 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 227 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

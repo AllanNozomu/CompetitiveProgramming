@@ -1468,5 +1468,23 @@
     "slug": "candy",
     "difficulty": "Hard",
     "paid": false
+  },
+  "Contains Duplicate II": {
+    "id": 219,
+    "slug": "contains-duplicate-ii",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Spiral Matrix": {
+    "id": 54,
+    "slug": "spiral-matrix",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Longest Consecutive Sequence": {
+    "id": 128,
+    "slug": "longest-consecutive-sequence",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
