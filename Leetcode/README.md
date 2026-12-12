@@ -13,15 +13,15 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 4 | 10 | 93 |
-| Medium | 112 | 5 | 12 | 129 |
-| Hard | 28 | 3 | 4 | 35 |
-| **Total** | 219 | 12 | 26 | 257 |
+| Medium | 112 | 6 | 12 | 130 |
+| Hard | 28 | 4 | 4 | 36 |
+| **Total** | 219 | 14 | 26 | 259 |
 
-_242 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_244 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 90
-- :yellow_heart: Medium: 121
-- :heart: Hard: 31
+- :yellow_heart: Medium: 122
+- :heart: Hard: 32
 
 ## Problems
 
@@ -112,6 +112,7 @@ _242 problems. Totals count solutions per language; a problem solved in two lang
 | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 135 | [Candy](https://leetcode.com/problems/candy) | Hard |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 139 | [Word Break](https://leetcode.com/problems/word-break) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
@@ -263,6 +264,7 @@ _242 problems. Totals count solutions per language; a problem solved in two lang
 | 1052 | [Campus Bikes](https://leetcode.com/problems/campus-bikes) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1067 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1076 | [Brace Expansion](https://leetcode.com/problems/brace-expansion) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1127 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

@@ -1456,5 +1456,17 @@
     "slug": "find-pivot-index",
     "difficulty": "Easy",
     "paid": false
+  },
+  "Car Pooling": {
+    "id": 1094,
+    "slug": "car-pooling",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Candy": {
+    "id": 135,
+    "slug": "candy",
+    "difficulty": "Hard",
+    "paid": false
   }
 }
