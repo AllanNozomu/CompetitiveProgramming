@@ -53,26 +53,7 @@ class Solution {
                     break;
             }
             direction++;
-            direction %= 4;
         }
-        switch (direction % 4) {
-            case 0: // Right
-                movements.add(new Movement(0, 1, columns));
-                rows--;
-                break;
-            case 1: // Down
-                movements.add(new Movement(1, 0, rows));
-                columns--;
-                break;
-            case 2: // Left
-                movements.add(new Movement(0, -1, columns));
-                rows--;
-                break;
-            case 3: // UP
-                movements.add(new Movement(-1, 0, rows));
-                columns--;
-                break;
-            }
         return movements;
     }
 }
