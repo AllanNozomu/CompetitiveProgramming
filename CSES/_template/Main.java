@@ -67,16 +67,22 @@ public class Main {
         return neg ? -res : res;
     }
 
-    // Next non-whitespace character, or -1 at end of input
-    private static int readChar() throws IOException {
+    // Skips whitespace and returns the next byte, or -1 at end of input
+    private static int __skipSpaces() throws IOException {
         int c = __readByte();
         while (c != -1 && c <= ' ') c = __readByte();
         return c;
     }
 
+    // Next non-whitespace character, or '\0' at end of input
+    private static char readChar() throws IOException {
+        int c = __skipSpaces();
+        return c == -1 ? '\0' : (char) c;
+    }
+
     // Next whitespace-separated token (e.g. a word or a grid row), or null at end of input
     private static String readString() throws IOException {
-        int c = readChar();
+        int c = __skipSpaces();
         if (c == -1) return null;
         StringBuilder sb = new StringBuilder();
         while (c > ' ') {
