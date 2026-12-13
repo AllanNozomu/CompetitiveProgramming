@@ -1504,5 +1504,11 @@
     "slug": "contiguous-array",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Permutation In String": {
+    "id": 567,
+    "slug": "permutation-in-string",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

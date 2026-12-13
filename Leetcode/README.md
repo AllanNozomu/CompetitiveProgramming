@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 6 | 10 | 95 |
-| Medium | 112 | 9 | 12 | 133 |
+| Medium | 112 | 10 | 12 | 134 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 19 | 26 | 264 |
+| **Total** | 219 | 20 | 26 | 265 |
 
-_249 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_250 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 92
-- :yellow_heart: Medium: 125
+- :yellow_heart: Medium: 126
 - :heart: Hard: 32
 
 ## Problems
@@ -221,6 +221,7 @@ _249 problems. Totals count solutions per language; a problem solved in two lang
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 567 | [Permutation In String](https://leetcode.com/problems/permutation-in-string) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 593 | [Valid Square](https://leetcode.com/problems/valid-square) | Medium |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
