@@ -1486,5 +1486,23 @@
     "slug": "longest-consecutive-sequence",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Maximum Average Subarray I": {
+    "id": 643,
+    "slug": "maximum-average-subarray-i",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Longest Repeating Character Replacement": {
+    "id": 424,
+    "slug": "longest-repeating-character-replacement",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Contiguous Array": {
+    "id": 525,
+    "slug": "contiguous-array",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

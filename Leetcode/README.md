@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 5 | 10 | 94 |
-| Medium | 112 | 8 | 12 | 132 |
+| Easy | 79 | 6 | 10 | 95 |
+| Medium | 112 | 9 | 12 | 133 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 17 | 26 | 262 |
+| **Total** | 219 | 19 | 26 | 264 |
 
-_247 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_249 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 91
-- :yellow_heart: Medium: 124
+- :green_heart: Easy: 92
+- :yellow_heart: Medium: 125
 - :heart: Hard: 32
 
 ## Problems
@@ -205,6 +205,7 @@ _247 problems. Totals count solutions per language; a problem solved in two lang
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square) | Easy | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -227,6 +228,7 @@ _247 problems. Totals count solutions per language; a problem solved in two lang
 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 674 | [Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
