@@ -2,22 +2,20 @@
 // https://leetcode.com/problems/squares-of-a-sorted-array
 class Solution {
     public int[] sortedSquares(int[] nums) {
-        int[] counter = new int[10001];
-        int biggest = nums[0];
-        for (int num : nums) {
-            int abs = Math.abs(num);
-            counter[abs]++;
-            biggest = Math.max(biggest, abs);
+        int[] response = new int[nums.length];
+        for (int i = 0 ; i < nums.length; ++i) {
+            nums[i] *= nums[i];
         }
-        int[] squares = new int[nums.length];
-        int total = 0;
-        for (int i = 0; i <= biggest; ++i) {
-            int qty = counter[i];
-            for (int j = 0; j < qty; ++j) {
-                squares[total] = i * i;
-                total++;
+        int left = 0;
+        int right = nums.length - 1;
+        for (int i = nums.length - 1; i >= 0; --i) {
+            response[i] = Math.max(nums[left], nums[right]);
+            if (nums[left] > nums[right]) {
+                left++;
+            } else {
+                right--;
             }
         }
-        return squares;
+        return response;
     }
 }
