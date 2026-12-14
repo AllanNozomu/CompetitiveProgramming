@@ -1510,5 +1510,23 @@
     "slug": "permutation-in-string",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Squares Of A Sorted Array": {
+    "id": 977,
+    "slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Subarray Sums Divisible By K": {
+    "id": 974,
+    "slug": "subarray-sums-divisible-by-k",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Fruit Into Baskets": {
+    "id": 904,
+    "slug": "fruit-into-baskets",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

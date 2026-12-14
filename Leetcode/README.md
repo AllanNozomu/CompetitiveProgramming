@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 6 | 10 | 95 |
-| Medium | 112 | 10 | 12 | 134 |
+| Easy | 79 | 7 | 10 | 96 |
+| Medium | 112 | 12 | 12 | 136 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 20 | 26 | 265 |
+| **Total** | 219 | 23 | 26 | 268 |
 
-_250 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_253 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 92
-- :yellow_heart: Medium: 126
+- :green_heart: Easy: 93
+- :yellow_heart: Medium: 128
 - :heart: Hard: 32
 
 ## Problems
@@ -252,6 +252,7 @@ _250 problems. Totals count solutions per language; a problem solved in two lang
 | 845 | [Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 874 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 886 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 916 | [Word Subsets](https://leetcode.com/problems/word-subsets) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 932 | [Monotonic Array](https://leetcode.com/problems/monotonic-array) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -262,6 +263,8 @@ _250 problems. Totals count solutions per language; a problem solved in two lang
 | 958 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 965 | [Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses) | Easy |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 974 | [Reorder Data in Log Files](https://leetcode.com/problems/reorder-data-in-log-files) | Easy |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
+| 974 | [Subarray Sums Divisible By K](https://leetcode.com/problems/subarray-sums-divisible-by-k) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 977 | [Squares Of A Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 990 | [Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1026 | [Maximum Difference Between Node and Ancestor](https://leetcode.com/problems/maximum-difference-between-node-and-ancestor) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
