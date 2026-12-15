@@ -12,14 +12,14 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 7 | 10 | 96 |
+| Easy | 79 | 8 | 10 | 97 |
 | Medium | 112 | 14 | 12 | 138 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 25 | 26 | 270 |
+| **Total** | 219 | 26 | 26 | 271 |
 
-_255 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_256 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 93
+- :green_heart: Easy: 94
 - :yellow_heart: Medium: 130
 - :heart: Hard: 32
 
@@ -195,6 +195,7 @@ _255 problems. Totals count solutions per language; a problem solved in two lang
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

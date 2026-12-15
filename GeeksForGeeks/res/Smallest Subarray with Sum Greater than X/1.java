@@ -1,4 +1,4 @@
-// Problem: GeeksForGeeks: Smallest Subarray With Sum Greater Than X (smallest-subarray-with-sum-greater-than-x5651)
+// Problem: GeeksForGeeks: Smallest Subarray with Sum Greater than X (smallest-subarray-with-sum-greater-than-x5651)
 // https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1
 class Solution {
     public int smallestSubWithSum(int[] arr, int x) {

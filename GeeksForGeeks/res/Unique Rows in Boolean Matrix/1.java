@@ -1,4 +1,4 @@
-// Problem: GeeksForGeeks: Unique Rows In Boolean Matrix (unique-rows-in-boolean-matrix)
+// Problem: GeeksForGeeks: Unique Rows in Boolean Matrix (unique-rows-in-boolean-matrix)
 // https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1
 import java.util.ArrayList;
 

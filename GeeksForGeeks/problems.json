@@ -1,0 +1,100 @@
+{
+  "alien-dictionary": {
+    "title": "Alien Dictionary",
+    "difficulty": "Hard",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "bfs-traversal-of-graph": {
+    "title": "BFS Traversal of Graph",
+    "difficulty": "Easy",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "check-if-there-is-a-direct-edge-between-two-vertices": {
+    "title": "Check if There Is a Direct Edge Between Two Vertices",
+    "difficulty": "Basic",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "count-distinct-elements-in-every-window": {
+    "title": "Count Distinct Elements in Every Window",
+    "difficulty": "Medium",
+    "topics": [
+      "Sliding Window"
+    ]
+  },
+  "detect-cycle-in-a-directed-graph": {
+    "title": "Detect Cycle in a Directed Graph",
+    "difficulty": "Medium",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "graph-and-vertices": {
+    "title": "Graph and Vertices",
+    "difficulty": "Easy",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "longest-distinct-characters-in-string5848": {
+    "title": "Longest Distinct Characters in String",
+    "difficulty": "Medium",
+    "topics": [
+      "Sliding Window"
+    ]
+  },
+  "print-adjacency-list": {
+    "title": "Print Adjacency List",
+    "difficulty": "Basic",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "print-anagrams-together": {
+    "title": "Print Anagrams Together",
+    "difficulty": "Medium",
+    "topics": [
+      "Hash"
+    ]
+  },
+  "rotten-oranges2536": {
+    "title": "Rotten Oranges",
+    "difficulty": "Medium",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "shortest-path-from-1-to-n": {
+    "title": "Shortest Path from 1 to N",
+    "difficulty": "Easy",
+    "topics": [
+      "Graph"
+    ]
+  },
+  "smallest-subarray-with-sum-greater-than-x5651": {
+    "title": "Smallest Subarray with Sum Greater than X",
+    "difficulty": "Easy",
+    "topics": [
+      "Sliding Window"
+    ]
+  },
+  "smallest-window-in-a-string-containing-all-the-characters-of-another-string": {
+    "title": "Smallest Window in a String Containing All the Characters of Another String",
+    "difficulty": "Hard",
+    "topics": [
+      "Sliding Window"
+    ]
+  },
+  "unique-rows-in-boolean-matrix": {
+    "title": "Unique Rows in Boolean Matrix",
+    "difficulty": "Easy",
+    "topics": [
+      "Trie"
+    ]
+  }
+}

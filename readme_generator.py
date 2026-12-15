@@ -182,6 +182,25 @@ class Kattis(Judge):
         return Problem("", name, name, f"https://open.kattis.com/problems/{name}")
 
 
+def load_meta(folder):
+    """<folder>/problems.json as a dict ({} when missing)."""
+    path = ROOT / folder / "problems.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def gfg_folder_name(meta, slug):
+    """GeeksForGeeks folder of a problem: res/<Title>, or res/<Title> (<slug>) when another problem
+    in problems.json (keyed by slug: GfG has no ids, and titles can repeat) has the same title."""
+    title = meta[slug]["title"]
+    same = sum(1 for info in meta.values() if info["title"] == title)
+    return title if same == 1 else f"{title} ({slug})"
+
+
+def gfg_folders(meta):
+    """{folder name under res/: slug} for every problem of GeeksForGeeks/problems.json."""
+    return {gfg_folder_name(meta, slug): slug for slug in meta}
+
+
 class GeeksForGeeks(Judge):
     folder = "GeeksForGeeks"
     name = "GeeksforGeeks"
@@ -189,21 +208,51 @@ class GeeksForGeeks(Judge):
     profile = "https://www.geeksforgeeks.org/profile/allannozomufukasawa"
     badge = "![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-%232F8D46.svg?style=for-the-badge&logo=geeksforgeeks&logoColor=white)"
     title = "GeeksforGeeks Solutions"
-    intro = "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems, organized by topic."
-    group_label = "Topic"
+    intro = (
+        "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems. A folder may "
+        "contain more than one file because it keeps every accepted submission.\n\n"
+        "Problem metadata (title, difficulty, topics) lives in `problems.json`, keyed by the problem's URL slug; "
+        "`new_problem.py` adds the entry for new problems."
+    )
+    group_label = "Difficulty"
+    difficulties = ["School", "Basic", "Easy", "Medium", "Hard", "Unknown"]
+    icons = {"School": ":blue_heart:", "Basic": ":white_heart:", "Easy": ":green_heart:",
+             "Medium": ":yellow_heart:", "Hard": ":heart:", "Unknown": ":grey_question:"}
+
+    def __init__(self):
+        self.meta = load_meta(self.folder)
+        self.folders = gfg_folders(self.meta)
 
     def parse(self, parts):
-        # <topic>/<slug>/<file> or <topic>/<slug>.<ext>
-        if len(parts) == 3:
-            slug = parts[1]
-        elif len(parts) == 2:
-            slug = Path(parts[1]).stem
-        else:
+        # res/<Title>/<n>.<ext>
+        if len(parts) != 3 or parts[0] != "res":
             return None
-        return Problem(parts[0], slug, slug, f"https://www.geeksforgeeks.org/problems/{slug}/1")
+        name = parts[1]
+        slug = self.folders.get(name)
+        if slug is None:
+            print(f"  warning: GeeksForGeeks '{name}' missing from problems.json", file=sys.stderr)
+            slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            info = {"title": name, "difficulty": "Unknown", "topics": []}
+        else:
+            info = self.meta[slug]
+        extra = dict(info, slug=slug)
+        return Problem(info["difficulty"], (info["title"].lower(), slug), info["title"],
+                       f"https://www.geeksforgeeks.org/problems/{slug}/1", extra=extra)
 
-    def group_title(self, group):
-        return group.replace("_", " ").title()
+    def group_order(self, group):
+        return self.difficulties.index(group) if group in self.difficulties else len(self.difficulties)
+
+    def render_problems(self, problems, languages):
+        counts = defaultdict(int)
+        for p in problems:
+            counts[p.group] += 1
+        lines = [""] + [f"- {self.icons.get(d, '')} {d}: {counts[d]}" for d in sorted(counts, key=self.group_order)]
+        lines += ["", "## Problems", "", "| Title | Difficulty | Topics | Languages |", "|---|---|---|---|"]
+        for p in sorted(problems, key=lambda p: p.key):
+            topics = ", ".join(p.extra.get("topics", []))
+            badges = " ".join(BADGE[lang] for lang in sorted(p.languages))
+            lines.append(f"| {link(p.label, p.url)} | {p.group} | {topics} | {badges} |")
+        return lines
 
 
 class UVa(Judge):
@@ -253,8 +302,7 @@ class Leetcode(Judge):
     icons = {"Easy": ":green_heart:", "Medium": ":yellow_heart:", "Hard": ":heart:", "Unknown": ":grey_question:"}
 
     def __init__(self):
-        path = ROOT / self.folder / "problems.json"
-        self.meta = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        self.meta = load_meta(self.folder)
 
     @property
     def intro(self):

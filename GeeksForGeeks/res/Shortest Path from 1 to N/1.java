@@ -1,4 +1,4 @@
-// Problem: GeeksForGeeks: Shortest Path From 1 To N (shortest-path-from-1-to-n)
+// Problem: GeeksForGeeks: Shortest Path from 1 to N (shortest-path-from-1-to-n)
 // https://www.geeksforgeeks.org/problems/shortest-path-from-1-to-n/1
 
 

@@ -1,4 +1,4 @@
-// Problem: GeeksForGeeks: Check If There Is A Direct Edge Between Two Vertices (check-if-there-is-a-direct-edge-between-two-vertices)
+// Problem: GeeksForGeeks: Check if There Is a Direct Edge Between Two Vertices (check-if-there-is-a-direct-edge-between-two-vertices)
 // https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1
 import java.util.ArrayList;
 

@@ -12,7 +12,7 @@ Usage:
 
 Also used by new_problem.py (fills the PROBLEM_HEADER line of the templates), leetcode_sync.py and
 codeforces_sync.py (header of each downloaded solution). The names come from the paths, as in
-readme_generator.py; Leetcode titles from Leetcode/problems.json.
+readme_generator.py; Leetcode and GeeksForGeeks titles from their problems.json.
 """
 
 import argparse
@@ -47,8 +47,8 @@ def judge_of(path):
         return None, None  # templates, the judges' run.py, generated files
     for judge in rg.JUDGES:
         if judge.folder == rel.parts[0]:
-            if isinstance(judge, rg.Leetcode):
-                judge = rg.Leetcode()  # read problems.json again: the sync scripts add problems while running
+            if isinstance(judge, (rg.Leetcode, rg.GeeksForGeeks)):
+                judge = type(judge)()  # read problems.json again: new_problem / the sync scripts add problems
             return judge, rel.parts[1:]
     return None, None
 
@@ -62,9 +62,7 @@ def describe(judge, parts, problem, title=None):
         number = f"{info['id']}. " if info.get("id") is not None else ""
         return f"Leetcode {number}{problem.label} ({info['slug']})"
     if folder == "GeeksForGeeks":
-        slug = problem.label
-        name = title or title_case(re.sub(r"-?\d{3,}$", "", slug))  # GfG slugs end with an id
-        return f"GeeksForGeeks: {name} ({slug})"
+        return f"GeeksForGeeks: {problem.label} ({problem.extra['slug']})"
     if folder == "Kattis":
         return f"Kattis: {title or title_case(problem.label)} ({problem.label})"
     if folder == "Codeforces":

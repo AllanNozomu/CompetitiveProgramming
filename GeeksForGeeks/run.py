@@ -18,6 +18,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+RES = HERE / "res"
+sys.path.insert(0, str(ROOT))
+import readme_generator as rg  # noqa: E402  (problems.json and the folder name of each problem)
 
 # The C++ / Java / Python builders (main() generation, LeetCode-notation parsing) live in Leetcode/run.py
 _spec = importlib.util.spec_from_file_location("leetcode_run", ROOT / "Leetcode" / "run.py")
@@ -28,11 +31,13 @@ judge_run = lr.judge_run  # shared: running, timing, checking the output
 
 USAGE_NOTES = r"""
 choosing the solution:
-  SOLUTION is a solution file, a problem folder, a problem slug or a GfG URL:
-      python3 GeeksForGeeks/run.py rotten-oranges2536
-      python3 GeeksForGeeks/run.py rotten-oranges            (a unique prefix is enough)
+  SOLUTION is a solution file, a problem folder, a problem title, a slug or a GfG URL:
+      python3 GeeksForGeeks/run.py "Rotten Oranges"          (the folder GeeksForGeeks/res/Rotten Oranges/)
+      python3 GeeksForGeeks/run.py rotten-oranges2536        (the slug, as in problems.json)
+      python3 GeeksForGeeks/run.py rotten                    (a unique prefix of a title or slug is enough)
       python3 GeeksForGeeks/run.py https://www.geeksforgeeks.org/problems/rotten-oranges2536/1
-      python3 GeeksForGeeks/run.py GeeksForGeeks/graph_medium/rotten-oranges2536/Solution.java
+      python3 GeeksForGeeks/run.py "GeeksForGeeks/res/Rotten Oranges/1.java"
+  In a folder the highest-numbered file of each language is used (1.java, 2.java -> 2.java).
   When the folder has solutions in more than one language, you are asked which one to
   test (or pass --lang java|py|cpp). The method called is the public method of class
   Solution that no other method calls (or --method NAME).
@@ -74,24 +79,30 @@ The generated files stay in GeeksForGeeks/build/; the last build can be run agai
 
 
 def find_problem(target):
-    """Path of a solution file or problem folder for a path, a GfG URL, a slug or a slug prefix."""
+    """Path of a solution file or problem folder for a path, a title, a GfG URL, a slug or a prefix of them."""
     path = Path(target)
     if path.exists():
         return path
+    if (RES / target).is_dir():  # a folder name: the title
+        return RES / target
+    meta = rg.load_meta("GeeksForGeeks")
+    folders = {name: RES / name for name in rg.gfg_folders(meta) if (RES / name).is_dir()}
+    by_slug = {slug: RES / rg.gfg_folder_name(meta, slug) for slug in meta}
     m = re.search(r"geeksforgeeks\.org/problems/([\w-]+)", target)
-    slug = m.group(1) if m else target.strip("/")
-    folders = [d for d in HERE.glob("*/*") if d.is_dir() and not d.parent.name.startswith(("_", "."))
-               and d.parent.name != "build"]
-    for wanted in (slug, re.sub(r"-\d{5,}$", "", slug)):  # new_problem.py drops a trailing -<digits> id
-        exact = [d for d in folders if d.name == wanted]
-        if exact:
-            return exact[0]
-    prefix = [d for d in folders if d.name.startswith(re.sub(r"-\d{5,}$", "", slug))]
+    slug = (m.group(1) if m else target.strip("/")).lower()
+    for wanted in (slug, re.sub(r"-\d{5,}$", "", slug)):  # problems.json may have the slug without its id
+        if wanted in by_slug and by_slug[wanted].is_dir():
+            return by_slug[wanted]
+    title = [d for name, d in folders.items() if name.lower() == target.lower()]
+    if len(title) == 1:
+        return title[0]
+    prefix = {d for name, d in folders.items() if name.lower().startswith(target.lower())}
+    prefix |= {d for s, d in by_slug.items() if d.is_dir() and s.startswith(re.sub(r"-\d{5,}$", "", slug))}
     if len(prefix) == 1:
-        return prefix[0]
+        return prefix.pop()
     if len(prefix) > 1:
-        sys.exit(f"'{target}' matches several problems: {', '.join(d.name for d in prefix)}")
-    sys.exit(f"Not found: {target} (give a solution file, a problem folder, a slug or a GfG URL)")
+        sys.exit(f"'{target}' matches several problems: {', '.join(sorted(d.name for d in prefix))}")
+    sys.exit(f"Not found: {target} (give a solution file, a problem folder, a title, a slug or a GfG URL)")
 
 
 # ================================================================ GfG example input -> one value per line
@@ -213,7 +224,7 @@ def main():
         description="Compile and run a GeeksForGeeks solution (Java, Python 3 or C++): generates its main(), "
                     "reads the input as written in the GfG examples and prints the results.",
         epilog=USAGE_NOTES, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("solution", help="solution file, problem folder, problem slug (or prefix), or GfG URL")
+    parser.add_argument("solution", help="solution file, problem folder, title, slug (or a prefix), or GfG URL")
     parser.add_argument("-i", "--input", type=Path, help="read the input from this file (default: type it)")
     judge_run.add_test_options(parser)
     parser.add_argument("-l", "--lang", choices=list(lr.LANGUAGES), help="language to test when there are several")

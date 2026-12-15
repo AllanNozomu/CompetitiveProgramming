@@ -7,7 +7,7 @@ Usage: python3 new_problem.py URL [--lang java|py|cpp|c] [--topic NAME] [--dry-r
 Supported URLs:
   https://cses.fi/problemset/task/1192                       -> CSES/<topic>/1192/Main.<ext>
   https://codeforces.com/contest/488/problem/A                -> Codeforces/488/A.<ext>
-  https://www.geeksforgeeks.org/problems/<slug>-<digits>/1    -> GeeksForGeeks/<topic>/<slug>/Solution.<ext>
+  https://www.geeksforgeeks.org/problems/<slug>/1             -> GeeksForGeeks/res/<Title>/<n>.<ext> (+ problems.json)
   https://open.kattis.com/problems/giftbox                    -> Kattis/giftbox/<n>.<ext>
   https://leetcode.com/problems/<slug>/                       -> Leetcode/res/<Title>/<n>.<ext> (+ problems.json)
   https://judge.beecrowd.com/pt/problems/view/1011            -> URI/<category>/1011.<ext>
@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import problem_header
-from readme_generator import LANGUAGES, ROOT
+from readme_generator import LANGUAGES, ROOT, gfg_folder_name, load_meta
 
 LANGUAGE_ORDER = ["java", "py", "cpp"]
 
@@ -81,7 +81,7 @@ def subfolders(path):
 
 
 def next_number(folder, ext):
-    """Next free <n>.<ext> in folder (Kattis/Leetcode keep every submission as 1, 2, ...)."""
+    """Next free <n>.<ext> in folder (Kattis/Leetcode/GeeksForGeeks keep every submission as 1, 2, ...)."""
     used = {int(p.stem) for p in folder.glob("*") if p.stem.isdigit()} if folder.is_dir() else set()
     n = 1
     while n in used:
@@ -112,12 +112,61 @@ def resolve_codeforces(m, args):
     return Target("Codeforces", ROOT / "Codeforces" / contest, lambda ext: f"{index}.{ext}")
 
 
+GFG_DIFFICULTIES = ["Easy", "Medium", "Hard", "Basic", "School"]
+
+
+def save_meta(judge, meta):
+    path = ROOT / judge / "problems.json"
+    newline = "\n" if judge == "GeeksForGeeks" else ""  # Leetcode's is written without one (as leetcode_sync.py does)
+    path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + newline, encoding="utf-8")
+    return path.relative_to(ROOT)
+
+
+def ask_topics(meta, given):
+    """Topics of a new GfG problem: from --topic or asked (comma-separated), e.g. Graph, BFS."""
+    if not given:
+        known = sorted({t for info in meta.values() for t in info.get("topics", [])})
+        if known:
+            print("Known topics: " + ", ".join(known))
+        given = ask("Topics (comma-separated)", "")
+    known = {t.lower(): t for info in meta.values() for t in info.get("topics", [])}
+    topics = [t.strip() for t in given.split(",") if t.strip()]
+    return [known.get(t.lower(), t) for t in topics]  # reuse the spelling already in problems.json
+
+
 def resolve_gfg(m, args):
-    # The URL slug ends with an internal id (print-adjacency-list-1587115620); folders drop it
-    slug = re.sub(r"-\d{5,}$", "", m["slug"])
-    topic = args.topic or choose("GeeksForGeeks topic:", subfolders(ROOT / "GeeksForGeeks"), allow_new=True)
-    folder = ROOT / "GeeksForGeeks" / topic / slug
-    return Target("GeeksForGeeks", folder, lambda ext: f"Solution.{ext}")
+    # problems.json is keyed by the URL slug (it may end with an id: rotten-oranges2536): GfG problems
+    # have no number and two of them can share a title
+    slug = m["slug"]
+    meta = load_meta("GeeksForGeeks")
+    target = Target("GeeksForGeeks")
+    short = re.sub(r"-\d{5,}$", "", slug)  # older entries were saved without the URL's long id
+    if slug not in meta and short != slug and short in meta:
+        meta = {slug if s == short else s: info for s, info in meta.items()}  # same order, full slug
+        print(f"Found in problems.json as '{short}' ({meta[slug]['title']}): it is saved again as '{slug}'.")
+        target.after.append(lambda: save_meta("GeeksForGeeks", meta))
+    elif slug not in meta:
+        print(f"'{slug}' is not in problems.json yet.")
+        default_title = " ".join(w.capitalize() for w in re.sub(r"-?\d{3,}$", "", slug).split("-"))
+        title = ask("Title (as on GeeksForGeeks)", default_title)
+        difficulty = choose("Difficulty:", GFG_DIFFICULTIES)
+        meta[slug] = {"title": title, "difficulty": difficulty, "topics": ask_topics(meta, args.topic)}
+        target.after.append(lambda: print(f"Added '{title}' to {save_meta('GeeksForGeeks', meta)}"))
+        same = [s for s, info in meta.items() if s != slug and info["title"] == title]
+        if same:
+            print(f"Another problem is also called '{title}' ({', '.join(same)}): the folder name gets the slug.")
+            for other in same:  # its folder now needs the slug too
+                old = ROOT / "GeeksForGeeks" / "res" / title
+                new = ROOT / "GeeksForGeeks" / "res" / gfg_folder_name(meta, other)
+                if old.is_dir() and not new.exists():
+                    target.after.append(lambda old=old, new=new: (old.rename(new),
+                                                                  print(f"Renamed {old.name}/ to {new.name}/")))
+    else:
+        print(f"Found in problems.json: {meta[slug]['title']}")
+
+    target.folder = ROOT / "GeeksForGeeks" / "res" / gfg_folder_name(meta, slug)
+    target.filename = lambda ext: next_number(target.folder, ext)
+    return target
 
 
 def resolve_kattis(m, args):
@@ -127,8 +176,7 @@ def resolve_kattis(m, args):
 
 def resolve_leetcode(m, args):
     slug = m["slug"]
-    meta_path = ROOT / "Leetcode" / "problems.json"
-    meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    meta = load_meta("Leetcode")
 
     title = next((t for t, info in meta.items() if info.get("slug") == slug), None)
     target = Target("Leetcode")
@@ -143,12 +191,11 @@ def resolve_leetcode(m, args):
         paid = ask_yes_no("Premium (paid) problem?")
         entry = {"id": int(pid), "slug": slug, "difficulty": difficulty, "paid": paid}
 
-        def save_meta():
+        def add_entry():
             meta[title] = entry
-            meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
-            print(f"Added '{title}' to {meta_path.relative_to(ROOT)}")
+            print(f"Added '{title}' to {save_meta('Leetcode', meta)}")
 
-        target.after.append(save_meta)
+        target.after.append(add_entry)
     else:
         print(f"Found in problems.json: {title}")
 
@@ -204,7 +251,7 @@ def main():
     parser = argparse.ArgumentParser(description="Create a new solution file from a problem URL.")
     parser.add_argument("url")
     parser.add_argument("-l", "--lang", help="extension of the language: java, py, cpp, c")
-    parser.add_argument("-t", "--topic", help="topic/category folder (skips the prompt)")
+    parser.add_argument("-t", "--topic", help="topic/category folder; for GeeksForGeeks the topics, comma-separated (skips the prompt)")
     parser.add_argument("-n", "--dry-run", action="store_true", help="only print the path")
     args = parser.parse_args()
 
@@ -231,7 +278,7 @@ def main():
     shutil.copyfile(available[lang], path)
     for step in target.after:
         step()
-    problem_header.apply(path)  # after the steps: a new Leetcode problem is only then in problems.json
+    problem_header.apply(path)  # after the steps: a new Leetcode/GfG problem is only then in problems.json
     print(f"Created: {rel}")
 
 

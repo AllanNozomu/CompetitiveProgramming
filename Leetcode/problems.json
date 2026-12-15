@@ -1540,5 +1540,11 @@
     "slug": "maximize-the-confusion-of-an-exam",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Ransom Note": {
+    "id": 383,
+    "slug": "ransom-note",
+    "difficulty": "Easy",
+    "paid": false
   }
 }
