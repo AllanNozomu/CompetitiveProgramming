@@ -1528,5 +1528,17 @@
     "slug": "fruit-into-baskets",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Maximum Points You Can Obtain From Cards": {
+    "id": 1423,
+    "slug": "maximum-points-you-can-obtain-from-cards",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Maximize The Confusion Of An Exam": {
+    "id": 2024,
+    "slug": "maximize-the-confusion-of-an-exam",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

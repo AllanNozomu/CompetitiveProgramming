@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 7 | 10 | 96 |
-| Medium | 112 | 12 | 12 | 136 |
+| Medium | 112 | 14 | 12 | 138 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 23 | 26 | 268 |
+| **Total** | 219 | 25 | 26 | 270 |
 
-_253 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_255 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 93
-- :yellow_heart: Medium: 128
+- :yellow_heart: Medium: 130
 - :heart: Hard: 32
 
 ## Problems
@@ -277,6 +277,8 @@ _253 problems. Totals count solutions per language; a problem solved in two lang
 | 1127 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 1423 | [Maximum Points You Can Obtain From Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1446 | [Consecutive Characters](https://leetcode.com/problems/consecutive-characters) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1706 | [Where Will the Ball Fall](https://leetcode.com/problems/where-will-the-ball-fall) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 2024 | [Maximize The Confusion Of An Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 3136 | [Valid Word](https://leetcode.com/problems/valid-word) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
