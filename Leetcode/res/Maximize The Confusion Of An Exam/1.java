@@ -20,11 +20,7 @@ class Solution {
                 currentCount++;
                 best = Math.max(currentCount, best);
             } else {
-                if (changesRemaining > 0) {
-                    changesRemaining--;
-                    currentCount++;
-                    best = Math.max(currentCount, best);
-                } else {
+                if (changesRemaining == 0) {
                     while(changesRemaining == 0) {
                         if (answerKey.charAt(left) != desiredChar) {
                             changesRemaining++;
@@ -32,9 +28,10 @@ class Solution {
                         left++;
                         currentCount--;
                     }
-                    changesRemaining--;
-                    currentCount++;
                 }
+                changesRemaining--;
+                currentCount++;
+                best = Math.max(currentCount, best);
             }
         }
         return best;
