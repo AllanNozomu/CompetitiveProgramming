@@ -112,7 +112,7 @@ def resolve_codeforces(m, args):
     return Target("Codeforces", ROOT / "Codeforces" / contest, lambda ext: f"{index}.{ext}")
 
 
-GFG_DIFFICULTIES = ["Easy", "Medium", "Hard", "Basic", "School"]
+GFG_DIFFICULTIES = ["Easy", "Medium", "Hard", "Basic"]
 
 
 def save_meta(judge, meta):
@@ -120,18 +120,6 @@ def save_meta(judge, meta):
     newline = "\n" if judge == "GeeksForGeeks" else ""  # Leetcode's is written without one (as leetcode_sync.py does)
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + newline, encoding="utf-8")
     return path.relative_to(ROOT)
-
-
-def ask_topics(meta, given):
-    """Topics of a new GfG problem: from --topic or asked (comma-separated), e.g. Graph, BFS."""
-    if not given:
-        known = sorted({t for info in meta.values() for t in info.get("topics", [])})
-        if known:
-            print("Known topics: " + ", ".join(known))
-        given = ask("Topics (comma-separated)", "")
-    known = {t.lower(): t for info in meta.values() for t in info.get("topics", [])}
-    topics = [t.strip() for t in given.split(",") if t.strip()]
-    return [known.get(t.lower(), t) for t in topics]  # reuse the spelling already in problems.json
 
 
 def resolve_gfg(m, args):
@@ -150,7 +138,7 @@ def resolve_gfg(m, args):
         default_title = " ".join(w.capitalize() for w in re.sub(r"-?\d{3,}$", "", slug).split("-"))
         title = ask("Title (as on GeeksForGeeks)", default_title)
         difficulty = choose("Difficulty:", GFG_DIFFICULTIES)
-        meta[slug] = {"title": title, "difficulty": difficulty, "topics": ask_topics(meta, args.topic)}
+        meta[slug] = {"title": title, "difficulty": difficulty}
         target.after.append(lambda: print(f"Added '{title}' to {save_meta('GeeksForGeeks', meta)}"))
         same = [s for s, info in meta.items() if s != slug and info["title"] == title]
         if same:
@@ -251,7 +239,7 @@ def main():
     parser = argparse.ArgumentParser(description="Create a new solution file from a problem URL.")
     parser.add_argument("url")
     parser.add_argument("-l", "--lang", help="extension of the language: java, py, cpp, c")
-    parser.add_argument("-t", "--topic", help="topic/category folder; for GeeksForGeeks the topics, comma-separated (skips the prompt)")
+    parser.add_argument("-t", "--topic", help="topic/category folder (skips the prompt)")
     parser.add_argument("-n", "--dry-run", action="store_true", help="only print the path")
     args = parser.parse_args()
 

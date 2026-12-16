@@ -1546,5 +1546,17 @@
     "slug": "ransom-note",
     "difficulty": "Easy",
     "paid": false
+  },
+  "Implement Queue Using Stacks": {
+    "id": 232,
+    "slug": "implement-queue-using-stacks",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Evaluate Reverse Polish Notation": {
+    "id": 150,
+    "slug": "evaluate-reverse-polish-notation",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

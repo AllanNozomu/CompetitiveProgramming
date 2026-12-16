@@ -211,13 +211,12 @@ class GeeksForGeeks(Judge):
     intro = (
         "Solutions to [GeeksforGeeks](https://www.geeksforgeeks.org/explore) practice problems. A folder may "
         "contain more than one file because it keeps every accepted submission.\n\n"
-        "Problem metadata (title, difficulty, topics) lives in `problems.json`, keyed by the problem's URL slug; "
+        "Problem metadata (title, difficulty) lives in `problems.json`, keyed by the problem's URL slug; "
         "`new_problem.py` adds the entry for new problems."
     )
     group_label = "Difficulty"
-    difficulties = ["School", "Basic", "Easy", "Medium", "Hard", "Unknown"]
-    icons = {"School": ":blue_heart:", "Basic": ":white_heart:", "Easy": ":green_heart:",
-             "Medium": ":yellow_heart:", "Hard": ":heart:", "Unknown": ":grey_question:"}
+    difficulties = ["Basic", "Easy", "Medium", "Hard", "Unknown"]
+    icons = {"Basic": ":white_heart:", "Easy": ":green_heart:", "Medium": ":yellow_heart:", "Hard": ":heart:", "Unknown": ":grey_question:"}
 
     def __init__(self):
         self.meta = load_meta(self.folder)
@@ -232,7 +231,7 @@ class GeeksForGeeks(Judge):
         if slug is None:
             print(f"  warning: GeeksForGeeks '{name}' missing from problems.json", file=sys.stderr)
             slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-            info = {"title": name, "difficulty": "Unknown", "topics": []}
+            info = {"title": name, "difficulty": "Unknown"}
         else:
             info = self.meta[slug]
         extra = dict(info, slug=slug)
@@ -247,11 +246,10 @@ class GeeksForGeeks(Judge):
         for p in problems:
             counts[p.group] += 1
         lines = [""] + [f"- {self.icons.get(d, '')} {d}: {counts[d]}" for d in sorted(counts, key=self.group_order)]
-        lines += ["", "## Problems", "", "| Title | Difficulty | Topics | Languages |", "|---|---|---|---|"]
+        lines += ["", "## Problems", "", "| Title | Difficulty | Languages |", "|---|---|---|"]
         for p in sorted(problems, key=lambda p: p.key):
-            topics = ", ".join(p.extra.get("topics", []))
             badges = " ".join(BADGE[lang] for lang in sorted(p.languages))
-            lines.append(f"| {link(p.label, p.url)} | {p.group} | {topics} | {badges} |")
+            lines.append(f"| {link(p.label, p.url)} | {p.group} | {badges} |")
         return lines
 
 
