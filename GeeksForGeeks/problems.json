@@ -58,5 +58,9 @@
   "maximum-of-all-subarrays-of-size-k3101": {
     "title": "Maximum Of All Subarrays Of Size K",
     "difficulty": "Medium"
+  },
+  "smallest-positive-missing-number-1587115621": {
+    "title": "Smallest Positive Missing Number",
+    "difficulty": "Medium"
   }
 }

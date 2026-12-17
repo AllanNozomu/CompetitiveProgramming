@@ -4,21 +4,21 @@
 
 This repository contains my AC code (probably, need to check) from different competitive programming online judges, olympiads and technical interview training platforms.
 
-**Total solved: 466 problems.**
+**Total solved: 469 problems.**
 
 ## Judges
 
 | Judge | Solutions | ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Problems |
 |---|---|---|---|---|---|---|---|
-| [Leetcode](https://leetcode.com/) | [Leetcode/](Leetcode/README.md) | 0 | 219 | 29 | 0 | 26 | 258 |
+| [Leetcode](https://leetcode.com/) | [Leetcode/](Leetcode/README.md) | 0 | 219 | 31 | 0 | 26 | 260 |
 | [Beecrowd (formerly URI)](https://judge.beecrowd.com/) | [URI/](URI/README.md) | 10 | 27 | 64 | 0 | 13 | 103 |
 | [Codeforces](https://codeforces.com/) | [Codeforces/](Codeforces/README.md) | 0 | 52 | 0 | 6 | 1 | 59 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 15 | 0 | 0 | 15 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 16 | 0 | 0 | 16 |
 | [OBI](https://olimpiada.ic.unicamp.br/pratique/) | [OBI/](OBI/README.md) | 0 | 13 | 0 | 0 | 0 | 13 |
 | [UVa](https://onlinejudge.org/) | [UVa/](UVa/README.md) | 0 | 11 | 0 | 0 | 0 | 11 |
 | [CSES](https://cses.fi/problemset/) | [CSES/](CSES/README.md) | 0 | 0 | 6 | 0 | 0 | 6 |
 | [Kattis](https://open.kattis.com/) | [Kattis/](Kattis/README.md) | 0 | 0 | 0 | 0 | 1 | 1 |
-| **Total** |  | 10 | 322 | 114 | 6 | 41 | **466** |
+| **Total** |  | 10 | 322 | 117 | 6 | 41 | **469** |
 
 _Language columns count solutions; a problem solved in two languages counts in both._
 

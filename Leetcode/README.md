@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 9 | 10 | 98 |
-| Medium | 112 | 16 | 12 | 140 |
+| Easy | 79 | 10 | 10 | 99 |
+| Medium | 112 | 17 | 12 | 141 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 29 | 26 | 274 |
+| **Total** | 219 | 31 | 26 | 276 |
 
-_258 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_260 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 95
-- :yellow_heart: Medium: 131
+- :green_heart: Easy: 96
+- :yellow_heart: Medium: 132
 - :heart: Hard: 32
 
 ## Problems
@@ -80,6 +80,7 @@ _258 problems. Totals count solutions per language; a problem solved in two lang
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 69 | [Sqrtx](https://leetcode.com/problems/sqrtx) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | Medium |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
@@ -254,6 +255,7 @@ _258 problems. Totals count solutions per language; a problem solved in two lang
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image) | Easy |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 845 | [Longest Mountain in Array](https://leetcode.com/problems/longest-mountain-in-array) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 874 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 886 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 916 | [Word Subsets](https://leetcode.com/problems/word-subsets) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

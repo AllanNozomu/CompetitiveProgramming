@@ -1558,5 +1558,17 @@
     "slug": "evaluate-reverse-polish-notation",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Sqrtx": {
+    "id": 69,
+    "slug": "sqrtx",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Koko Eating Bananas": {
+    "id": 875,
+    "slug": "koko-eating-bananas",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
