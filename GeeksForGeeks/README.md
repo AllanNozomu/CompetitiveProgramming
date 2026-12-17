@@ -14,15 +14,15 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 |---|---|---|
 | Basic | 2 | 2 |
 | Easy | 5 | 5 |
-| Medium | 7 | 7 |
+| Medium | 8 | 8 |
 | Hard | 2 | 2 |
-| **Total** | 16 | 16 |
+| **Total** | 17 | 17 |
 
-_16 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_17 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
 - :green_heart: Easy: 5
-- :yellow_heart: Medium: 7
+- :yellow_heart: Medium: 8
 - :heart: Hard: 2
 
 ## Problems
@@ -40,6 +40,7 @@ _16 problems. Totals count solutions per language; a problem solved in two langu
 | [Print Adjacency List](https://www.geeksforgeeks.org/problems/print-adjacency-list/1) | Basic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Print Anagrams Together](https://www.geeksforgeeks.org/problems/print-anagrams-together/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Rotten Oranges](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Search In A Rotated Array](https://www.geeksforgeeks.org/problems/search-in-a-rotated-array4618/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Shortest Path from 1 to N](https://www.geeksforgeeks.org/problems/shortest-path-from-1-to-n/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Positive Missing Number](https://www.geeksforgeeks.org/problems/smallest-positive-missing-number-1587115621/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Subarray with Sum Greater than X](https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

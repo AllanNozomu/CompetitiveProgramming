@@ -62,5 +62,9 @@
   "smallest-positive-missing-number-1587115621": {
     "title": "Smallest Positive Missing Number",
     "difficulty": "Medium"
+  },
+  "search-in-a-rotated-array4618": {
+    "title": "Search In A Rotated Array",
+    "difficulty": "Medium"
   }
 }
