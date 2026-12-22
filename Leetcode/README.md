@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 11 | 10 | 100 |
-| Medium | 112 | 18 | 12 | 142 |
+| Medium | 112 | 19 | 12 | 143 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 33 | 26 | 278 |
+| **Total** | 219 | 34 | 26 | 279 |
 
-_262 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_263 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 97
-- :yellow_heart: Medium: 133
+- :yellow_heart: Medium: 134
 - :heart: Hard: 32
 
 ## Problems
@@ -271,6 +271,7 @@ _262 problems. Totals count solutions per language; a problem solved in two lang
 | 974 | [Reorder Data in Log Files](https://leetcode.com/problems/reorder-data-in-log-files) | Easy |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 974 | [Subarray Sums Divisible By K](https://leetcode.com/problems/subarray-sums-divisible-by-k) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 977 | [Squares Of A Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 990 | [Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
