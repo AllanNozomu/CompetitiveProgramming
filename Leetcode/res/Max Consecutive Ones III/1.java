@@ -11,14 +11,12 @@ class Solution {
                 currentAmount++;
                 maxAmount = Math.max(maxAmount, currentAmount);
             } else {
-                if (k == 0) {
-                    while(nums[left] == 1) {
-                        left++;
-                        currentAmount--;
+                while (k == 0) {
+                    if(nums[left] == 0) {
+                        k++;
                     }
                     left++;
                     currentAmount--;
-                    k++;
                 }
                 k--;
                 currentAmount++;
