@@ -13,16 +13,16 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 | Difficulty | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | Total |
 |---|---|---|
 | Basic | 2 | 2 |
-| Easy | 5 | 5 |
-| Medium | 8 | 8 |
+| Easy | 6 | 6 |
+| Medium | 9 | 9 |
 | Hard | 2 | 2 |
-| **Total** | 17 | 17 |
+| **Total** | 19 | 19 |
 
-_17 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_19 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
-- :green_heart: Easy: 5
-- :yellow_heart: Medium: 8
+- :green_heart: Easy: 6
+- :yellow_heart: Medium: 9
 - :heart: Hard: 2
 
 ## Problems
@@ -34,6 +34,8 @@ _17 problems. Totals count solutions per language; a problem solved in two langu
 | [Check if There Is a Direct Edge Between Two Vertices](https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1) | Basic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Count Distinct Elements in Every Window](https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Detect Cycle in a Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Find Rotation Count](https://www.geeksforgeeks.org/problems/rotation4723/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [First and Last in Sorted](https://www.geeksforgeeks.org/problems/first-and-last-occurrences-of-x3116/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Graph and Vertices](https://www.geeksforgeeks.org/problems/graph-and-vertices/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Longest Distinct Characters in String](https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Of All Subarrays Of Size K](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

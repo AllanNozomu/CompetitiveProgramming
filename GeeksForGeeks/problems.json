@@ -66,5 +66,13 @@
   "search-in-a-rotated-array4618": {
     "title": "Search In A Rotated Array",
     "difficulty": "Medium"
+  },
+  "rotation4723": {
+    "title": "Find Rotation Count",
+    "difficulty": "Easy"
+  },
+  "first-and-last-occurrences-of-x3116": {
+    "title": "First and Last in Sorted",
+    "difficulty": "Medium"
   }
 }
