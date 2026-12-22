@@ -1570,5 +1570,17 @@
     "slug": "koko-eating-bananas",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Next Greater Element I": {
+    "id": 496,
+    "slug": "next-greater-element-i",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Max Consecutive Ones III": {
+    "id": 1004,
+    "slug": "max-consecutive-ones-iii",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
