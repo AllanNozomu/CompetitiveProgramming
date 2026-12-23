@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 11 | 10 | 100 |
-| Medium | 112 | 19 | 12 | 143 |
+| Medium | 112 | 20 | 12 | 144 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 34 | 26 | 279 |
+| **Total** | 219 | 35 | 26 | 280 |
 
-_263 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_264 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 97
-- :yellow_heart: Medium: 134
+- :yellow_heart: Medium: 135
 - :heart: Hard: 32
 
 ## Problems
@@ -284,6 +284,7 @@ _263 problems. Totals count solutions per language; a problem solved in two lang
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1127 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 1248 | [Count Number Of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1423 | [Maximum Points You Can Obtain From Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1446 | [Consecutive Characters](https://leetcode.com/problems/consecutive-characters) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

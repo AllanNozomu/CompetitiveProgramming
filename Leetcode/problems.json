@@ -1588,5 +1588,11 @@
     "slug": "time-based-key-value-store",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Count Number Of Nice Subarrays": {
+    "id": 1248,
+    "slug": "count-number-of-nice-subarrays",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
