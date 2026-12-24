@@ -82,5 +82,9 @@
   "lowest-common-ancestor-in-a-binary-tree": {
     "title": "LCA in Binary Tree",
     "difficulty": "Medium"
+  },
+  "k-th-element-of-two-sorted-array1317": {
+    "title": "K-th of Two Sorted Arrays",
+    "difficulty": "Medium"
   }
 }

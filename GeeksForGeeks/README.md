@@ -14,15 +14,15 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 |---|---|---|
 | Basic | 2 | 2 |
 | Easy | 6 | 6 |
-| Medium | 11 | 11 |
+| Medium | 12 | 12 |
 | Hard | 2 | 2 |
-| **Total** | 21 | 21 |
+| **Total** | 22 | 22 |
 
-_21 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_22 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
 - :green_heart: Easy: 6
-- :yellow_heart: Medium: 11
+- :yellow_heart: Medium: 12
 - :heart: Hard: 2
 
 ## Problems
@@ -37,6 +37,7 @@ _21 problems. Totals count solutions per language; a problem solved in two langu
 | [Find Rotation Count](https://www.geeksforgeeks.org/problems/rotation4723/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [First and Last in Sorted](https://www.geeksforgeeks.org/problems/first-and-last-occurrences-of-x3116/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Graph and Vertices](https://www.geeksforgeeks.org/problems/graph-and-vertices/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [K-th of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [LCA in Binary Tree](https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Longest Distinct Characters in String](https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Of All Subarrays Of Size K](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
