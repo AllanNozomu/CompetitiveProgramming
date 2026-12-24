@@ -1606,5 +1606,23 @@
     "slug": "copy-list-with-random-pointer",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Count Good Nodes In Binary Tree": {
+    "id": 1448,
+    "slug": "count-good-nodes-in-binary-tree",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Same Tree": {
+    "id": 100,
+    "slug": "same-tree",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Kth Smallest Element in a BST": {
+    "id": 230,
+    "slug": "kth-smallest-element-in-a-bst",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
