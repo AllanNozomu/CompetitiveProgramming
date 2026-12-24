@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 11 | 10 | 100 |
-| Medium | 112 | 20 | 12 | 144 |
+| Medium | 112 | 21 | 12 | 145 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 35 | 26 | 280 |
+| **Total** | 219 | 36 | 26 | 281 |
 
-_264 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_265 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 97
-- :yellow_heart: Medium: 135
+- :yellow_heart: Medium: 136
 - :heart: Hard: 32
 
 ## Problems
@@ -121,6 +121,7 @@ _264 problems. Totals count solutions per language; a problem solved in two lang
 | 139 | [Word Break](https://leetcode.com/problems/word-break) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 143 | [Reorder List](https://leetcode.com/problems/reorder-list) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 147 | [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

@@ -74,5 +74,9 @@
   "first-and-last-occurrences-of-x3116": {
     "title": "First and Last in Sorted",
     "difficulty": "Medium"
+  },
+  "merge-two-sorted-linked-lists": {
+    "title": "Merge Two Sorted Linked Lists",
+    "difficulty": "Medium"
   }
 }
