@@ -1600,5 +1600,11 @@
     "slug": "reorder-list",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Copy List With Random Pointer": {
+    "id": 138,
+    "slug": "copy-list-with-random-pointer",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

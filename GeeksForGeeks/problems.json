@@ -78,5 +78,9 @@
   "merge-two-sorted-linked-lists": {
     "title": "Merge Two Sorted Linked Lists",
     "difficulty": "Medium"
+  },
+  "lowest-common-ancestor-in-a-binary-tree": {
+    "title": "LCA in Binary Tree",
+    "difficulty": "Medium"
   }
 }

@@ -14,9 +14,10 @@ My [profile](https://cses.fi/problemset/user/528727/)
 | Graphs | 2 | 2 |
 | Range Queries | 2 | 2 |
 | Sort And Search | 3 | 3 |
-| **Total** | 8 | 8 |
+| Tree | 1 | 1 |
+| **Total** | 9 | 9 |
 
-_8 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_9 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 ## Additional Problems
 
@@ -37,3 +38,7 @@ _8 problems. Totals count solutions per language; a problem solved in two langua
 - [1085](https://cses.fi/problemset/task/1085) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [1641](https://cses.fi/problemset/task/1641) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 - [1660](https://cses.fi/problemset/task/1660) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+
+## Tree
+
+- [1131](https://cses.fi/problemset/task/1131) — ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)

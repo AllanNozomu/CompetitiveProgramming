@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 11 | 10 | 100 |
-| Medium | 112 | 21 | 12 | 145 |
+| Medium | 112 | 22 | 12 | 146 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 36 | 26 | 281 |
+| **Total** | 219 | 37 | 26 | 282 |
 
-_265 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_266 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 97
-- :yellow_heart: Medium: 136
+- :yellow_heart: Medium: 137
 - :heart: Hard: 32
 
 ## Problems
@@ -118,6 +118,7 @@ _265 problems. Totals count solutions per language; a problem solved in two lang
 | 135 | [Candy](https://leetcode.com/problems/candy) | Hard |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 138 | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 139 | [Word Break](https://leetcode.com/problems/word-break) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
