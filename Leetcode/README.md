@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 12 | 10 | 101 |
-| Medium | 112 | 24 | 12 | 148 |
+| Easy | 79 | 13 | 10 | 102 |
+| Medium | 112 | 25 | 12 | 149 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 40 | 26 | 285 |
+| **Total** | 219 | 42 | 26 | 287 |
 
-_269 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_271 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 98
-- :yellow_heart: Medium: 139
+- :green_heart: Easy: 99
+- :yellow_heart: Medium: 140
 - :heart: Hard: 32
 
 ## Problems
@@ -124,6 +124,7 @@ _269 problems. Totals count solutions per language; a problem solved in two lang
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 147 | [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -247,6 +248,7 @@ _269 problems. Totals count solutions per language; a problem solved in two lang
 | 690 | [Employee Importance](https://leetcode.com/problems/employee-importance) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 703 | [Kth Largest Element In A Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 716 | [Max Stack](https://leetcode.com/problems/max-stack) | Easy | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 721 | [Accounts Merge](https://leetcode.com/problems/accounts-merge) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

@@ -14,15 +14,15 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 |---|---|---|
 | Basic | 2 | 2 |
 | Easy | 6 | 6 |
-| Medium | 12 | 12 |
+| Medium | 15 | 15 |
 | Hard | 2 | 2 |
-| **Total** | 22 | 22 |
+| **Total** | 25 | 25 |
 
-_22 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_25 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
 - :green_heart: Easy: 6
-- :yellow_heart: Medium: 12
+- :yellow_heart: Medium: 15
 - :heart: Hard: 2
 
 ## Problems
@@ -32,6 +32,7 @@ _22 problems. Totals count solutions per language; a problem solved in two langu
 | [Alien Dictionary](https://www.geeksforgeeks.org/problems/alien-dictionary/1) | Hard | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [BFS Traversal of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Check if There Is a Direct Edge Between Two Vertices](https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1) | Basic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Construct Tree from Inorder & Preorder](https://www.geeksforgeeks.org/problems/construct-tree-1/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Count Distinct Elements in Every Window](https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Detect Cycle in a Directed Graph](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Find Rotation Count](https://www.geeksforgeeks.org/problems/rotation4723/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
@@ -41,6 +42,7 @@ _22 problems. Totals count solutions per language; a problem solved in two langu
 | [LCA in Binary Tree](https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Longest Distinct Characters in String](https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Of All Subarrays Of Size K](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Maximum Path Sum](https://www.geeksforgeeks.org/problems/maximum-path-sum-from-any-node/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Merge Two Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Print Adjacency List](https://www.geeksforgeeks.org/problems/print-adjacency-list/1) | Basic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Print Anagrams Together](https://www.geeksforgeeks.org/problems/print-anagrams-together/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
@@ -50,4 +52,5 @@ _22 problems. Totals count solutions per language; a problem solved in two langu
 | [Smallest Positive Missing Number](https://www.geeksforgeeks.org/problems/smallest-positive-missing-number-1587115621/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Subarray with Sum Greater than X](https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Window in a String Containing All the Characters of Another String](https://www.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string/1) | Hard | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Top K Frequent in Array](https://www.geeksforgeeks.org/problems/top-k-frequent-elements-in-array/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Unique Rows in Boolean Matrix](https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

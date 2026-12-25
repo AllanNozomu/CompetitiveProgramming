@@ -86,5 +86,17 @@
   "k-th-element-of-two-sorted-array1317": {
     "title": "K-th of Two Sorted Arrays",
     "difficulty": "Medium"
+  },
+  "construct-tree-1": {
+    "title": "Construct Tree from Inorder & Preorder",
+    "difficulty": "Medium"
+  },
+  "top-k-frequent-elements-in-array": {
+    "title": "Top K Frequent in Array",
+    "difficulty": "Medium"
+  },
+  "maximum-path-sum-from-any-node": {
+    "title": "Maximum Path Sum",
+    "difficulty": "Medium"
   }
 }

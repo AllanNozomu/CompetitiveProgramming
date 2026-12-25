@@ -1624,5 +1624,17 @@
     "slug": "kth-smallest-element-in-a-bst",
     "difficulty": "Medium",
     "paid": false
+  },
+  "LRU Cache": {
+    "id": 146,
+    "slug": "lru-cache",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Kth Largest Element In A Stream": {
+    "id": 703,
+    "slug": "kth-largest-element-in-a-stream",
+    "difficulty": "Easy",
+    "paid": false
   }
 }
