@@ -13,14 +13,14 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 13 | 10 | 102 |
-| Medium | 112 | 25 | 12 | 149 |
+| Medium | 112 | 26 | 12 | 150 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 42 | 26 | 287 |
+| **Total** | 219 | 43 | 26 | 288 |
 
-_271 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_272 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 99
-- :yellow_heart: Medium: 140
+- :yellow_heart: Medium: 141
 - :heart: Hard: 32
 
 ## Problems
@@ -226,6 +226,7 @@ _271 problems. Totals count solutions per language; a problem solved in two lang
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 538 | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
