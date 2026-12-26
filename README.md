@@ -4,7 +4,7 @@
 
 This repository contains my AC code (probably, need to check) from different competitive programming online judges, olympiads and technical interview training platforms.
 
-**Total solved: 495 problems.**
+**Total solved: 496 problems.**
 
 ## Judges
 
@@ -13,12 +13,12 @@ This repository contains my AC code (probably, need to check) from different com
 | [Leetcode](https://leetcode.com/) | [Leetcode/](Leetcode/README.md) | 0 | 219 | 44 | 0 | 26 | 273 |
 | [Beecrowd (formerly URI)](https://judge.beecrowd.com/) | [URI/](URI/README.md) | 10 | 27 | 64 | 0 | 13 | 103 |
 | [Codeforces](https://codeforces.com/) | [Codeforces/](Codeforces/README.md) | 0 | 52 | 0 | 6 | 1 | 59 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 25 | 0 | 0 | 25 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/explore) | [GeeksForGeeks/](GeeksForGeeks/README.md) | 0 | 0 | 26 | 0 | 0 | 26 |
 | [OBI](https://olimpiada.ic.unicamp.br/pratique/) | [OBI/](OBI/README.md) | 0 | 13 | 0 | 0 | 0 | 13 |
 | [UVa](https://onlinejudge.org/) | [UVa/](UVa/README.md) | 0 | 11 | 0 | 0 | 0 | 11 |
 | [CSES](https://cses.fi/problemset/) | [CSES/](CSES/README.md) | 0 | 0 | 10 | 0 | 0 | 10 |
 | [Kattis](https://open.kattis.com/) | [Kattis/](Kattis/README.md) | 0 | 0 | 0 | 0 | 1 | 1 |
-| **Total** |  | 10 | 322 | 143 | 6 | 41 | **495** |
+| **Total** |  | 10 | 322 | 144 | 6 | 41 | **496** |
 
 _Language columns count solutions; a problem solved in two languages counts in both._
 
