@@ -12,14 +12,14 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 13 | 10 | 102 |
+| Easy | 79 | 14 | 10 | 103 |
 | Medium | 112 | 26 | 12 | 150 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 43 | 26 | 288 |
+| **Total** | 219 | 44 | 26 | 289 |
 
-_272 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_273 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 99
+- :green_heart: Easy: 100
 - :yellow_heart: Medium: 141
 - :heart: Hard: 32
 
@@ -154,6 +154,7 @@ _272 problems. Totals count solutions per language; a problem solved in two lang
 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 227 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 232 | [Implement Queue Using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
