@@ -12,14 +12,14 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 14 | 10 | 103 |
+| Easy | 79 | 15 | 10 | 104 |
 | Medium | 112 | 26 | 12 | 150 |
 | Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 44 | 26 | 289 |
+| **Total** | 219 | 45 | 26 | 290 |
 
-_273 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_274 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 100
+- :green_heart: Easy: 101
 - :yellow_heart: Medium: 141
 - :heart: Hard: 32
 
@@ -238,6 +238,7 @@ _273 problems. Totals count solutions per language; a problem solved in two lang
 | 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 593 | [Valid Square](https://leetcode.com/problems/valid-square) | Medium |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 594 | [Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |

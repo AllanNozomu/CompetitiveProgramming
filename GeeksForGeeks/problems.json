@@ -102,5 +102,13 @@
   "overlapping-intervals--170633": {
     "title": "Overlapping Intervals ",
     "difficulty": "Medium"
+  },
+  "minimum-platforms-1587115620": {
+    "title": "Minimum Platforms",
+    "difficulty": "Medium"
+  },
+  "serialize-and-deserialize-a-binary-tree": {
+    "title": "Serialize And Deserialize A Binary Tree",
+    "difficulty": "Hard"
   }
 }

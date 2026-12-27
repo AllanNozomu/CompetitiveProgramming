@@ -1642,5 +1642,11 @@
     "slug": "summary-ranges",
     "difficulty": "Easy",
     "paid": false
+  },
+  "Can Place Flowers": {
+    "id": 605,
+    "slug": "can-place-flowers",
+    "difficulty": "Easy",
+    "paid": false
   }
 }

@@ -34,15 +34,13 @@ class Solution {
             if (currentInterval.start <= currEnd) {
                 currEnd = Math.max(currentInterval.end, currEnd);
             } else {
-ArrayList<Integer> interval = new ArrayList<>();
+                ArrayList<Integer> interval = new ArrayList<>();
                 interval.add(currStart);
                 interval.add(currEnd);
                 result.add(interval);
 
                 currStart = currentInterval.start;
                 currEnd = currentInterval.end;
-
-                
             }
         }
         ArrayList<Integer> interval = new ArrayList<>();

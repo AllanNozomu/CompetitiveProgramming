@@ -14,16 +14,16 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 |---|---|---|
 | Basic | 2 | 2 |
 | Easy | 6 | 6 |
-| Medium | 16 | 16 |
-| Hard | 2 | 2 |
-| **Total** | 26 | 26 |
+| Medium | 17 | 17 |
+| Hard | 3 | 3 |
+| **Total** | 28 | 28 |
 
-_26 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_28 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
 - :green_heart: Easy: 6
-- :yellow_heart: Medium: 16
-- :heart: Hard: 2
+- :yellow_heart: Medium: 17
+- :heart: Hard: 3
 
 ## Problems
 
@@ -44,11 +44,13 @@ _26 problems. Totals count solutions per language; a problem solved in two langu
 | [Maximum Of All Subarrays Of Size K](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Path Sum](https://www.geeksforgeeks.org/problems/maximum-path-sum-from-any-node/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Merge Two Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Minimum Platforms](https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Overlapping Intervals ](https://www.geeksforgeeks.org/problems/overlapping-intervals--170633/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Print Adjacency List](https://www.geeksforgeeks.org/problems/print-adjacency-list/1) | Basic | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Print Anagrams Together](https://www.geeksforgeeks.org/problems/print-anagrams-together/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Rotten Oranges](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Search In A Rotated Array](https://www.geeksforgeeks.org/problems/search-in-a-rotated-array4618/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Serialize And Deserialize A Binary Tree](https://www.geeksforgeeks.org/problems/serialize-and-deserialize-a-binary-tree/1) | Hard | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Shortest Path from 1 to N](https://www.geeksforgeeks.org/problems/shortest-path-from-1-to-n/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Positive Missing Number](https://www.geeksforgeeks.org/problems/smallest-positive-missing-number-1587115621/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Smallest Subarray with Sum Greater than X](https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1) | Easy | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
