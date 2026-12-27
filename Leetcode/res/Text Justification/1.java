@@ -22,7 +22,7 @@ class Solution {
                 currentLine.add(word);
             }
         }
-        if (justified.size() > 0) {
+        if (currentLine.size() > 0) {
             justified.add(justify(currentLine, maxWidth, true));
         }
         return justified;
