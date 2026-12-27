@@ -1648,5 +1648,17 @@
     "slug": "can-place-flowers",
     "difficulty": "Easy",
     "paid": false
+  },
+  "Simple Bank System": {
+    "id": 2043,
+    "slug": "simple-bank-system",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Text Justification": {
+    "id": 68,
+    "slug": "text-justification",
+    "difficulty": "Hard",
+    "paid": false
   }
 }

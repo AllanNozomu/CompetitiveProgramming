@@ -13,15 +13,15 @@ My [profile](https://leetcode.com/allannozomu/)
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
 | Easy | 79 | 15 | 10 | 104 |
-| Medium | 112 | 26 | 12 | 150 |
-| Hard | 28 | 4 | 4 | 36 |
-| **Total** | 219 | 45 | 26 | 290 |
+| Medium | 112 | 27 | 12 | 151 |
+| Hard | 28 | 5 | 4 | 37 |
+| **Total** | 219 | 47 | 26 | 292 |
 
-_274 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_276 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :green_heart: Easy: 101
-- :yellow_heart: Medium: 141
-- :heart: Hard: 32
+- :yellow_heart: Medium: 142
+- :heart: Hard: 33
 
 ## Problems
 
@@ -80,6 +80,7 @@ _274 problems. Totals count solutions per language; a problem solved in two lang
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 68 | [Text Justification](https://leetcode.com/problems/text-justification) | Hard |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 69 | [Sqrtx](https://leetcode.com/problems/sqrtx) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -300,4 +301,5 @@ _274 problems. Totals count solutions per language; a problem solved in two lang
 | 1448 | [Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1706 | [Where Will the Ball Fall](https://leetcode.com/problems/where-will-the-ball-fall) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 2024 | [Maximize The Confusion Of An Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 3136 | [Valid Word](https://leetcode.com/problems/valid-word) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
