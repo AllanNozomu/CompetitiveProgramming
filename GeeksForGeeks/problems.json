@@ -110,5 +110,9 @@
   "serialize-and-deserialize-a-binary-tree": {
     "title": "Serialize And Deserialize A Binary Tree",
     "difficulty": "Hard"
+  },
+  "merge-k-sorted-linked-lists": {
+    "title": "Merge K Sorted Linked Lists",
+    "difficulty": "Medium"
   }
 }

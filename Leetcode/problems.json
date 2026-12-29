@@ -1660,5 +1660,23 @@
     "slug": "text-justification",
     "difficulty": "Hard",
     "paid": false
+  },
+  "Matrix Cells In Distance Order": {
+    "id": 1030,
+    "slug": "matrix-cells-in-distance-order",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Pacific Atlantic Water Flow": {
+    "id": 417,
+    "slug": "pacific-atlantic-water-flow",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Detonate The Maximum Bombs": {
+    "id": 2101,
+    "slug": "detonate-the-maximum-bombs",
+    "difficulty": "Medium",
+    "paid": false
   }
 }

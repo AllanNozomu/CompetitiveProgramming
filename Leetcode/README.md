@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 15 | 10 | 104 |
-| Medium | 112 | 27 | 12 | 151 |
+| Easy | 79 | 16 | 10 | 105 |
+| Medium | 112 | 29 | 12 | 153 |
 | Hard | 28 | 5 | 4 | 37 |
-| **Total** | 219 | 47 | 26 | 292 |
+| **Total** | 219 | 50 | 26 | 295 |
 
-_276 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_279 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 101
-- :yellow_heart: Medium: 142
+- :green_heart: Easy: 102
+- :yellow_heart: Medium: 144
 - :heart: Hard: 33
 
 ## Problems
@@ -215,6 +215,7 @@ _276 problems. Totals count solutions per language; a problem solved in two lang
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square) | Easy | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -287,6 +288,7 @@ _276 problems. Totals count solutions per language; a problem solved in two lang
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1026 | [Maximum Difference Between Node and Ancestor](https://leetcode.com/problems/maximum-difference-between-node-and-ancestor) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1028 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 1030 | [Matrix Cells In Distance Order](https://leetcode.com/problems/matrix-cells-in-distance-order) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1035 | [Cousins in Binary Tree](https://leetcode.com/problems/cousins-in-binary-tree) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1052 | [Campus Bikes](https://leetcode.com/problems/campus-bikes) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1067 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -302,4 +304,5 @@ _276 problems. Totals count solutions per language; a problem solved in two lang
 | 1706 | [Where Will the Ball Fall](https://leetcode.com/problems/where-will-the-ball-fall) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 2024 | [Maximize The Confusion Of An Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 2101 | [Detonate The Maximum Bombs](https://leetcode.com/problems/detonate-the-maximum-bombs) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 3136 | [Valid Word](https://leetcode.com/problems/valid-word) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

@@ -14,15 +14,15 @@ My [profile](https://www.geeksforgeeks.org/profile/allannozomufukasawa)
 |---|---|---|
 | Basic | 2 | 2 |
 | Easy | 6 | 6 |
-| Medium | 17 | 17 |
+| Medium | 18 | 18 |
 | Hard | 3 | 3 |
-| **Total** | 28 | 28 |
+| **Total** | 29 | 29 |
 
-_28 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_29 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
 - :white_heart: Basic: 2
 - :green_heart: Easy: 6
-- :yellow_heart: Medium: 17
+- :yellow_heart: Medium: 18
 - :heart: Hard: 3
 
 ## Problems
@@ -43,6 +43,7 @@ _28 problems. Totals count solutions per language; a problem solved in two langu
 | [Longest Distinct Characters in String](https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Of All Subarrays Of Size K](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Maximum Path Sum](https://www.geeksforgeeks.org/problems/maximum-path-sum-from-any-node/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| [Merge K Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Merge Two Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Minimum Platforms](https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | [Overlapping Intervals ](https://www.geeksforgeeks.org/problems/overlapping-intervals--170633/1) | Medium | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
