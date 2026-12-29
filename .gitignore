@@ -9,6 +9,7 @@ URI/5_matematica/input
 URI/7_grafos/input
 URI/7_grafos/output
 /input
+input[0-9]*
 /output
 
 CP.code-workspace

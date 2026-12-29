@@ -1678,5 +1678,23 @@
     "slug": "detonate-the-maximum-bombs",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Find The Town Judge": {
+    "id": 997,
+    "slug": "find-the-town-judge",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Course Schedule II": {
+    "id": 210,
+    "slug": "course-schedule-ii",
+    "difficulty": "Medium",
+    "paid": false
+  },
+  "Find Median From Data Stream": {
+    "id": 295,
+    "slug": "find-median-from-data-stream",
+    "difficulty": "Hard",
+    "paid": false
   }
 }

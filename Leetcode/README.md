@@ -12,16 +12,16 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 16 | 10 | 105 |
-| Medium | 112 | 29 | 12 | 153 |
-| Hard | 28 | 5 | 4 | 37 |
-| **Total** | 219 | 50 | 26 | 295 |
+| Easy | 79 | 17 | 10 | 106 |
+| Medium | 112 | 30 | 12 | 154 |
+| Hard | 28 | 6 | 4 | 38 |
+| **Total** | 219 | 53 | 26 | 298 |
 
-_279 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_282 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 102
-- :yellow_heart: Medium: 144
-- :heart: Hard: 33
+- :green_heart: Easy: 103
+- :yellow_heart: Medium: 145
+- :heart: Hard: 34
 
 ## Problems
 
@@ -147,6 +147,7 @@ _279 problems. Totals count solutions per language; a problem solved in two lang
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -184,6 +185,7 @@ _279 problems. Totals count solutions per language; a problem solved in two lang
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 289 | [Game of Life](https://leetcode.com/problems/game-of-life) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
+| 295 | [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream) | Hard |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree) | Hard |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 299 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -284,6 +286,7 @@ _279 problems. Totals count solutions per language; a problem solved in two lang
 | 977 | [Squares Of A Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 990 | [Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 997 | [Find The Town Judge](https://leetcode.com/problems/find-the-town-judge) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1026 | [Maximum Difference Between Node and Ancestor](https://leetcode.com/problems/maximum-difference-between-node-and-ancestor) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
