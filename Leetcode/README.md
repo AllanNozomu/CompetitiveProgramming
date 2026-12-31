@@ -12,15 +12,15 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 17 | 10 | 106 |
-| Medium | 112 | 30 | 12 | 154 |
+| Easy | 79 | 18 | 10 | 107 |
+| Medium | 112 | 31 | 12 | 155 |
 | Hard | 28 | 6 | 4 | 38 |
-| **Total** | 219 | 53 | 26 | 298 |
+| **Total** | 219 | 55 | 26 | 300 |
 
-_282 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_284 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 103
-- :yellow_heart: Medium: 145
+- :green_heart: Easy: 104
+- :yellow_heart: Medium: 146
 - :heart: Hard: 34
 
 ## Problems
@@ -252,6 +252,7 @@ _282 problems. Totals count solutions per language; a problem solved in two lang
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 679 | [24 Game](https://leetcode.com/problems/24-game) | Hard |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 690 | [Employee Importance](https://leetcode.com/problems/employee-importance) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 694 | [Number of Distinct Islands](https://leetcode.com/problems/number-of-distinct-islands) | Medium | :lock: | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
@@ -305,6 +306,7 @@ _282 problems. Totals count solutions per language; a problem solved in two lang
 | 1446 | [Consecutive Characters](https://leetcode.com/problems/consecutive-characters) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 1448 | [Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 1706 | [Where Will the Ball Fall](https://leetcode.com/problems/where-will-the-ball-fall) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 1971 | [Find If Path Exists In Graph](https://leetcode.com/problems/find-if-path-exists-in-graph) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 2024 | [Maximize The Confusion Of An Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 2101 | [Detonate The Maximum Bombs](https://leetcode.com/problems/detonate-the-maximum-bombs) | Medium |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |

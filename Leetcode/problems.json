@@ -1696,5 +1696,17 @@
     "slug": "find-median-from-data-stream",
     "difficulty": "Hard",
     "paid": false
+  },
+  "Find If Path Exists In Graph": {
+    "id": 1971,
+    "slug": "find-if-path-exists-in-graph",
+    "difficulty": "Easy",
+    "paid": false
+  },
+  "Redundant Connection": {
+    "id": 684,
+    "slug": "redundant-connection",
+    "difficulty": "Medium",
+    "paid": false
   }
 }
