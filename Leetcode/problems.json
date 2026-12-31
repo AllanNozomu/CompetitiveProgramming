@@ -1708,5 +1708,11 @@
     "slug": "redundant-connection",
     "difficulty": "Medium",
     "paid": false
+  },
+  "Island Perimeter": {
+    "id": 463,
+    "slug": "island-perimeter",
+    "difficulty": "Easy",
+    "paid": false
   }
 }

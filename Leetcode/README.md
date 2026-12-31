@@ -12,14 +12,14 @@ My [profile](https://leetcode.com/allannozomu/)
 
 | Difficulty | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) | Total |
 |---|---|---|---|---|
-| Easy | 79 | 18 | 10 | 107 |
+| Easy | 79 | 19 | 10 | 108 |
 | Medium | 112 | 31 | 12 | 155 |
 | Hard | 28 | 6 | 4 | 38 |
-| **Total** | 219 | 55 | 26 | 300 |
+| **Total** | 219 | 56 | 26 | 301 |
 
-_284 problems. Totals count solutions per language; a problem solved in two languages counts twice._
+_285 problems. Totals count solutions per language; a problem solved in two languages counts twice._
 
-- :green_heart: Easy: 104
+- :green_heart: Easy: 105
 - :yellow_heart: Medium: 146
 - :heart: Hard: 34
 
@@ -228,6 +228,7 @@ _284 problems. Totals count solutions per language; a problem solved in two lang
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 458 | [Poor Pigs](https://leetcode.com/problems/poor-pigs) | Hard |  | ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54) |
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | Easy |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
+| 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i) | Easy |  | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum) | Medium |  | ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white) |
